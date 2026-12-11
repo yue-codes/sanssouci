@@ -20,7 +20,7 @@ const TARJETAS: { titulo: string; texto: string; Icono: typeof Timer; tipo?: Tip
   { titulo: "Intervalos", texto: "Suenan dos notas y dices qué distancia hay entre ellas: subiendo, bajando o a la vez.", Icono: Ear, tipo: "intervalos", href: "/herramientas/intervalos", paso: "9f" },
   { titulo: "Dictado", texto: "Suena una melodía corta y la escribes nota a nota.", Icono: ListMusic, tipo: "dictado", href: "/herramientas/dictado", paso: "9f" },
   { titulo: "Digitaciones", texto: "Toca una nota de la partitura y mira qué llaves se pulsan.", Icono: Hand, paso: "9g" },
-  { titulo: "Editor de transcripción", texto: "Escribe lo que oyes y escúchalo al momento.", Icono: PenLine, paso: "9h" },
+  { titulo: "Editor de transcripción", texto: "Escribe lo que oyes y escúchalo al momento.", Icono: PenLine, tipo: "editor", href: "/herramientas/editor", paso: "9h" },
 ];
 // Lista = tiene página y, si es una herramienta de bloque, ya está construida.
 const lista = (t: (typeof TARJETAS)[number]) => !!t.href && (!t.tipo || HERRAMIENTAS_LISTAS.includes(t.tipo));

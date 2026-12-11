@@ -111,7 +111,13 @@
         "tipo": "lectura",
         "minutos": 12,
         "actividad": "Notas en los espacios y luego todo el pentagrama mezclado.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
+        "recurso": "musictheory.net (Exercises → Note Identification)",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Mi4",
+          "hasta": "Fa5",
+          "cantidad": 20
+        }
       },
       {
         "tipo": "teoria",
@@ -380,7 +386,13 @@
         "tipo": "lectura",
         "minutos": 6,
         "actividad": "Drill de notas del pentagrama.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
+        "recurso": "musictheory.net (Exercises → Note Identification)",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Do4",
+          "hasta": "Do6",
+          "cantidad": 20
+        }
       }
     ],
     "logrosPosibles": [],
@@ -671,7 +683,10 @@
       {
         "tipo": "oido",
         "minutos": 20,
-        "actividad": "Isabella's Lullaby, frase 2. Escribe en pentagrama lo transcrito (papel o MuseScore)."
+        "actividad": "Isabella's Lullaby, frase 2. Escribe en pentagrama lo transcrito (papel o el editor de la web).",
+        "herramienta": {
+          "tipo": "editor"
+        }
       }
     ],
     "logrosPosibles": [
@@ -935,7 +950,10 @@
       {
         "tipo": "oido",
         "minutos": 22,
-        "actividad": "Sección B de Enter Hallownest; escribe todo en pentagrama."
+        "actividad": "Sección B de Enter Hallownest; escribe todo en pentagrama.",
+        "herramienta": {
+          "tipo": "editor"
+        }
       },
       {
         "tipo": "lectura",
@@ -1111,7 +1129,10 @@
       {
         "tipo": "oido",
         "minutos": 11,
-        "actividad": "TRANSCRIPCIÓN EN CURSO: elige una melodía del catálogo que te guste y saca 4 compases en la guitarra. Cada semana, 4 más."
+        "actividad": "TRANSCRIPCIÓN EN CURSO: elige una melodía del catálogo que te guste y saca 4 compases en la guitarra. Cada semana, 4 más.",
+        "herramienta": {
+          "tipo": "editor"
+        }
       }
     ],
     "logrosPosibles": [
@@ -1206,7 +1227,10 @@
       {
         "tipo": "oido",
         "minutos": 11,
-        "actividad": "Transcripción en curso: 4 compases más."
+        "actividad": "Transcripción en curso: 4 compases más.",
+        "herramienta": {
+          "tipo": "editor"
+        }
       }
     ],
     "logrosPosibles": [],
@@ -1501,7 +1525,10 @@
       {
         "tipo": "guitarra",
         "minutos": 12,
-        "actividad": "TRANSCRIPCIÓN EN CURSO: elige del catálogo la melodía que vas a sacar de oído este mes y transcribe sus primeros 4 compases con la guitarra."
+        "actividad": "TRANSCRIPCIÓN EN CURSO: elige del catálogo la melodía que vas a sacar de oído este mes y transcribe sus primeros 4 compases con la guitarra.",
+        "herramienta": {
+          "tipo": "editor"
+        }
       }
     ],
     "logrosPosibles": [],
@@ -2061,7 +2088,10 @@
       {
         "tipo": "guitarra",
         "minutos": 10,
-        "actividad": "TRANSCRIPCIÓN EN CURSO: los compases 5–8 de tu melodía del mes, con la guitarra. Escríbelos en el cuaderno."
+        "actividad": "TRANSCRIPCIÓN EN CURSO: los compases 5–8 de tu melodía del mes, con la guitarra. Escríbelos en el cuaderno.",
+        "herramienta": {
+          "tipo": "editor"
+        }
       }
     ],
     "logrosPosibles": []
@@ -2862,7 +2892,10 @@
       {
         "tipo": "guitarra",
         "minutos": 12,
-        "actividad": "TRANSCRIPCIÓN EN CURSO: termina tu melodía del mes con la guitarra (8 compases) y tócala en la flauta. Si sale completa, es tu logro «Tocar de oído» (puedes probarlo el día 75)."
+        "actividad": "TRANSCRIPCIÓN EN CURSO: termina tu melodía del mes con la guitarra (8 compases) y tócala en la flauta. Si sale completa, es tu logro «Tocar de oído» (puedes probarlo el día 75).",
+        "herramienta": {
+          "tipo": "editor"
+        }
       },
       {
         "tipo": "repaso",

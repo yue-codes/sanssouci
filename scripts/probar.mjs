@@ -10,8 +10,9 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { compasesDeAbc, extraerCompases, tonalidadTranspuesta } from "../src/lib/abc.ts";
-import { diaEnQueCabe, notasDeAbc, notasHastaDia, rangoDeAbc } from "../src/lib/notas.ts";
+import { diaEnQueCabe, midiDeNota, notasDeAbc, notasHastaDia, rangoDeAbc } from "../src/lib/notas.ts";
 import { SEMITONOS_INTERVALO, abcDeNegras, azar, intervaloAleatorio, letraAbc, melodiaPrimeraVista, notaAbcExplicita, notasNaturales, serieDeNotas } from "../src/lib/ejercicios.ts";
+import { PLANTILLA_ABC, TECLAS_FIGURAS, TECLAS_NOTAS, archivoDeBorrador, insertarEn, tituloDeBorrador } from "../src/lib/borradores.ts";
 import { cuandoSeGrabo, extensionDeTipo, formatoDeGrabacion, nombreDeArchivo, tamanoLegible, tomaDelDia, tomasSinEscuchar } from "../src/lib/tomas.ts";
 import { SIN_NOTA_LARGA, detectarAltura, frecuenciaDeNota, juicioDeCents, notaDeFrecuencia, segundosSostenidos, seguirNotaLarga } from "../src/lib/afinacion.ts";
 
@@ -299,5 +300,29 @@ test("el dictado va todo en negras y lo escrito se lee con la misma armadura", (
     assert.ok(notas.every((n) => m.escala.includes(n.midi)), "cada nota tiene su botón");
     assert.deepEqual(notasDeAbc(abcDeNegras(notas.map((n) => n.midi), m.armadura)), notas.map((n) => n.midi));
   }
+});
+
+// ─── Editor de transcripción (9h) ───────────────────────────────────────────────────
+
+test("la plantilla del editor se lee sin avisos y la paleta escribe ABC válido", () => {
+  assert.equal(abcjs.parseOnly(PLANTILLA_ABC)[0].warnings?.length ?? 0, 0);
+  assert.equal(tituloDeBorrador(PLANTILLA_ABC), "Mi transcripción");
+  // Cada nota de la paleta es la altura que dice su botón.
+  for (const t of TECLAS_NOTAS) assert.deepEqual(notasDeAbc(`X:1\nK:C\n${t.abc}`), [midiDeNota(t.texto)], t.texto);
+  // Una frase escrita solo con la paleta.
+  const n = (texto) => TECLAS_NOTAS.find((t) => t.texto === texto).abc;
+  const f = (etiqueta) => TECLAS_FIGURAS.find((t) => t.etiqueta.startsWith(etiqueta)).abc;
+  let abc = "X:1\nM:4/4\nL:1/8\nK:G\n";
+  for (const trozo of [n("Sol4"), f("Negra"), n("La4"), f("Negra"), f("Sostenido"), n("Fa4"), f("Blanca"), f("Barra"), n("Sol4"), f("Redonda"), f("Doble barra")]) {
+    abc = insertarEn(abc, abc.length, abc.length, trozo).texto;
+  }
+  assert.ok(abc.endsWith("G2 A2 ^F4 | G8 |]"), abc);
+  assert.equal(abcjs.parseOnly(abc)[0].warnings?.length ?? 0, 0);
+});
+
+test("insertarEn sustituye lo seleccionado y deja el cursor detrás", () => {
+  assert.deepEqual(insertarEn("C2 D2 E2", 3, 5, "F4"), { texto: "C2 F4 E2", cursor: 5 });
+  assert.equal(archivoDeBorrador("X:1\nT:Isabella: frase 1\nK:C"), "Isabella frase 1.abc");
+  assert.equal(archivoDeBorrador("X:1\nK:C"), "Sin título.abc");
 });
 

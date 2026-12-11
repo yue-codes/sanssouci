@@ -385,7 +385,10 @@
           {
             "tipo": "oido",
             "minutos": 20,
-            "actividad": "Tu transcripción en curso: 4 compases nuevos, escritos en MuseScore."
+            "actividad": "Tu transcripción en curso: 4 compases nuevos, escritos en el editor (o en MuseScore).",
+            "herramienta": {
+              "tipo": "editor"
+            }
           },
           {
             "tipo": "repertorio",
@@ -865,7 +868,10 @@
           {
             "tipo": "oido",
             "minutos": 20,
-            "actividad": "Transcribe 8 compases rápidos de una grabación, con la velocidad reducida si hace falta."
+            "actividad": "Transcribe 8 compases rápidos de una grabación, con la velocidad reducida si hace falta.",
+            "herramienta": {
+              "tipo": "editor"
+            }
           },
           {
             "tipo": "repertorio",
@@ -1024,7 +1030,10 @@
           {
             "tipo": "oido",
             "minutos": 15,
-            "actividad": "Tu arreglo: escribe 8 compases nuevos en MuseScore."
+            "actividad": "Tu arreglo: escribe 8 compases nuevos en MuseScore.",
+            "herramienta": {
+              "tipo": "editor"
+            }
           },
           {
             "tipo": "repertorio",

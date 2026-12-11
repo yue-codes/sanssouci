@@ -1,7 +1,7 @@
 import type { ComponentType } from "preact";
 import { useSignal } from "@preact/signals";
 import { useId, useRef } from "preact/hooks";
-import { Activity, BookOpen, Ear, ListMusic, Mic, Music, Timer, X } from "lucide-preact";
+import { Activity, BookOpen, Ear, ListMusic, Mic, Music, PenLine, Timer, X } from "lucide-preact";
 import { HERRAMIENTAS_LISTAS, NOMBRE_HERRAMIENTA, detalleHerramienta, type Herramienta, type TipoHerramienta } from "@/lib/herramientas";
 
 interface Props {
@@ -45,10 +45,14 @@ const CARGAR: Partial<Record<TipoHerramienta, (h: Herramienta, dia?: number) => 
     const { default: Componente } = await import("./Dictado");
     return { Componente, props: h.tipo === "dictado" ? { compases: h.compases, dia } : {} };
   },
+  editor: async () => {
+    const { default: Componente } = await import("./EditorAbc");
+    return { Componente, props: {} };
+  },
 };
 
 /** Icono del botón de cada herramienta (el del metrónomo, para las que no tengan uno). */
-const ICONO: Partial<Record<TipoHerramienta, typeof Timer>> = { metronomo: Timer, afinador: Activity, grabadora: Mic, lectura: BookOpen, "primera-vista": Music, intervalos: Ear, dictado: ListMusic };
+const ICONO: Partial<Record<TipoHerramienta, typeof Timer>> = { metronomo: Timer, afinador: Activity, grabadora: Mic, lectura: BookOpen, "primera-vista": Music, intervalos: Ear, dictado: ListMusic, editor: PenLine };
 
 /**
  * @component PanelHerramienta (dentro de la isla `MisionDelDia`)

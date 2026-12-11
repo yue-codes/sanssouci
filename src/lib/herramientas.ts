@@ -78,6 +78,9 @@ export const esquemaHerramienta = z.discriminatedUnion("tipo", [
     tipo: z.literal("dictado"),
     compases: z.number().int().min(1).max(4),
   }),
+  z.object({
+    tipo: z.literal("editor"),
+  }),
 ]);
 
 /** Una herramienta con sus ajustes, tal como viene en un bloque. */
@@ -88,9 +91,9 @@ export type TipoHerramienta = Herramienta["tipo"];
 
 /**
  * Herramientas ya construidas: solo de estas enseña botón la misión. Crece con cada paso
- * de la fase 9 (9a: metrónomo; 9c: afinador; 9d: grabadora; 9e: lectura y primera vista; 9f: intervalos y dictado).
+ * de la fase 9 (9a: metrónomo; 9c: afinador; 9d: grabadora; 9e: lectura y primera vista; 9f: intervalos y dictado; 9h: editor de transcripción).
  */
-export const HERRAMIENTAS_LISTAS: readonly TipoHerramienta[] = ["metronomo", "afinador", "grabadora", "lectura", "primera-vista", "intervalos", "dictado"];
+export const HERRAMIENTAS_LISTAS: readonly TipoHerramienta[] = ["metronomo", "afinador", "grabadora", "lectura", "primera-vista", "intervalos", "dictado", "editor"];
 
 /** Nombre de cada herramienta, para botones y títulos. */
 export const NOMBRE_HERRAMIENTA: Record<TipoHerramienta, string> = {
@@ -101,6 +104,7 @@ export const NOMBRE_HERRAMIENTA: Record<TipoHerramienta, string> = {
   "primera-vista": "Primera vista",
   intervalos: "Intervalos",
   dictado: "Dictado",
+  editor: "Editor de transcripción",
 };
 
 /** Nombre de cada subdivisión. */

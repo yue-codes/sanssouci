@@ -1,0 +1,19 @@
+---
+/**
+ * Página /herramientas/editor: el editor de transcripción. Escribes en ABC y la partitura se
+ * dibuja y suena al poco de escribir. Los borradores viven en el navegador. Estática.
+ */
+import Base from "@/layouts/Base.astro";
+import MigasDePan from "@/components/ui/MigasDePan.astro";
+import EditorAbc from "@/components/herramientas/EditorAbc";
+---
+
+<Base titulo="Editor de transcripción" descripcion="Escribe tu transcripción en ABC: se dibuja y suena mientras escribes, y se guarda en tu navegador.">
+  <div class="py-10 sm:py-14">
+    <MigasDePan items={[{ texto: "Herramientas", href: "/herramientas" }, { texto: "Editor de transcripción" }]} />
+    <h1 class="mt-6 text-5xl sm:text-6xl">Editor de transcripción</h1>
+    <div class="mt-8 max-w-3xl rounded-md border border-borde bg-superficie p-5 sm:p-8">
+      <EditorAbc client:load nivelTitulo={2} />
+    </div>
+  </div>
+</Base>

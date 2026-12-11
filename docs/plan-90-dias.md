@@ -186,7 +186,7 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 - [ ] **sonido** (5 min): Mi4 (nuevo). Fa→Mi ligados; si no sale, labios más sueltos y aire más lento, nunca más fuerte.
 - [ ] **repertorio** (5 min): Hänschen klein. Método: CANTAR ANTES DE TOCAR y DEDOS SIN AIRE; después, solo la primera frase en la flauta. 🎼 [Hänschen klein (Lightly Row)](piezas-cortas.md#hanschen-klein)
 - [ ] **teoria** (10 min): Intervalos en el papel: cuenta semitonos (2ª, 3ª, 4ª, 5ª, 8ª).
-- [ ] **oido** (20 min): Isabella's Lullaby, frase 2. Escribe en pentagrama lo transcrito (papel o MuseScore).
+- [ ] **oido** (20 min): Isabella's Lullaby, frase 2. Escribe en pentagrama lo transcrito (papel o el editor de la web).
 
 🏅 Logros posibles: Medir distancias, Mapa de dedos
 

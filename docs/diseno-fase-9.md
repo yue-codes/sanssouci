@@ -71,6 +71,7 @@ Tipos y opciones (unión discriminada de Zod, `tipo` manda):
 | `primera-vista` | `compases` (4–8), `tempo?` |
 | `intervalos` | `intervalos` (p. ej. `["2m","2M","3m","3M"]`), `direccion?` (`sube`, `baja`, `junto`), `logro?` |
 | `dictado` | `compases` (2–4) |
+| `editor` | (sin opciones; añadido en 9h para los bloques de transcripción) |
 
 - En la misión, el bloque enseña un botón **«Abrir metrónomo (♩ = 60)»** que abre un panel (un `<dialog>`; a pantalla completa en el teléfono) con la herramienta ya preparada. Se puede seguir el cronómetro de la misión mientras.
 - Las piezas (`melodia`) ya abren su partitura; los trozos y transportar van dentro de ella.
@@ -147,7 +148,7 @@ Lo más probable es que practique con el teléfono en el atril:
 | **9f** ✅ | **Intervalos** y **dictado**. | Oído desde el día 9 |
 | **8d** | (De la fase 8.) Logros nuevos, piezas en `/repertorio`, `docs/plan.md`. | — |
 | **9g** | **Digitaciones** (datos contrastados con el libro) y clic en nota. | Cuando tenga el libro |
-| **9h** | **Editor de transcripción.** | Transcripción semanal |
+| **9h** ✅ | **Editor de transcripción.** | Transcripción semanal |
 
 Al terminar cada paso: `pnpm verificar`, `pnpm probar`, `pnpm astro check`, `pnpm auditar` y prueba en `pnpm dev` (el usuario, o yo si me lo pide).
 
