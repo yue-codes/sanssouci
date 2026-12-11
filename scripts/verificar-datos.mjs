@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 // Node entiende TypeScript sencillo: la regla de los descansos vive en un solo sitio.
 import { DIAS_DEL_PLAN, esDiaDeDescanso } from "../src/lib/plan.ts";
-import { notasDeAbc, notasQueFaltan } from "../src/lib/notas.ts";
+import { midiDeNota, notasDeAbc, notasQueFaltan } from "../src/lib/notas.ts";
 
 const leer = (n) => JSON.parse(readFileSync(new URL(`../src/data/${n}.json`, import.meta.url), "utf8"));
 const canciones = leer("canciones");
@@ -73,7 +73,26 @@ for (const d of dias) {
   }
 }
 
-// 5. Tus partituras: que se puedan leer (tonalidad conocida y con notas).
+// 5. Herramientas de los bloques (fase 9): lo que Zod no ve. El rango de lectura va de grave
+//    a agudo y el logro que se prueba existe. (Tempo, compás e intervalos ya los valida Zod.)
+const idsLogros = new Set(leer("logros").map((l) => l.id));
+const bloquesCon = [
+  ...dias.flatMap((d) => d.bloques.map((b) => [d.id, b])),
+  ...leer("arranque").flatMap((a) => a.bloques.map((b) => [a.id, b])),
+  ...semanas.flatMap((s) => [...s.sesiones, s.revision].flatMap((x) => x.bloques.map((b) => [s.id, b]))),
+].filter(([, b]) => b.herramienta);
+for (const [donde, { herramienta: h }] of bloquesCon) {
+  if (h.logro) check(idsLogros.has(h.logro), `${donde}: la herramienta prueba «${h.logro}», que no existe.`);
+  if (h.tipo === "lectura") {
+    try {
+      check(midiDeNota(h.desde) < midiDeNota(h.hasta), `${donde}: la lectura va de ${h.desde} a ${h.hasta} (debe ir de grave a agudo).`);
+    } catch (e) {
+      check(false, `${donde}: ${e.message}`);
+    }
+  }
+}
+
+// 6. Tus partituras: que se puedan leer (tonalidad conocida y con notas).
 for (const p of leer("partituras")) {
   try {
     check(notasDeAbc(p.abc).length > 0, `${p.id}: la partitura no tiene notas.`);
@@ -86,4 +105,4 @@ if (errores.length) {
   console.error(`✗ ${errores.length} problema(s):\n- ${errores.join("\n- ")}`);
   process.exit(1);
 }
-console.log(`✓ Datos coherentes: ${canciones.length} obras, ${extras.length} extras, ${ids.length} videos, ${practica.length} sesiones, ${melodias.length} piezas cortas.`);
+console.log(`✓ Datos coherentes: ${canciones.length} obras, ${extras.length} extras, ${ids.length} videos, ${practica.length} sesiones, ${melodias.length} piezas cortas, ${bloquesCon.length} bloques con herramienta.`);

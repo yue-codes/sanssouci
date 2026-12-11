@@ -2,6 +2,7 @@ import { useSignal } from "@preact/signals";
 import { useEffect, useRef } from "preact/hooks";
 import { LoaderCircle, Music, Square } from "lucide-preact";
 import type { MidiBuffer, NoteTimingEvent, TimingCallbacks, TuneObject } from "abcjs";
+import { activarAudio } from "@/lib/audio/contexto";
 import { campoAbc } from "@/lib/notas";
 
 type Abcjs = typeof import("abcjs");
@@ -157,9 +158,12 @@ export default function Partitura({ id, titulo, origen, etiqueta, detalles, abc,
     estado.value = "preparando";
     mensaje.value = "Cargando el sonido de flauta…";
     try {
+      const ctx = await activarAudio();
       const s = new abcjs.synth.CreateSynth();
       const conMetronomo = metronomo.value;
       await s.init({
+        // El mismo reloj de audio que el metrónomo y las demás herramientas.
+        audioContext: ctx,
         visualObj: t,
         options: {
           program: PROGRAMA_FLAUTA,

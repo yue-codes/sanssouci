@@ -6,6 +6,8 @@ import Estallido from "@/components/ui/Estallido";
 import type { RegistroDia as Registro } from "@/lib/progreso-usuario";
 import { TIPO_BLOQUE, type TipoBloque } from "./bloques";
 import RegistroDia from "./RegistroDia";
+import PanelHerramienta from "@/components/herramientas/PanelHerramienta";
+import type { Herramienta } from "@/lib/herramientas";
 
 /** Un bloque de la sesión (mismo formato que en dias.json). */
 export interface Bloque {
@@ -15,6 +17,8 @@ export interface Bloque {
   recurso?: string;
   /** Pieza corta del bloque (su partitura se pinta más abajo, en `#pieza-<id>`). */
   melodia?: { id: string };
+  /** Herramienta que abre el bloque, ya preparada (metrónomo a 60…). */
+  herramienta?: Herramienta;
 }
 
 interface Props {
@@ -194,6 +198,7 @@ export default function MisionDelDia({ numero, bloques, sesion = false, registro
                       <Music size={14} aria-hidden="true" /> Ver y escuchar la partitura <span aria-hidden="true">↓</span>
                     </a>
                   )}
+                  {b.herramienta && <div><PanelHerramienta herramienta={b.herramienta} /></div>}
                   {!hecho && !enCurso && (
                     <button type="button" onClick={() => empezar(i)} class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-acento hover:text-acento-claro">
                       <SkipForward size={13} aria-hidden="true" /> Cronometrar esta etapa

@@ -52,7 +52,12 @@
       {
         "tipo": "ritmo",
         "minutos": 15,
-        "actividad": "Redonda, blanca, negra y sus silencios. Palmea líneas de 4 compases con metrónomo a 60."
+        "actividad": "Redonda, blanca, negra y sus silencios. Palmea líneas de 4 compases con metrónomo a 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "lectura",
@@ -87,7 +92,13 @@
       {
         "tipo": "ritmo",
         "minutos": 12,
-        "actividad": "Corcheas; compases de 4/4 y 3/4. Palmea contando en voz alta a 60."
+        "actividad": "Corcheas; compases de 4/4 y 3/4. Palmea contando en voz alta a 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4",
+          "subdivision": 2
+        }
       },
       {
         "tipo": "lectura",
@@ -178,7 +189,12 @@
       {
         "tipo": "ritmo",
         "minutos": 10,
-        "actividad": "Lectura rítmica de 8 compases (negras, corcheas y silencios) a 60."
+        "actividad": "Lectura rítmica de 8 compases (negras, corcheas y silencios) a 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "guitarra",
@@ -234,7 +250,13 @@
       {
         "tipo": "ritmo",
         "minutos": 10,
-        "actividad": "Puntillo: blanca con puntillo y negra con puntillo, a 60."
+        "actividad": "Puntillo: blanca con puntillo y negra con puntillo, a 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4",
+          "subdivision": 2
+        }
       },
       {
         "tipo": "teoria",
@@ -309,7 +331,12 @@
         "tipo": "repertorio",
         "minutos": 6,
         "actividad": "Hot Cross Buns. Método: CANTAR ANTES DE TOCAR (cántala con el nombre de las notas) → DEDOS SIN AIRE (digítala mientras la cantas) → tócala. Meta: entera a ♩ = 60 sin pararte.",
-        "melodia": "hot-cross-buns"
+        "melodia": "hot-cross-buns",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "teoria",
@@ -417,7 +444,13 @@
       {
         "tipo": "ritmo",
         "minutos": 8,
-        "actividad": "8 compases con puntillos y semicorcheas a 60."
+        "actividad": "8 compases con puntillos y semicorcheas a 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4",
+          "subdivision": 4
+        }
       },
       {
         "tipo": "guitarra",
@@ -467,7 +500,12 @@
         "tipo": "repertorio",
         "minutos": 8,
         "actividad": "Jingle Bells (estribillo). Método: TROZOS de 2 compases a ♩ = 50. Meta: la primera mitad sin pararte.",
-        "melodia": "jingle-bells"
+        "melodia": "jingle-bells",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "teoria",
@@ -516,7 +554,12 @@
         "tipo": "repertorio",
         "minutos": 8,
         "actividad": "Jingle Bells. Método: REGLA DE 3 (3 tomas limpias seguidas → subes 4 bpm; un error → bajas 4), desde ♩ = 50. Anota en el cuaderno a qué tempo llegaste.",
-        "melodia": "jingle-bells"
+        "melodia": "jingle-bells",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "teoria",
@@ -600,13 +643,23 @@
         "tipo": "calentamiento",
         "minutos": 5,
         "actividad": "MELODÍA LENTA DE SONIDO: Au clair de la lune a ♩ = 40, pendiente solo de que cada nota suene redonda.",
-        "melodia": "au-clair-de-la-lune"
+        "melodia": "au-clair-de-la-lune",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 40,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "repertorio",
         "minutos": 8,
         "actividad": "Hänschen klein. Método: DESDE EL FINAL (aprende la última frase, luego la penúltima + la última…). Meta: entera a ♩ = 60.",
-        "melodia": "hanschen-klein"
+        "melodia": "hanschen-klein",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "lectura",
@@ -658,12 +711,21 @@
       {
         "tipo": "lectura",
         "minutos": 6,
-        "actividad": "LECTURA TOCANDO: 4 compases nuevos a primera vista en la flauta (inventa o busca una melodía con Mi4–Re5), a ♩ = 50 sin pararte."
+        "actividad": "LECTURA TOCANDO: 4 compases nuevos a primera vista en la flauta (inventa o busca una melodía con Mi4–Re5), a ♩ = 50 sin pararte.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "guitarra",
         "minutos": 16,
-        "actividad": "Isabella's Lullaby completa en guitarra con metrónomo."
+        "actividad": "Isabella's Lullaby completa en guitarra con metrónomo.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60
+        }
       }
     ],
     "logrosPosibles": [],
@@ -734,7 +796,12 @@
         "tipo": "calentamiento",
         "minutos": 5,
         "actividad": "MELODÍA LENTA DE SONIDO: Hänschen klein a ♩ = 40, solo sonido.",
-        "melodia": "hanschen-klein"
+        "melodia": "hanschen-klein",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 40,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "sonido",
@@ -745,7 +812,12 @@
         "tipo": "repertorio",
         "minutos": 6,
         "actividad": "Himno a la alegría, frases 3 y 4 (con el Re4 del final). Método: REGLA DE 3 desde ♩ = 50.",
-        "melodia": "himno-a-la-alegria"
+        "melodia": "himno-a-la-alegria",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "oido",
@@ -755,7 +827,12 @@
       {
         "tipo": "lectura",
         "minutos": 8,
-        "actividad": "Primera vista: 8 compases nuevos cantados a 60."
+        "actividad": "Primera vista: 8 compases nuevos cantados a 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       }
     ],
     "logrosPosibles": [
@@ -833,7 +910,11 @@
       {
         "tipo": "guitarra",
         "minutos": 22,
-        "actividad": "Enter Hallownest en guitarra con metrónomo: 50 → 55 → 60."
+        "actividad": "Enter Hallownest en guitarra con metrónomo: 50 → 55 → 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50
+        }
       },
       {
         "tipo": "grabacion",
@@ -861,12 +942,20 @@
       {
         "tipo": "guitarra",
         "minutos": 10,
-        "actividad": "Calienta tocando la transcripción a 50."
+        "actividad": "Calienta tocando la transcripción a 50.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50
+        }
       },
       {
         "tipo": "grabacion",
         "minutos": 25,
-        "actividad": "Graba Enter Hallownest completa a 60 con metrónomo. Necesitas 2 tomas seguidas sin pararte."
+        "actividad": "Graba Enter Hallownest completa a 60 con metrónomo. Necesitas 2 tomas seguidas sin pararte.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60
+        }
       },
       {
         "tipo": "repaso",
@@ -914,12 +1003,22 @@
         "tipo": "repertorio",
         "minutos": 10,
         "actividad": "Cumpleaños feliz. Método: CANTAR ANTES DE TOCAR y DESDE EL FINAL. Meta: entera a ♩ = 70.",
-        "melodia": "cumpleanos-feliz"
+        "melodia": "cumpleanos-feliz",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 70,
+          "compas": "3/4"
+        }
       },
       {
         "tipo": "lectura",
         "minutos": 10,
-        "actividad": "Primera vista cantada: 8 compases nuevos a 60."
+        "actividad": "Primera vista cantada: 8 compases nuevos a 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "oido",
@@ -960,7 +1059,12 @@
         "tipo": "repertorio",
         "minutos": 8,
         "actividad": "Cumpleaños feliz. Método: REGLA DE 3 desde ♩ = 60.",
-        "melodia": "cumpleanos-feliz"
+        "melodia": "cumpleanos-feliz",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "3/4"
+        }
       },
       {
         "tipo": "teoria",
@@ -984,12 +1088,22 @@
         "tipo": "calentamiento",
         "minutos": 6,
         "actividad": "MELODÍA LENTA DE SONIDO: Amazing Grace a ♩ = 50, solo sonido.",
-        "melodia": "amazing-grace"
+        "melodia": "amazing-grace",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "3/4"
+        }
       },
       {
         "tipo": "escalas",
         "minutos": 8,
-        "actividad": "Re mayor, Re4–Re5, en blancas con «tu» a 60. Ya tienes todas sus notas."
+        "actividad": "Re mayor, Re4–Re5, en blancas con «tu» a 60. Ya tienes todas sus notas.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "repertorio",

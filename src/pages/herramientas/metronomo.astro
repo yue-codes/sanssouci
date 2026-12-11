@@ -1,0 +1,19 @@
+---
+/**
+ * Página /herramientas/metronomo: el metrónomo suelto, con atajos de teclado en toda la
+ * página. Cabe entero en la pantalla de un teléfono en el atril. Estática.
+ */
+import Base from "@/layouts/Base.astro";
+import MigasDePan from "@/components/ui/MigasDePan.astro";
+import Metronomo from "@/components/herramientas/Metronomo";
+---
+
+<Base titulo="Metrónomo" descripcion="Metrónomo con compás, subdivisiones y tap, dentro de la web.">
+  <div class="py-10 sm:py-14">
+    <MigasDePan items={[{ texto: "Herramientas", href: "/herramientas" }, { texto: "Metrónomo" }]} />
+    <h1 class="mt-6 text-5xl sm:text-6xl">Metrónomo</h1>
+    <div class="mt-8 max-w-xl rounded-md border border-borde bg-superficie p-5 sm:p-8">
+      <Metronomo client:load atajosGlobales />
+    </div>
+  </div>
+</Base>

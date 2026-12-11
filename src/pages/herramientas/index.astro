@@ -1,0 +1,52 @@
+---
+/**
+ * Página /herramientas: la caja de herramientas de práctica (fase 9), para usarlas sueltas,
+ * fuera del plan. Dentro del plan, cada bloque abre la suya ya preparada (`PanelHerramienta`).
+ * Las que aún no están construidas se enseñan con el paso en que llegan.
+ * Estática: no depende de quién visita.
+ */
+import { Activity, BookOpen, Ear, Hand, Mic, PenLine, Repeat, Timer } from "lucide-preact";
+import Base from "@/layouts/Base.astro";
+import { HERRAMIENTAS_LISTAS, type TipoHerramienta } from "@/lib/herramientas";
+
+/** Cada tarjeta: qué hace, su icono, su página (si es una herramienta suelta) y su paso. */
+const TARJETAS: { titulo: string; texto: string; Icono: typeof Timer; tipo?: TipoHerramienta; href?: string; paso: string }[] = [
+  { titulo: "Metrónomo", texto: "Tempo, compás con el primer tiempo marcado, subdivisiones y tap.", Icono: Timer, tipo: "metronomo", href: "/herramientas/metronomo", paso: "9a" },
+  { titulo: "Trozos en bucle", texto: "Dentro de cada partitura: elige compases, repítelos lentos y sube con la regla de 3.", Icono: Repeat, paso: "9b" },
+  { titulo: "Afinador", texto: "Con el micrófono: libre, a ciegas y prueba de notas largas.", Icono: Activity, tipo: "afinador", paso: "9c" },
+  { titulo: "Grabadora", texto: "La toma del día, en audio o video, guardada solo en tu navegador.", Icono: Mic, tipo: "grabadora", paso: "9d" },
+  { titulo: "Lectura y primera vista", texto: "Notas contra reloj y melodías nuevas con las notas que ya sabes.", Icono: BookOpen, tipo: "lectura", paso: "9e" },
+  { titulo: "Intervalos y dictado", texto: "Oye, reconoce y escribe lo que suena.", Icono: Ear, tipo: "intervalos", paso: "9f" },
+  { titulo: "Digitaciones", texto: "Toca una nota de la partitura y mira qué llaves se pulsan.", Icono: Hand, paso: "9g" },
+  { titulo: "Editor de transcripción", texto: "Escribe lo que oyes y escúchalo al momento.", Icono: PenLine, paso: "9h" },
+];
+const lista = (t: (typeof TARJETAS)[number]) => !!t.href && !!t.tipo && HERRAMIENTAS_LISTAS.includes(t.tipo);
+---
+
+<Base titulo="Herramientas" descripcion="Metrónomo y demás herramientas de práctica, dentro de la web.">
+  <div class="py-14 sm:py-20">
+    <header class="mb-12 max-w-3xl" data-revelar="hijos">
+      <p class="eyebrow">Para no salir de la web</p>
+      <h1 class="mt-4 text-5xl leading-[0.95] sm:text-7xl">Herramientas</h1>
+      <p class="mt-5 max-w-[60ch] text-lg leading-relaxed text-tenue">
+        En cada día del plan, el bloque que la necesita la abre ya preparada. Aquí las tienes sueltas, para
+        calentar o para practicar lo tuyo.
+      </p>
+    </header>
+
+    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-revelar="hijos">
+      {TARJETAS.map((t) => (
+        <li class:list={["relative rounded-md border p-5", lista(t) ? "border-acento/40 bg-superficie hover:border-acento" : "border-borde bg-superficie/40"]}>
+          <t.Icono size={22} class={lista(t) ? "text-acento" : "text-tenue"} aria-hidden="true" />
+          <h2 class="mt-3 text-2xl">
+            {lista(t) ? <a href={t.href} class="after:absolute after:inset-0">{t.titulo}</a> : t.titulo}
+          </h2>
+          <p class="mt-2 text-sm leading-relaxed text-tenue">{t.texto}</p>
+          <p class:list={["mt-4 font-mono text-[0.6875rem] tracking-[0.06em] uppercase", lista(t) ? "text-acento" : "text-tenue"]}>
+            {lista(t) ? "Abrir →" : `Llega en el paso ${t.paso}`}
+          </p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>

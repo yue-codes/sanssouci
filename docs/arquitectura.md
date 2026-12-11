@@ -295,3 +295,13 @@ Reglas que cumple cada página. **`pnpm auditar`** comprueba sobre el HTML gener
 | `/arranque` | `pages/arranque.astro` | `c.arranque` (semana 0, antes del día 1) → isla `MisionDelDia` sin `numero` (se juega, no se guarda). La portada y el panel enseñan `AvisoArranque` cuando no hay día 1 o aún no llega (`hoy === null || hoy < 1`) |
 | `/repertorio` | `pages/repertorio.astro` (servidor) | `progresoDeVisita`; `diasEstimadosDeLogros` + `alcanceDeCanciones` (`lib/desbloqueos.ts`): abiertas, línea de tiempo por día estimado y, después del día 90, `<details>` por zona. El panel enseña lo mismo en pequeño (`ProximasCanciones`) y el árbol avisa de las canciones que abre cada talento (`cancionesQueSeAbren` en `AvisoDesbloqueo`) |
 | `/rutina` | `pages/rutina.astro` (servidor) | `progresoDeVisita` → zona actual; `semanaDeZona` + `sesionDeRutina` (`lib/rutina.ts`, datos de `semanas.json`); `?zona=nivel-N` enseña otra zona. Desde el día 91, la portada y el panel enseñan `AvisoRutina`. No se guarda en el progreso |
+
+## Herramientas de práctica (fase 9)
+
+Diseño completo en `docs/diseno-fase-9.md`.
+
+- **Datos:** un bloque puede llevar `herramienta` (p. ej. `{ "tipo": "metronomo", "bpm": 60, "compas": "4/4" }`). El esquema vive en `src/lib/herramientas.ts` y no en `content.config.ts`, para que las islas importen su tipo sin arrastrar `astro:content`. `pnpm verificar` comprueba lo que Zod no ve (que el `logro` exista, el rango de lectura).
+- **Herramienta nueva:** añádela a `HERRAMIENTAS_LISTAS` (si no, la misión no enseña su botón) y a `CARGAR` en `PanelHerramienta.tsx`, que la descarga con `import()` solo al abrirla.
+- **Audio:** un solo `AudioContext` para todo (`src/lib/audio/contexto.ts`), también para abcjs. Se activa con `activarAudio()` **desde un gesto real** (clic o tecla): los navegadores no dejan sonar audio sin él. Por eso un clic simulado con JavaScript no arranca el metrónomo.
+- **Metrónomo:** `src/lib/audio/metronomo.ts` programa los golpes con unos 100 ms de antelación en el reloj de audio («A Tale of Two Clocks»): `setInterval` solo se retrasa si la página está ocupada.
+- **Teléfono:** `mantenerPantallaEncendida()` (`src/lib/pantalla.ts`) usa la Screen Wake Lock API si existe; el navegador la suelta al cambiar de pestaña, así que se vuelve a pedir al volver.

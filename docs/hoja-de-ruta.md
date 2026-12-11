@@ -12,7 +12,15 @@
 2. ✅ (3 nov 2026) El usuario aprobó todo el rediseño: `/niveles/[id]`, `/logros`, `/canciones`, `/canciones/[id]`, `/panel` y `/entrar`.
    - **No ejecutes `pnpm dev` tú.**
 
-## 0-. Fase 8 (10 dic 2026): plan más activo, en diseño
+## 0--. Fase 9 (10 dic 2026): caja de herramientas
+
+Diseño en `docs/diseno-fase-9.md`, **aprobado** el 10 dic 2026. **9a ✅ hecho** (metrónomo en `/herramientas/metronomo` y dentro de la misión, campo `herramienta` en 26 bloques de los días 1–34 y la semana 0). Siguiente: **8c**. Orden: 9a (metrónomo) → 8c → 9b → 9c → 9d → 9e → 9f → 8d → 9g → 9h.
+
+## 0--. Fase 9 (10 dic 2026): caja de herramientas
+
+Diseño en `docs/diseno-fase-9.md`, **aprobado** el 10 dic 2026. **9a ✅ hecho** (metrónomo en `/herramientas/metronomo` y dentro de la misión, campo `herramienta` en 26 bloques de los días 1–34 y la semana 0). Siguiente: **8c**. Orden: 9a (metrónomo) → 8c → 9b → 9c → 9d → 9e → 9f → 8d → 9g → 9h.
+
+## 0-. Fase 8 (10 dic 2026): plan más activo (8a y 8b hechos)
 
 Diseño en `docs/diseno-fase-8.md`, **aprobado** el 10 dic 2026 (Always With Me en Do mayor). Pasos 8a–8d en su §10.
 

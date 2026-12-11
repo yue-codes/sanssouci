@@ -9,6 +9,7 @@
 import { defineCollection, reference } from "astro:content";
 import { file } from "astro/loaders";
 import { z } from "astro/zod";
+import { esquemaHerramienta } from "./lib/herramientas";
 
 // --- Enumeraciones compartidas (una sola fuente de verdad para los valores válidos)
 
@@ -149,6 +150,8 @@ const bloque = z.object({
   recurso: z.string().optional(),
   /** Pieza corta que se toca en este bloque (su partitura está en `melodias.json`). */
   melodia: reference("melodias").optional(),
+  /** Herramienta que abre este bloque, ya preparada (fase 9; esquema en `@/lib/herramientas`). */
+  herramienta: esquemaHerramienta.optional(),
 });
 
 const dias = defineCollection({
