@@ -198,7 +198,7 @@ export default function MisionDelDia({ numero, bloques, sesion = false, registro
                       <Music size={14} aria-hidden="true" /> Ver y escuchar la partitura <span aria-hidden="true">↓</span>
                     </a>
                   )}
-                  {b.herramienta && <div><PanelHerramienta herramienta={b.herramienta} /></div>}
+                  {b.herramienta && <div><PanelHerramienta herramienta={b.herramienta} dia={numero} /></div>}
                   {!hecho && !enCurso && (
                     <button type="button" onClick={() => empezar(i)} class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-acento hover:text-acento-claro">
                       <SkipForward size={13} aria-hidden="true" /> Cronometrar esta etapa

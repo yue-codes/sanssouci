@@ -141,7 +141,12 @@
       {
         "tipo": "revision",
         "minutos": 15,
-        "actividad": "Revisión al recibirla (lista en docs/plan.md, Guía de la flauta): estado, zapatillas, mecanismo y papeles de la garantía. Graba un video de unboxing como evidencia y anota el plazo de devolución."
+        "actividad": "Revisión al recibirla (lista en docs/plan.md, Guía de la flauta): estado, zapatillas, mecanismo y papeles de la garantía. Graba un video de unboxing como evidencia y anota el plazo de devolución.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "video",
+          "etiqueta": "Unboxing de la flauta"
+        }
       },
       {
         "tipo": "sonido",
@@ -439,7 +444,12 @@
         "tipo": "repertorio",
         "minutos": 6,
         "actividad": "TOMA DEL DÍA: graba una toma de Au clair de la lune y escúchala mañana (no en caliente).",
-        "melodia": "au-clair-de-la-lune"
+        "melodia": "au-clair-de-la-lune",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Toma: Au clair de la lune"
+        }
       },
       {
         "tipo": "ritmo",
@@ -706,7 +716,12 @@
         "tipo": "grabacion",
         "minutos": 6,
         "actividad": "Audio de referencia: notas largas Si-La-Sol y Jingle Bells completa. Lo compararás el día 34.",
-        "melodia": "jingle-bells"
+        "melodia": "jingle-bells",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Referencia día 20"
+        }
       },
       {
         "tipo": "lectura",
@@ -905,7 +920,12 @@
         "tipo": "repertorio",
         "minutos": 10,
         "actividad": "TOMA DEL DÍA: Himno a la alegría completo, grabado. Escúchalo mañana.",
-        "melodia": "himno-a-la-alegria"
+        "melodia": "himno-a-la-alegria",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Toma: Himno a la alegría"
+        }
       },
       {
         "tipo": "guitarra",
@@ -919,7 +939,12 @@
       {
         "tipo": "grabacion",
         "minutos": 10,
-        "actividad": "Prueba de grabación: graba una toma corta de Hallownest y escúchala."
+        "actividad": "Prueba de grabación: graba una toma corta de Hallownest y escúchala.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Prueba: Hallownest"
+        }
       }
     ],
     "logrosPosibles": [],
@@ -1157,7 +1182,12 @@
         "tipo": "repertorio",
         "minutos": 8,
         "actividad": "TOMA DEL DÍA: Cumpleaños feliz, grabada. Escúchala mañana.",
-        "melodia": "cumpleanos-feliz"
+        "melodia": "cumpleanos-feliz",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Toma: Cumpleaños feliz"
+        }
       },
       {
         "tipo": "oido",
@@ -1191,7 +1221,13 @@
         "tipo": "grabacion",
         "minutos": 8,
         "actividad": "Graba en audio notas largas Si-La-Sol y Jingle Bells, y compáralo con la grabación del día 20.",
-        "melodia": "jingle-bells"
+        "melodia": "jingle-bells",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Referencia día 34",
+          "compararCon": 20
+        }
       },
       {
         "tipo": "teoria",

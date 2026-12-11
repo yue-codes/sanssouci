@@ -87,9 +87,9 @@ export type TipoHerramienta = Herramienta["tipo"];
 
 /**
  * Herramientas ya construidas: solo de estas enseña botón la misión. Crece con cada paso
- * de la fase 9 (9a: metrónomo; 9c: afinador).
+ * de la fase 9 (9a: metrónomo; 9c: afinador; 9d: grabadora).
  */
-export const HERRAMIENTAS_LISTAS: readonly TipoHerramienta[] = ["metronomo", "afinador"];
+export const HERRAMIENTAS_LISTAS: readonly TipoHerramienta[] = ["metronomo", "afinador", "grabadora"];
 
 /** Nombre de cada herramienta, para botones y títulos. */
 export const NOMBRE_HERRAMIENTA: Record<TipoHerramienta, string> = {
@@ -125,6 +125,8 @@ export function detalleHerramienta(h: Herramienta): string {
       return `${h.cantidad} notas, ${h.desde}–${h.hasta}`;
     case "afinador":
       return h.modo === "notas-largas" ? `notas largas · ${h.segundos ?? 8} s` : h.modo === "ciego" ? "a ciegas" : "";
+    case "grabadora":
+      return [h.modo === "video" ? "video" : "audio", h.compararCon ? `compara con el día ${h.compararCon}` : undefined].filter(Boolean).join(" · ");
     default:
       return "";
   }

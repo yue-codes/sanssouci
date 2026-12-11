@@ -11,6 +11,7 @@ import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { compasesDeAbc, extraerCompases, tonalidadTranspuesta } from "../src/lib/abc.ts";
 import { diaEnQueCabe, notasDeAbc, rangoDeAbc } from "../src/lib/notas.ts";
+import { cuandoSeGrabo, extensionDeTipo, formatoDeGrabacion, nombreDeArchivo, tamanoLegible, tomaDelDia, tomasSinEscuchar } from "../src/lib/tomas.ts";
 import { SIN_NOTA_LARGA, detectarAltura, frecuenciaDeNota, juicioDeCents, notaDeFrecuencia, segundosSostenidos, seguirNotaLarga } from "../src/lib/afinacion.ts";
 
 const abcjs = createRequire(import.meta.url)("abcjs");
@@ -143,4 +144,75 @@ test("seguirNotaLarga perdona fallos cortos y corta los largos o el cambio de no
   e = seguirNotaLarga(e, { midi: 64, cents: 0 }, 1, 15); // otra nota: empieza de nuevo
   assert.equal(e.midi, 64);
   assert.equal(segundosSostenidos(e), 0);
+});
+
+// ─── Tomas de la grabadora (9d) ─────────────────────────────────────────────────────
+
+const enFecha = (a, m, d, h = 21) => new Date(a, m - 1, d, h).getTime();
+
+test("formatoDeGrabacion elige el primero que admite el navegador", () => {
+  assert.equal(formatoDeGrabacion("audio", () => true), "audio/webm;codecs=opus");
+  // Safari: solo MP4.
+  assert.equal(formatoDeGrabacion("audio", (t) => t.startsWith("audio/mp4")), "audio/mp4");
+  assert.equal(formatoDeGrabacion("video", (t) => t === "video/webm;codecs=vp8,opus"), "video/webm;codecs=vp8,opus");
+  assert.equal(formatoDeGrabacion("video", () => false), null);
+});
+
+test("cada formato descarga con su extensión", () => {
+  assert.equal(extensionDeTipo("audio/webm;codecs=opus"), "webm");
+  assert.equal(extensionDeTipo("audio/mp4"), "m4a");
+  assert.equal(extensionDeTipo("video/mp4;codecs=avc1"), "mp4");
+  assert.equal(extensionDeTipo("audio/ogg;codecs=opus"), "ogg");
+});
+
+test("nombreDeArchivo lleva fecha, día y etiqueta sin caracteres prohibidos", () => {
+  const creada = enFecha(2027, 1, 20);
+  assert.equal(nombreDeArchivo({ etiqueta: "Toma: Wellerman / completa", creada, dia: 41, tipo: "audio/webm" }), "2027-01-20 dia 41 Toma Wellerman completa.webm");
+  assert.equal(nombreDeArchivo({ etiqueta: "  ", creada, tipo: "video/mp4" }), "2027-01-20 Toma.mp4");
+});
+
+test("tamanoLegible", () => {
+  assert.equal(tamanoLegible(500), "1 KB");
+  assert.equal(tamanoLegible(850 * 1024), "850 KB");
+  assert.equal(tamanoLegible(13_000_000), "12.4 MB");
+});
+
+test("tomasSinEscuchar: solo las de antes de hoy, de la más reciente a la más vieja", () => {
+  const ahora = enFecha(2026, 12, 24, 20);
+  const tomas = [
+    { id: "hoy", escuchada: false, creada: enFecha(2026, 12, 24, 8) },
+    { id: "ayer", escuchada: false, creada: enFecha(2026, 12, 23, 21) },
+    { id: "antier-oida", escuchada: true, creada: enFecha(2026, 12, 22) },
+    { id: "vieja", escuchada: false, creada: enFecha(2026, 12, 10) },
+  ];
+  assert.deepEqual(tomasSinEscuchar(tomas, ahora).map((t) => t.id), ["ayer", "vieja"]);
+  // Grabada a las 23:59 y mirada a las 0:01: ya es «ayer».
+  assert.equal(tomasSinEscuchar([{ escuchada: false, creada: enFecha(2026, 12, 23, 23) }], enFecha(2026, 12, 24, 0)).length, 1);
+});
+
+test("cuandoSeGrabo", () => {
+  const ahora = enFecha(2026, 12, 24, 20);
+  assert.equal(cuandoSeGrabo(enFecha(2026, 12, 24, 8), ahora), "hoy");
+  assert.equal(cuandoSeGrabo(enFecha(2026, 12, 23, 23), ahora), "ayer");
+  assert.equal(cuandoSeGrabo(enFecha(2026, 12, 21), ahora), "hace 3 días");
+});
+
+test("tomaDelDia da la más reciente de ese día del plan", () => {
+  const tomas = [
+    { id: "a", dia: 20, creada: 1 },
+    { id: "b", dia: 20, creada: 3 },
+    { id: "c", dia: 34, creada: 5 },
+    { id: "d", creada: 9 },
+  ];
+  assert.equal(tomaDelDia(tomas, 20)?.id, "b");
+  assert.equal(tomaDelDia(tomas, 41), undefined);
+});
+
+test("compararCon apunta a un día anterior que graba", () => {
+  const dias = leer("dias");
+  const graban = new Set(dias.filter((d) => d.bloques.some((b) => b.herramienta?.tipo === "grabadora")).map((d) => d.numero));
+  for (const d of dias) for (const b of d.bloques) {
+    const c = b.herramienta?.tipo === "grabadora" ? b.herramienta.compararCon : undefined;
+    if (c) assert.ok(c < d.numero && graban.has(c), `${d.id} compara con el día ${c}`);
+  }
 });

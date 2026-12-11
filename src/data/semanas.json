@@ -110,7 +110,12 @@
           {
             "tipo": "grabacion",
             "minutos": 20,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md)."
+            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "herramienta": {
+              "tipo": "grabadora",
+              "modo": "audio",
+              "etiqueta": "Pieza de la semana"
+            }
           },
           {
             "tipo": "repaso",
@@ -132,7 +137,12 @@
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros."
+          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "herramienta": {
+            "tipo": "grabadora",
+            "modo": "audio",
+            "etiqueta": "Criterios de la zona"
+          }
         },
         {
           "tipo": "repaso",
@@ -253,7 +263,12 @@
           {
             "tipo": "grabacion",
             "minutos": 15,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md)."
+            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "herramienta": {
+              "tipo": "grabadora",
+              "modo": "audio",
+              "etiqueta": "Pieza de la semana"
+            }
           },
           {
             "tipo": "repertorio",
@@ -275,7 +290,12 @@
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros."
+          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "herramienta": {
+            "tipo": "grabadora",
+            "modo": "audio",
+            "etiqueta": "Criterios de la zona"
+          }
         },
         {
           "tipo": "repaso",
@@ -402,7 +422,12 @@
           {
             "tipo": "grabacion",
             "minutos": 20,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md)."
+            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "herramienta": {
+              "tipo": "grabadora",
+              "modo": "audio",
+              "etiqueta": "Pieza de la semana"
+            }
           },
           {
             "tipo": "repertorio",
@@ -424,7 +449,12 @@
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros."
+          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "herramienta": {
+            "tipo": "grabadora",
+            "modo": "audio",
+            "etiqueta": "Criterios de la zona"
+          }
         },
         {
           "tipo": "repaso",
@@ -551,7 +581,12 @@
           {
             "tipo": "grabacion",
             "minutos": 20,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md)."
+            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "herramienta": {
+              "tipo": "grabadora",
+              "modo": "audio",
+              "etiqueta": "Pieza de la semana"
+            }
           },
           {
             "tipo": "repertorio",
@@ -573,7 +608,12 @@
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros."
+          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "herramienta": {
+            "tipo": "grabadora",
+            "modo": "audio",
+            "etiqueta": "Criterios de la zona"
+          }
         },
         {
           "tipo": "repaso",
@@ -699,7 +739,12 @@
           {
             "tipo": "grabacion",
             "minutos": 20,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md)."
+            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "herramienta": {
+              "tipo": "grabadora",
+              "modo": "audio",
+              "etiqueta": "Pieza de la semana"
+            }
           },
           {
             "tipo": "repertorio",
@@ -721,7 +766,12 @@
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros."
+          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "herramienta": {
+            "tipo": "grabadora",
+            "modo": "audio",
+            "etiqueta": "Criterios de la zona"
+          }
         },
         {
           "tipo": "repaso",
@@ -848,7 +898,12 @@
           {
             "tipo": "grabacion",
             "minutos": 20,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md)."
+            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "herramienta": {
+              "tipo": "grabadora",
+              "modo": "audio",
+              "etiqueta": "Pieza de la semana"
+            }
           },
           {
             "tipo": "repertorio",
@@ -870,7 +925,12 @@
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros."
+          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "herramienta": {
+            "tipo": "grabadora",
+            "modo": "audio",
+            "etiqueta": "Criterios de la zona"
+          }
         },
         {
           "tipo": "repaso",
@@ -997,7 +1057,12 @@
           {
             "tipo": "grabacion",
             "minutos": 25,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md)."
+            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "herramienta": {
+              "tipo": "grabadora",
+              "modo": "audio",
+              "etiqueta": "Pieza de la semana"
+            }
           },
           {
             "tipo": "repertorio",
@@ -1019,7 +1084,12 @@
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros."
+          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "herramienta": {
+            "tipo": "grabadora",
+            "modo": "audio",
+            "etiqueta": "Criterios de la zona"
+          }
         },
         {
           "tipo": "repaso",
@@ -1141,7 +1211,12 @@
           {
             "tipo": "grabacion",
             "minutos": 25,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md)."
+            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "herramienta": {
+              "tipo": "grabadora",
+              "modo": "audio",
+              "etiqueta": "Pieza de la semana"
+            }
           },
           {
             "tipo": "repertorio",
@@ -1163,7 +1238,12 @@
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros."
+          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "herramienta": {
+            "tipo": "grabadora",
+            "modo": "audio",
+            "etiqueta": "Criterios de la zona"
+          }
         },
         {
           "tipo": "repaso",

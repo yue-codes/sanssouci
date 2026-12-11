@@ -3,7 +3,7 @@
  * @component PantallaPanel
  * El panel como la pantalla de tu personaje: saludo, el día del plan, tu rango,
  * el minimapa con tu posición, la sesión de hoy y un marcador (racha, sesiones,
- * tiempo, logros, jefes). Debajo, tu partitura de 90 días, las canciones más
+ * tiempo, logros, jefes), con el aviso de tomas sin escuchar. Debajo, tu partitura de 90 días, las canciones más
  * cerca de abrirse, las misiones de tu zona y tu próximo jefe.
  *
  * Solo pinta: recibe el progreso ya cargado. La página `/panel` lo saca de
@@ -23,6 +23,7 @@ import BarraMisiones from "@/components/logros/BarraMisiones.astro";
 import ListaMisiones from "@/components/logros/ListaMisiones.astro";
 import AnuncioJefe from "@/components/jefes/AnuncioJefe.astro";
 import ProximasCanciones from "@/components/canciones/ProximasCanciones.astro";
+import RecordatorioTomas from "@/components/herramientas/RecordatorioTomas";
 import type { Contenido } from "@/lib/contenido";
 import type { Progreso } from "@/lib/progreso";
 import type { DiaCompletado } from "@/lib/progreso-usuario";
@@ -150,6 +151,7 @@ const rutina =
       {atrasada !== undefined && hoy !== null && <ControlPlan modo="retomar" desde={atrasada} hoy={hoy} error={errorPlan} class="mb-4 backdrop-blur-md" />}
       {antesDelDia1 && <AvisoArranque arranque={c.arranque} class="mb-4 bg-fondo/85 backdrop-blur-md" />}
       {rutina && <AvisoRutina sesion={rutina} class="mb-4 bg-fondo/85 backdrop-blur-md" />}
+      <RecordatorioTomas client:idle class="mb-4 bg-fondo/85 backdrop-blur-md" />
       <ResumenSesion
         dia={sesion}
         fecha={inicio ? fechaDelDia(inicio, sesion.data.numero) : undefined}

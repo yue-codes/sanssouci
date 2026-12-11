@@ -1,12 +1,14 @@
 import type { ComponentType } from "preact";
 import { useSignal } from "@preact/signals";
 import { useId, useRef } from "preact/hooks";
-import { Activity, Timer, X } from "lucide-preact";
+import { Activity, Mic, Timer, X } from "lucide-preact";
 import { HERRAMIENTAS_LISTAS, NOMBRE_HERRAMIENTA, detalleHerramienta, type Herramienta, type TipoHerramienta } from "@/lib/herramientas";
 
 interface Props {
   /** La herramienta del bloque, con sus ajustes. */
   herramienta: Herramienta;
+  /** Día del plan del bloque (la grabadora lo guarda con la toma). Sin él: semana 0 o rutina. */
+  dia?: number;
 }
 
 /**
@@ -14,7 +16,7 @@ interface Props {
  * al abrirla (`import()`), no con la misión: así la página de cada día no pesa más.
  * Crece con cada paso de la fase 9.
  */
-const CARGAR: Partial<Record<TipoHerramienta, (h: Herramienta) => Promise<{ Componente: ComponentType<any>; props: object }>>> = {
+const CARGAR: Partial<Record<TipoHerramienta, (h: Herramienta, dia?: number) => Promise<{ Componente: ComponentType<any>; props: object }>>> = {
   metronomo: async (h) => {
     const { default: Componente } = await import("./Metronomo");
     return { Componente, props: h.tipo === "metronomo" ? { bpm: h.bpm, compas: h.compas, subdivision: h.subdivision } : {} };
@@ -26,19 +28,19 @@ const CARGAR: Partial<Record<TipoHerramienta, (h: Herramienta) => Promise<{ Comp
 };
 
 /** Icono del botón de cada herramienta (el del metrónomo, para las que no tengan uno). */
-const ICONO: Partial<Record<TipoHerramienta, typeof Timer>> = { metronomo: Timer, afinador: Activity };
+const ICONO: Partial<Record<TipoHerramienta, typeof Timer>> = { metronomo: Timer, afinador: Activity, grabadora: Mic };
 
 /**
  * @component PanelHerramienta (dentro de la isla `MisionDelDia`)
  * El botón «Abrir metrónomo (♩ = 60)» o «Abrir afinador» de un bloque y el panel (`<dialog>`) donde se abre la
  * herramienta ya preparada con los ajustes del bloque. En el teléfono ocupa toda la pantalla.
- * Al cerrarlo, la herramienta se desmonta (y para su sonido). No pinta nada si la herramienta
+ * Al cerrarlo, la herramienta se desmonta (y para su sonido; la grabadora guarda la toma en curso). No pinta nada si la herramienta
  * aún no está construida (`HERRAMIENTAS_LISTAS`).
  *
  * Accesibilidad: `<dialog>` modal nativo (atrapa el foco y se cierra con Esc), con título
  * (`aria-labelledby`) y botón de cerrar con etiqueta.
  */
-export default function PanelHerramienta({ herramienta }: Props) {
+export default function PanelHerramienta({ herramienta, dia }: Props) {
   const dialogo = useRef<HTMLDialogElement>(null);
   const contenido = useSignal<{ Componente: ComponentType<any>; props: object } | null>(null);
   const error = useSignal(false);
@@ -53,7 +55,7 @@ export default function PanelHerramienta({ herramienta }: Props) {
   async function abrir() {
     dialogo.current?.showModal();
     try {
-      contenido.value = await CARGAR[herramienta.tipo]!(herramienta);
+      contenido.value = await CARGAR[herramienta.tipo]!(herramienta, dia);
     } catch (e) {
       console.error("[PanelHerramienta]", e);
       error.value = true;

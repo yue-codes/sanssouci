@@ -1,0 +1,20 @@
+---
+/**
+ * Página /herramientas/grabadora: la grabadora suelta (audio o video), con todas tus tomas
+ * para escucharlas, compararlas, descargarlas o borrarlas. Las tomas grabadas aquí no llevan
+ * día del plan (las de la misión, sí). Estática: las tomas viven en el navegador.
+ */
+import Base from "@/layouts/Base.astro";
+import MigasDePan from "@/components/ui/MigasDePan.astro";
+import Grabadora from "@/components/herramientas/Grabadora";
+---
+
+<Base titulo="Grabadora" descripcion="Graba tus tomas en audio o video, escúchalas y compáralas. Se guardan solo en tu navegador.">
+  <div class="py-10 sm:py-14">
+    <MigasDePan items={[{ texto: "Herramientas", href: "/herramientas" }, { texto: "Grabadora" }]} />
+    <h1 class="mt-6 text-5xl sm:text-6xl">Grabadora</h1>
+    <div class="mt-8 max-w-xl rounded-md border border-borde bg-superficie p-5 sm:p-8">
+      <Grabadora client:load />
+    </div>
+  </div>
+</Base>

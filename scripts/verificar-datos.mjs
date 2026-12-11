@@ -89,7 +89,8 @@ for (const j of jefes.filter((x) => x.arreglo)) {
 }
 
 // 5. Herramientas de los bloques (fase 9): lo que Zod no ve. El rango de lectura va de grave
-//    a agudo y el logro que se prueba existe. (Tempo, compás e intervalos ya los valida Zod.)
+//    a agudo, el logro que se prueba existe y la toma con la que se compara puede existir.
+//    (Tempo, compás e intervalos ya los valida Zod.)
 const idsLogros = new Set(leer("logros").map((l) => l.id));
 const bloquesCon = [
   ...dias.flatMap((d) => d.bloques.map((b) => [d.id, b])),
@@ -104,6 +105,17 @@ for (const [donde, { herramienta: h }] of bloquesCon) {
     } catch (e) {
       check(false, `${donde}: ${e.message}`);
     }
+  }
+}
+
+// La grabadora compara con la toma de otro día: ese día es anterior y tiene un bloque que graba
+// (si no, nunca habría toma con la que comparar).
+const diasQueGraban = new Set(dias.filter((d) => d.bloques.some((b) => b.herramienta?.tipo === "grabadora")).map((d) => d.numero));
+for (const d of dias) {
+  for (const { herramienta: h } of d.bloques) {
+    if (h?.tipo !== "grabadora" || !h.compararCon) continue;
+    check(h.compararCon < d.numero, `${d.id}: compara con la toma del día ${h.compararCon}, que no es anterior.`);
+    check(diasQueGraban.has(h.compararCon), `${d.id}: compara con la toma del día ${h.compararCon}, pero ese día no tiene grabadora.`);
   }
 }
 
