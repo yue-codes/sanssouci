@@ -5,8 +5,7 @@ import type { AbcElem, MidiBuffer, NoteTimingEvent, TimingCallbacks, TuneObject 
 import { activarAudio } from "@/lib/audio/contexto";
 import { compasesDeAbc, extraerCompases, tonalidadTranspuesta, type Compas, type Trozo } from "@/lib/abc";
 import { campoAbc, diaEnQueCabe, rangoDeAbc } from "@/lib/notas";
-
-type Abcjs = typeof import("abcjs");
+import { cargarAbcjs } from "@/lib/cargar-abcjs";
 
 interface Props {
   /** Id de la melodía: el ancla de la página es `#pieza-<id>` y la memoria del navegador la usa de clave. */
@@ -34,14 +33,6 @@ const PASO_REGLA = 4;
 const TEMPO_MIN = 30;
 /** Tonalidades con bemoles en la armadura cuyo nombre no lleva «♭». */
 const CON_BEMOLES_SIN_NOMBRE = ["Fa mayor", "Re menor", "Sol menor", "Do menor", "Fa menor"];
-
-// abcjs pesa: se descarga una sola vez y solo en las páginas que tienen partitura.
-let promesaAbcjs: Promise<Abcjs> | undefined;
-function cargarAbcjs(): Promise<Abcjs> {
-  // abcjs es CommonJS: según el empaquetador, las funciones llegan en `default` o sueltas.
-  promesaAbcjs ??= import("abcjs").then((m) => ((m as { default?: Abcjs }).default ?? m) as Abcjs);
-  return promesaAbcjs;
-}
 
 /** Tempo (negras por minuto) escrito en la partitura (`Q:1/4=60`), o 60. */
 function tempoDeAbc(abc: string): number {

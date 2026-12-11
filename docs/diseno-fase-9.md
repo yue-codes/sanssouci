@@ -143,7 +143,7 @@ Lo más probable es que practique con el teléfono en el atril:
 | **9b** ✅ | `Partitura`: **trozos en bucle + regla de 3** y **transportar**. `src/lib/abc.ts` y `pnpm probar`. | Las piezas desde el día 10 |
 | **9c** ✅ | **Afinador** (libre, ciego, notas largas) con `afinacion.ts` probado; botón de logro. | El afinador aparece desde el día 12 |
 | **9d** ✅ | **Grabadora** (IndexedDB), comparar A/B, recordatorio en el panel. | Primera toma el día 13 |
-| **9e** | **Lectura de notas** y **primera vista**. | Los tests de lectura (días 1, 6, 13, 19, 27) |
+| **9e** ✅ | **Lectura de notas** y **primera vista**. | Los tests de lectura (días 1, 6, 13, 19, 27) |
 | **9f** | **Intervalos** y **dictado**. | Oído desde el día 9 |
 | **8d** | (De la fase 8.) Logros nuevos, piezas en `/repertorio`, `docs/plan.md`. | — |
 | **9g** | **Digitaciones** (datos contrastados con el libro) y clic en nota. | Cuando tenga el libro |

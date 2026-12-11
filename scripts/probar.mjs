@@ -10,7 +10,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { compasesDeAbc, extraerCompases, tonalidadTranspuesta } from "../src/lib/abc.ts";
-import { diaEnQueCabe, notasDeAbc, rangoDeAbc } from "../src/lib/notas.ts";
+import { diaEnQueCabe, notasDeAbc, notasHastaDia, rangoDeAbc } from "../src/lib/notas.ts";
+import { azar, letraAbc, melodiaPrimeraVista, notasNaturales, serieDeNotas } from "../src/lib/ejercicios.ts";
 import { cuandoSeGrabo, extensionDeTipo, formatoDeGrabacion, nombreDeArchivo, tamanoLegible, tomaDelDia, tomasSinEscuchar } from "../src/lib/tomas.ts";
 import { SIN_NOTA_LARGA, detectarAltura, frecuenciaDeNota, juicioDeCents, notaDeFrecuencia, segundosSostenidos, seguirNotaLarga } from "../src/lib/afinacion.ts";
 
@@ -216,3 +217,54 @@ test("compararCon apunta a un día anterior que graba", () => {
     if (c) assert.ok(c < d.numero && graban.has(c), `${d.id} compara con el día ${c}`);
   }
 });
+
+// ─── Ejercicios: lectura y primera vista (9e) ───────────────────────────────────────
+
+test("azar con la misma semilla da lo mismo", () => {
+  const a = azar(1234), b = azar(1234);
+  const xs = Array.from({ length: 5 }, () => a());
+  assert.deepEqual(Array.from({ length: 5 }, () => b()), xs);
+  assert.ok(xs.every((x) => x >= 0 && x < 1));
+});
+
+test("notasNaturales y letraAbc", () => {
+  assert.deepEqual(notasNaturales(60, 72), [60, 62, 64, 65, 67, 69, 71, 72]);
+  assert.equal(notasNaturales(60, 96).length, 22); // Do4–Do7
+  assert.deepEqual([59, 60, 71, 72, 84, 96].map(letraAbc), ["B,", "C", "B", "c", "c'", "c''"]);
+});
+
+test("serieDeNotas no repite la misma nota seguida", () => {
+  const serie = serieDeNotas(azar(5), notasNaturales(60, 96), 200);
+  assert.equal(serie.length, 200);
+  for (let i = 1; i < serie.length; i++) assert.notEqual(serie[i], serie[i - 1]);
+});
+
+test("cada melodía de primera vista usa solo notas de ese día, llena sus compases y acaba en la tónica", () => {
+  for (const dia of [12, 23, 37, 44, 72, 90]) {
+    const delDia = [...notasHastaDia(dia)];
+    for (let semilla = 0; semilla < 40; semilla++) {
+      for (const compas of ["4/4", "3/4"]) {
+        const m = melodiaPrimeraVista(azar(semilla), { notas: delDia, compases: 8, compas, tempo: 60, corcheas: dia >= 40 });
+        const permitidas = delDia.length >= 5 ? delDia : [60, 62, 64, 65, 67, 69, 71, 72];
+        // Lo que dibuja abcjs (con la armadura aplicada) son las mismas notas.
+        assert.deepEqual(notasDeAbc(m.abc), m.compases.flat().map((n) => n.midi), `día ${dia}, semilla ${semilla}`);
+        for (const n of m.compases.flat()) assert.ok(permitidas.includes(n.midi), `día ${dia}: ${n.midi} no se sabe aún`);
+        assert.equal(m.compases.length, 8);
+        for (const c of m.compases) assert.equal(c.reduce((s, n) => s + n.corcheas, 0), compas === "3/4" ? 6 : 8);
+        const ultima = m.compases.at(-1).at(-1);
+        assert.ok(ultima.corcheas >= 4, "termina en una nota larga");
+        if (!dia || dia < 40) assert.ok(m.compases.flat().every((n) => n.corcheas !== 1), "sin corcheas antes del día 40");
+        const tonica = { "Do mayor": 0, "Sol mayor": 7, "Fa mayor": 5, "Re mayor": 2 }[m.tonalidad];
+        assert.equal(ultima.midi % 12, tonica);
+        assert.equal(compasesDeAbc(m.abc).length, 8);
+      }
+    }
+  }
+});
+
+test("las melodías se dibujan con abcjs sin avisos", () => {
+  const m = melodiaPrimeraVista(azar(3), { notas: [...notasHastaDia(44)], compases: 8, compas: "4/4", tempo: 60, corcheas: true });
+  const [t] = abcjs.parseOnly(m.abc);
+  assert.equal(t.warnings?.length ?? 0, 0, t.warnings?.join("\n"));
+});
+

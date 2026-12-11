@@ -102,6 +102,9 @@ for (const [donde, { herramienta: h }] of bloquesCon) {
   if (h.tipo === "lectura") {
     try {
       check(midiDeNota(h.desde) < midiDeNota(h.hasta), `${donde}: la lectura va de ${h.desde} a ${h.hasta} (debe ir de grave a agudo).`);
+      // Los talentos de lectura con meta («en menos de 40 s») la necesitan para comprobarse;
+      // el del test inicial solo pide hacerlo.
+      if (h.logro && h.logro !== "logro-test-lectura") check(h.segundos !== undefined, `${donde}: la lectura da «${h.logro}» pero no tiene meta de tiempo (segundos).`);
     } catch (e) {
       check(false, `${donde}: ${e.message}`);
     }

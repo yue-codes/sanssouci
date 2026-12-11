@@ -1,0 +1,18 @@
+---
+/**
+ * Página /herramientas/primera-vista: melodías nuevas para leer a primera vista, con las notas que eliges. Desde la misión usa solo las notas que ya tocas ese día. Estática: cada melodía se genera en el navegador.
+ */
+import Base from "@/layouts/Base.astro";
+import MigasDePan from "@/components/ui/MigasDePan.astro";
+import PrimeraVista from "@/components/herramientas/PrimeraVista";
+---
+
+<Base titulo="Primera vista" descripcion="Melodías nuevas al azar para leer a primera vista, que suenan para comprobarlas.">
+  <div class="py-10 sm:py-14">
+    <MigasDePan items={[{ texto: "Herramientas", href: "/herramientas" }, { texto: "Primera vista" }]} />
+    <h1 class="mt-6 text-5xl sm:text-6xl">Primera vista</h1>
+    <div class="mt-8 max-w-xl rounded-md border border-borde bg-superficie p-5 sm:p-8">
+      <PrimeraVista client:load nivelTitulo={2} />
+    </div>
+  </div>
+</Base>

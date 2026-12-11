@@ -1,7 +1,7 @@
 import type { ComponentType } from "preact";
 import { useSignal } from "@preact/signals";
 import { useId, useRef } from "preact/hooks";
-import { Activity, Mic, Timer, X } from "lucide-preact";
+import { Activity, BookOpen, Mic, Music, Timer, X } from "lucide-preact";
 import { HERRAMIENTAS_LISTAS, NOMBRE_HERRAMIENTA, detalleHerramienta, type Herramienta, type TipoHerramienta } from "@/lib/herramientas";
 
 interface Props {
@@ -25,10 +25,22 @@ const CARGAR: Partial<Record<TipoHerramienta, (h: Herramienta, dia?: number) => 
     const { default: Componente } = await import("./Afinador");
     return { Componente, props: h.tipo === "afinador" ? { modo: h.modo, segundos: h.segundos, tolerancia: h.tolerancia, logro: h.logro } : {} };
   },
+  grabadora: async (h, dia) => {
+    const { default: Componente } = await import("./Grabadora");
+    return { Componente, props: h.tipo === "grabadora" ? { modo: h.modo, etiqueta: h.etiqueta, compararCon: h.compararCon, dia } : {} };
+  },
+  lectura: async (h) => {
+    const { default: Componente } = await import("./LectorNotas");
+    return { Componente, props: h.tipo === "lectura" ? { desde: h.desde, hasta: h.hasta, cantidad: h.cantidad, segundos: h.segundos, logro: h.logro } : {} };
+  },
+  "primera-vista": async (h, dia) => {
+    const { default: Componente } = await import("./PrimeraVista");
+    return { Componente, props: h.tipo === "primera-vista" ? { compases: h.compases, tempo: h.tempo, compas: h.compas, dia } : {} };
+  },
 };
 
 /** Icono del botón de cada herramienta (el del metrónomo, para las que no tengan uno). */
-const ICONO: Partial<Record<TipoHerramienta, typeof Timer>> = { metronomo: Timer, afinador: Activity, grabadora: Mic };
+const ICONO: Partial<Record<TipoHerramienta, typeof Timer>> = { metronomo: Timer, afinador: Activity, grabadora: Mic, lectura: BookOpen, "primera-vista": Music };
 
 /**
  * @component PanelHerramienta (dentro de la isla `MisionDelDia`)

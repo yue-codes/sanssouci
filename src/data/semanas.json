@@ -37,7 +37,12 @@
           {
             "tipo": "lectura",
             "minutos": 15,
-            "actividad": "Lee melodías nuevas de 8 compases en el registro grave."
+            "actividad": "Lee melodías nuevas de 8 compases en el registro grave.",
+            "herramienta": {
+              "tipo": "primera-vista",
+              "compases": 8,
+              "tempo": 60
+            }
           },
           {
             "tipo": "tecnica",
@@ -200,7 +205,12 @@
           {
             "tipo": "lectura",
             "minutos": 10,
-            "actividad": "Primera vista: 8 compases nuevos y fáciles."
+            "actividad": "Primera vista: 8 compases nuevos y fáciles.",
+            "herramienta": {
+              "tipo": "primera-vista",
+              "compases": 8,
+              "tempo": 60
+            }
           }
         ]
       },
@@ -349,7 +359,12 @@
           {
             "tipo": "lectura",
             "minutos": 10,
-            "actividad": "Primera vista: 8 compases."
+            "actividad": "Primera vista: 8 compases.",
+            "herramienta": {
+              "tipo": "primera-vista",
+              "compases": 8,
+              "tempo": 60
+            }
           },
           {
             "tipo": "teoria",

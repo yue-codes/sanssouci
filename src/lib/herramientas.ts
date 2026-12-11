@@ -66,6 +66,7 @@ export const esquemaHerramienta = z.discriminatedUnion("tipo", [
     tipo: z.literal("primera-vista"),
     compases: z.number().int().min(2).max(8),
     tempo: tempo.optional(),
+    compas: z.enum(["3/4", "4/4"]).optional(),
   }),
   z.object({
     tipo: z.literal("intervalos"),
@@ -87,9 +88,9 @@ export type TipoHerramienta = Herramienta["tipo"];
 
 /**
  * Herramientas ya construidas: solo de estas enseña botón la misión. Crece con cada paso
- * de la fase 9 (9a: metrónomo; 9c: afinador; 9d: grabadora).
+ * de la fase 9 (9a: metrónomo; 9c: afinador; 9d: grabadora; 9e: lectura y primera vista).
  */
-export const HERRAMIENTAS_LISTAS: readonly TipoHerramienta[] = ["metronomo", "afinador", "grabadora"];
+export const HERRAMIENTAS_LISTAS: readonly TipoHerramienta[] = ["metronomo", "afinador", "grabadora", "lectura", "primera-vista"];
 
 /** Nombre de cada herramienta, para botones y títulos. */
 export const NOMBRE_HERRAMIENTA: Record<TipoHerramienta, string> = {
@@ -122,7 +123,9 @@ export function detalleHerramienta(h: Herramienta): string {
         .filter(Boolean)
         .join(" · ");
     case "lectura":
-      return `${h.cantidad} notas, ${h.desde}–${h.hasta}`;
+      return [`${h.cantidad} notas, ${h.desde}–${h.hasta}`, h.segundos ? `< ${h.segundos} s` : undefined].filter(Boolean).join(" · ");
+    case "primera-vista":
+      return [`${h.compases} compases`, h.compas, h.tempo ? `♩ = ${h.tempo}` : undefined].filter(Boolean).join(" · ");
     case "afinador":
       return h.modo === "notas-largas" ? `notas largas · ${h.segundos ?? 8} s` : h.modo === "ciego" ? "a ciegas" : "";
     case "grabadora":

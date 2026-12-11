@@ -13,7 +13,7 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 *Sesión 1 · 45 min* — Medir de dónde partes y conocer el pentagrama.
 
 - [ ] **respiracion** (8 min): Respiración diafragmática acostado: un libro sobre el abdomen; inhala 4 tiempos y exhala 6, sin subir los hombros.
-- [ ] **lectura** (15 min): TEST INICIAL: identifica notas en clave de sol de Do4 a Do7 (incluye líneas adicionales) durante 2 min. Anota aciertos, errores y en qué zona fallas. *(musictheory.net (Exercises → Note Identification))*
+- [ ] **lectura** (15 min): TEST INICIAL: identifica 30 notas en clave de sol de Do4 a Do7 (incluye líneas adicionales) con la herramienta de lectura. Apunta aciertos, tiempo y en qué zona fallas. *(musictheory.net (Exercises → Note Identification))*
 - [ ] **teoria** (12 min): Pentagrama, clave de sol, líneas (Mi-Sol-Si-Re-Fa) y espacios (Fa-La-Do-Mi).
 - [ ] **escucha** (10 min): Escucha una grabación de James Galway y anota 3 cosas de su sonido.
 

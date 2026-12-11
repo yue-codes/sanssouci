@@ -1,7 +1,7 @@
 import { useSignal } from "@preact/signals";
 import { useEffect, useRef } from "preact/hooks";
-import { actions } from "astro:actions";
-import { Check, Mic, MicOff, Minus, Plus, RotateCcw, Trophy } from "lucide-preact";
+import { Check, Mic, MicOff, Minus, Plus, RotateCcw } from "lucide-preact";
+import BotonLogro from "./BotonLogro";
 import { activarAudio } from "@/lib/audio/contexto";
 import { abrirMicrofono, ErrorMicrofono, TAMANO_LECTURA, type Microfono } from "@/lib/audio/microfono";
 import {
@@ -101,7 +101,7 @@ const claseOpcion = (activa: boolean) =>
  *   (los aciertos de la sesión se cuentan).
  * - **Notas largas:** mide si la nota se mantiene dentro de ±`tolerancia` cents durante
  *   `segundos`. Las notas que lo cumplen se apuntan y, si la prueba es de un talento, deja
- *   conseguirlo (acción `conseguirLogro`).
+ *   conseguirlo (`BotonLogro`).
  *
  * La altura la calcula `@/lib/afinacion` (YIN). El La4 de referencia se ajusta y se recuerda
  * en el navegador. El micrófono se pide al pulsar «Empezar»; el audio no sale del teléfono.
@@ -134,8 +134,6 @@ export default function Afinador({ modo: modoInicial = "libre", segundos = 8, to
   // Notas largas
   const notaLarga = useSignal<NotaLarga>(SIN_NOTA_LARGA);
   const conseguidas = useSignal<NotaConseguida[]>([]);
-  const estadoLogro = useSignal<"" | "guardando" | "hecho">("");
-  const errorLogro = useSignal("");
 
   const margen = tolerancia ?? (modo.value === "notas-largas" ? 15 : 10);
 
@@ -244,19 +242,6 @@ export default function Afinador({ modo: modoInicial = "libre", segundos = 8, to
     intentos.value++;
     if (dijiste === real) aciertos.value++;
     anuncio.value = `${dijiste === real ? "Acertaste" : "No"}: ${textoLectura(medida)}.`;
-  }
-
-  async function conseguirLogro() {
-    if (!logro) return;
-    estadoLogro.value = "guardando";
-    errorLogro.value = "";
-    const { error: e } = await actions.conseguirLogro({ logro });
-    if (e) {
-      errorLogro.value = e.message;
-      estadoLogro.value = "";
-    } else {
-      estadoLogro.value = "hecho";
-    }
   }
 
   // Al volver a la pestaña el navegador suelta la pantalla encendida: se vuelve a pedir.
@@ -394,21 +379,7 @@ export default function Afinador({ modo: modoInicial = "libre", segundos = 8, to
             </div>
           )}
           {logro && conseguidas.value.length > 0 && (
-            <div class="rounded-md border border-borde bg-superficie/60 p-4">
-              {estadoLogro.value === "hecho" ? (
-                <p class="flex items-center gap-2 font-semibold text-exito" role="status">
-                  <Trophy size={18} aria-hidden="true" /> Talento conseguido. Lo verás en el árbol.
-                </p>
-              ) : (
-                <>
-                  <p class="text-sm text-tenue">¿Pasaste ya todas las notas que pide el talento? Entonces es tuyo.</p>
-                  <button type="button" onClick={conseguirLogro} disabled={estadoLogro.value === "guardando"} class="boton mt-3">
-                    <Trophy size={16} aria-hidden="true" /> {estadoLogro.value === "guardando" ? "Guardando…" : "Conseguir el talento"}
-                  </button>
-                  {errorLogro.value && <p role="alert" class="mt-2 text-sm text-peligro">{errorLogro.value}</p>}
-                </>
-              )}
-            </div>
+            <BotonLogro logro={logro} texto="¿Pasaste ya todas las notas que pide el talento? Entonces es tuyo." />
           )}
         </div>
       )}

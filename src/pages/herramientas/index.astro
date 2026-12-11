@@ -5,7 +5,7 @@
  * Las que aún no están construidas se enseñan con el paso en que llegan.
  * Estática: no depende de quién visita.
  */
-import { Activity, BookOpen, Ear, Hand, Mic, PenLine, Repeat, Timer } from "lucide-preact";
+import { Activity, BookOpen, Ear, Hand, Mic, Music, PenLine, Repeat, Timer } from "lucide-preact";
 import Base from "@/layouts/Base.astro";
 import { HERRAMIENTAS_LISTAS, type TipoHerramienta } from "@/lib/herramientas";
 
@@ -15,7 +15,8 @@ const TARJETAS: { titulo: string; texto: string; Icono: typeof Timer; tipo?: Tip
   { titulo: "Trozos en bucle y transportar", texto: "Dentro de cada partitura: elige compases, repítelos con la regla de 3 y cambia la tonalidad.", Icono: Repeat, href: "/partituras", paso: "9b" },
   { titulo: "Afinador", texto: "Con el micrófono: libre, a ciegas y prueba de notas largas.", Icono: Activity, tipo: "afinador", href: "/herramientas/afinador", paso: "9c" },
   { titulo: "Grabadora", texto: "La toma del día, en audio o video, guardada solo en tu navegador.", Icono: Mic, tipo: "grabadora", href: "/herramientas/grabadora", paso: "9d" },
-  { titulo: "Lectura y primera vista", texto: "Notas contra reloj y melodías nuevas con las notas que ya sabes.", Icono: BookOpen, tipo: "lectura", paso: "9e" },
+  { titulo: "Lectura de notas", texto: "Notas contra reloj en el pentagrama: aciertos, tiempo y en qué notas fallas.", Icono: BookOpen, tipo: "lectura", href: "/herramientas/lectura", paso: "9e" },
+  { titulo: "Primera vista", texto: "Una melodía nueva cada vez, con las notas que ya sabes, para leerla y comprobarla.", Icono: Music, tipo: "primera-vista", href: "/herramientas/primera-vista", paso: "9e" },
   { titulo: "Intervalos y dictado", texto: "Oye, reconoce y escribe lo que suena.", Icono: Ear, tipo: "intervalos", paso: "9f" },
   { titulo: "Digitaciones", texto: "Toca una nota de la partitura y mira qué llaves se pulsan.", Icono: Hand, paso: "9g" },
   { titulo: "Editor de transcripción", texto: "Escribe lo que oyes y escúchalo al momento.", Icono: PenLine, paso: "9h" },

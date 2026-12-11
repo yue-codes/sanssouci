@@ -16,8 +16,15 @@
       {
         "tipo": "lectura",
         "minutos": 15,
-        "actividad": "TEST INICIAL: identifica notas en clave de sol de Do4 a Do7 (incluye líneas adicionales) durante 2 min. Anota aciertos, errores y en qué zona fallas.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
+        "actividad": "TEST INICIAL: identifica 30 notas en clave de sol de Do4 a Do7 (incluye líneas adicionales) con la herramienta de lectura. Apunta aciertos, tiempo y en qué zona fallas.",
+        "recurso": "musictheory.net (Exercises → Note Identification)",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Do4",
+          "hasta": "Do7",
+          "cantidad": 30,
+          "logro": "logro-test-lectura"
+        }
       },
       {
         "tipo": "teoria",
@@ -184,7 +191,13 @@
         "tipo": "repaso",
         "minutos": 10,
         "actividad": "Mini-test de lectura (2 min) y compáralo con el día 1.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
+        "recurso": "musictheory.net (Exercises → Note Identification)",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Do4",
+          "hasta": "Do7",
+          "cantidad": 15
+        }
       },
       {
         "tipo": "sonido",
@@ -406,7 +419,11 @@
       {
         "tipo": "lectura",
         "minutos": 10,
-        "actividad": "Primera vista: canta una melodía nueva de 4 compases con el nombre de las notas."
+        "actividad": "Primera vista: canta una melodía nueva de 4 compases con el nombre de las notas.",
+        "herramienta": {
+          "tipo": "primera-vista",
+          "compases": 4
+        }
       },
       {
         "tipo": "escucha",
@@ -433,12 +450,25 @@
         "tipo": "repaso",
         "minutos": 10,
         "actividad": "Test de Do4 a Do7: meta de 20 notas en menos de 60 s.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
+        "recurso": "musictheory.net (Exercises → Note Identification)",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Do4",
+          "hasta": "Do7",
+          "cantidad": 20,
+          "segundos": 60,
+          "logro": "logro-lectura-agudas"
+        }
       },
       {
         "tipo": "revision",
         "minutos": 10,
-        "actividad": "Autoevaluación con video: grábate de frente y de lado tocando Hot Cross Buns y notas largas Si-La-Sol-Do (1 min). Revísalo con la lista de postura y embocadura de docs/plan.md (hombros, muñecas, cabeza, labios, apertura) y anota 2 cosas a corregir."
+        "actividad": "Autoevaluación con video: grábate de frente y de lado tocando Hot Cross Buns y notas largas Si-La-Sol-Do (1 min). Revísalo con la lista de postura y embocadura de docs/plan.md (hombros, muñecas, cabeza, labios, apertura) y anota 2 cosas a corregir.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "video",
+          "etiqueta": "Postura día 13"
+        }
       },
       {
         "tipo": "repertorio",
@@ -675,7 +705,14 @@
         "tipo": "lectura",
         "minutos": 10,
         "actividad": "Test de lectura de mitad de fase: compáralo con el del día 1.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
+        "recurso": "musictheory.net (Exercises → Note Identification)",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Do4",
+          "hasta": "Do7",
+          "cantidad": 20,
+          "segundos": 60
+        }
       },
       {
         "tipo": "oido",
@@ -728,9 +765,9 @@
         "minutos": 6,
         "actividad": "LECTURA TOCANDO: 4 compases nuevos a primera vista en la flauta (inventa o busca una melodía con Mi4–Re5), a ♩ = 50 sin pararte.",
         "herramienta": {
-          "tipo": "metronomo",
-          "bpm": 50,
-          "compas": "4/4"
+          "tipo": "primera-vista",
+          "compases": 4,
+          "tempo": 50
         }
       },
       {
@@ -844,9 +881,9 @@
         "minutos": 8,
         "actividad": "Primera vista: 8 compases nuevos cantados a 60.",
         "herramienta": {
-          "tipo": "metronomo",
-          "bpm": 60,
-          "compas": "4/4"
+          "tipo": "primera-vista",
+          "compases": 8,
+          "tempo": 60
         }
       }
     ],
@@ -985,7 +1022,13 @@
       {
         "tipo": "repaso",
         "minutos": 10,
-        "actividad": "Repite el test inicial de lectura del día 1 y compara los resultados."
+        "actividad": "Repite el test inicial de lectura del día 1 y compara los resultados.",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Do4",
+          "hasta": "Do7",
+          "cantidad": 30
+        }
       }
     ],
     "logrosPosibles": [
@@ -1040,9 +1083,9 @@
         "minutos": 10,
         "actividad": "Primera vista cantada: 8 compases nuevos a 60.",
         "herramienta": {
-          "tipo": "metronomo",
-          "bpm": 60,
-          "compas": "4/4"
+          "tipo": "primera-vista",
+          "compases": 8,
+          "tempo": 60
         }
       },
       {
@@ -1197,7 +1240,12 @@
       {
         "tipo": "lectura",
         "minutos": 7,
-        "actividad": "Primera vista cantada: 8 compases."
+        "actividad": "Primera vista cantada: 8 compases.",
+        "herramienta": {
+          "tipo": "primera-vista",
+          "compases": 8,
+          "tempo": 60
+        }
       }
     ],
     "logrosPosibles": [],
@@ -2721,7 +2769,8 @@
           "desde": "Re4",
           "hasta": "La5",
           "cantidad": 20,
-          "segundos": 40
+          "segundos": 40,
+          "logro": "logro-clave-sol"
         }
       },
       {
@@ -2972,7 +3021,8 @@
         "herramienta": {
           "tipo": "primera-vista",
           "compases": 4,
-          "tempo": 60
+          "tempo": 60,
+          "compas": "3/4"
         }
       },
       {
@@ -3726,7 +3776,8 @@
           "desde": "Do4",
           "hasta": "Do7",
           "cantidad": 20,
-          "segundos": 60
+          "segundos": 60,
+          "logro": "logro-lectura-agudas"
         }
       }
     ],

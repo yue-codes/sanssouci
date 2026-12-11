@@ -1,0 +1,18 @@
+---
+/**
+ * Página /herramientas/lectura: el test de lectura suelto: eliges rango, cantidad y meta de tiempo. Los tests del plan (con su meta y su talento) se abren desde su día. Estática: el historial vive en el navegador.
+ */
+import Base from "@/layouts/Base.astro";
+import MigasDePan from "@/components/ui/MigasDePan.astro";
+import LectorNotas from "@/components/herramientas/LectorNotas";
+---
+
+<Base titulo="Lectura de notas" descripcion="Test de lectura de notas en clave de sol contra reloj, con tu historial, dentro de la web.">
+  <div class="py-10 sm:py-14">
+    <MigasDePan items={[{ texto: "Herramientas", href: "/herramientas" }, { texto: "Lectura de notas" }]} />
+    <h1 class="mt-6 text-5xl sm:text-6xl">Lectura de notas</h1>
+    <div class="mt-8 max-w-xl rounded-md border border-borde bg-superficie p-5 sm:p-8">
+      <LectorNotas client:load />
+    </div>
+  </div>
+</Base>
