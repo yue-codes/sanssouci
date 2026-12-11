@@ -6,7 +6,7 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 > Si faltas, no saltes sesiones: retoma por **número de día** (en la web, «Retomar» en el panel).
 
-## Semana 1 · días 1–7 · sin flauta
+## Semana 1 · días 1–7 · llega la flauta
 
 ### Día 1 · Test inicial y pentagrama
 
@@ -44,122 +44,147 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 **Día 4**: descanso.
 
-### Día 5 · La escala mayor
+### Día 5 · Llega la flauta
 
-*Sesión 4 · 45 min* — Entender cómo se construye una escala mayor.
+*Sesión 4 · 47 min* — Revisarla, armarla y sacar el primer sonido con la cabeza sola.
 
-- [ ] **respiracion** (8 min): Inhala 4 tiempos, sopla 'sss' 8 tiempos. Repite 6 veces.
-- [ ] **teoria** (15 min): Fórmula T-T-S-T-T-T-S. Construye la escala de Do mayor y tócala en la guitarra. *(teoria.com (ejercicios en español))*
-- [ ] **lectura** (12 min): Do4–Sol5: meta de menos de 3 s por nota. *(musictheory.net (Exercises → Note Identification))*
-- [ ] **escucha** (10 min): Jean-Pierre Rampal: escucha y compara su sonido con el de Galway.
+- [ ] **revision** (15 min): Revisión al recibirla (lista en docs/plan.md, Guía de la flauta): estado, zapatillas, mecanismo y papeles de la garantía. Graba un video de unboxing como evidencia y anota el plazo de devolución.
+- [ ] **sonido** (12 min): Cabeza sola: primer sonido, tapando el extremo con la palma y con el extremo abierto. 5 bloques de 2 min con descanso entre uno y otro.
+- [ ] **respiracion** (5 min): Inhala 4 tiempos y sopla 'sss' 8 tiempos, 5 veces, sin subir los hombros.
+- [ ] **teoria** (15 min): La escala mayor: fórmula T-T-S-T-T-T-S. Construye la escala de Do mayor y tócala en la guitarra. *(teoria.com (ejercicios en español))*
 
-🏅 Logros posibles: Arquitecto de escalas
+🏅 Logros posibles: Primer aliento, Arquitecto de escalas
+
+> Anota hoy la llegada en tu perfil. Busca ya un técnico de instrumentos de viento (o pregunta en la tienda) que pueda revisarla dentro del plazo de devolución: con las fiestas, pide cita cuanto antes. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 ### Día 6 · Repaso de la semana
 
-*Sesión 5 · 48 min* — Cerrar la semana y medir tu avance.
+*Sesión 5 · 47 min* — Cerrar la primera semana y medir tu avance.
 
 - [ ] **repaso** (10 min): Mini-test de lectura (2 min) y compáralo con el día 1. *(musictheory.net (Exercises → Note Identification))*
-- [ ] **ritmo** (12 min): Lectura rítmica de 8 compases (negras, corcheas y silencios) a 60.
-- [ ] **guitarra** (18 min): Bella Ciao completa de oído en la guitarra.
-- [ ] **escucha** (8 min): Emmanuel Pahud: anota 3 observaciones.
+- [ ] **sonido** (12 min): Cabeza sola frente al espejo: labios relajados, apertura pequeña. Busca un sonido limpio de 4 s.
+- [ ] **ritmo** (10 min): Lectura rítmica de 8 compases (negras, corcheas y silencios) a 60.
+- [ ] **guitarra** (15 min): Bella Ciao completa de oído en la guitarra.
 
 🏅 Logros posibles: Primera semana
 
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
+
 **Día 7**: descanso.
 
-## Semana 2 · días 8–14 · sin flauta
+## Semana 2 · días 8–14 · con flauta
 
-### Día 8 · Las primeras agudas
+### Día 8 · Armar la flauta y las primeras agudas
 
-*Sesión 6 · 47 min* — Leer por encima del pentagrama.
+*Sesión 6 · 55 min* — Sostener la flauta completa con buena postura y leer por encima del pentagrama.
 
-- [ ] **respiracion** (8 min): Soplido 'sss': intenta 15 s parejos.
-- [ ] **lectura** (15 min): Líneas adicionales arriba: La5, Si5 y Do6. Drill de 5 rondas. *(musictheory.net (Exercises → Note Identification))*
-- [ ] **ritmo** (12 min): Puntillo: blanca con puntillo y negra con puntillo, a 60.
-- [ ] **teoria** (12 min): Escala de Sol mayor (Fa#). Escríbela y tócala en guitarra.
+- [ ] **respiracion** (5 min): Soplido 'sss': intenta 15 s parejos.
+- [ ] **sonido** (10 min): Cabeza sola: 4 sonidos de 4 s, tapada y abierta.
+- [ ] **tecnica** (10 min): Flauta completa frente al espejo: armado (la embocadura alineada con la primera llave), posición de las manos y apoyo en tres puntos (barbilla, base del índice izquierdo y pulgar derecho). Sin soplar todavía.
+- [ ] **lectura** (12 min): Líneas adicionales arriba: La5, Si5 y Do6. Drill de 5 rondas. *(musictheory.net (Exercises → Note Identification))*
+- [ ] **ritmo** (10 min): Puntillo: blanca con puntillo y negra con puntillo, a 60.
+- [ ] **teoria** (8 min): Escala de Sol mayor (Fa#). Escríbela y tócala en la guitarra.
 
-### Día 9 · Más arriba
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-*Sesión 7 · 50 min* — Seguir subiendo en la lectura.
+### Día 9 · Primer Si
 
-- [ ] **respiracion** (8 min): Respiración diafragmática de pie, con buena postura.
-- [ ] **lectura** (15 min): Re6 a Sol6. Ve más despacio y sin errores. *(musictheory.net (Exercises → Note Identification))*
-- [ ] **ritmo** (10 min): Ligaduras de prolongación.
+*Sesión 7 · 47 min* — La primera nota con la flauta completa.
+
+- [ ] **respiracion** (5 min): Respiración diafragmática de pie, con la postura de la flauta.
+- [ ] **sonido** (12 min): Si4 con la flauta completa (mano izquierda: pulgar e índice; meñique derecho en la llave de Mi bemol). Notas largas de 4 s, sin apretar los labios (Trevor Wye, Practice Book vol. 1: Tono, primeras páginas).
+- [ ] **lectura** (12 min): Re6 a Sol6. Ve más despacio y sin errores. *(musictheory.net (Exercises → Note Identification))*
+- [ ] **ritmo** (8 min): Ligaduras de prolongación.
 - [ ] **oido** (10 min): Intervalos de 2ª y 3ª al oído. *(teoria.com (ejercicios en español))*
-- [ ] **guitarra** (7 min): Escala de Sol mayor en la guitarra, nombrando las notas.
 
 🏅 Logros posibles: Pulso firme
 
-### Día 10 · Semicorcheas
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-*Sesión 8 · 52 min* — Subdividir el pulso.
+### Día 10 · Si y La
 
-- [ ] **respiracion** (8 min): Soplido 'sss' de 15–20 s.
+*Sesión 8 · 49 min* — La segunda nota y las semicorcheas.
+
+- [ ] **respiracion** (5 min): Soplido 'sss' de 15–20 s.
+- [ ] **sonido** (12 min): Notas largas en Si4 y La4. Pasa de una a otra sin cortar el aire.
 - [ ] **teoria** (10 min): Escalas de Re mayor y Fa mayor (Si bemol).
-- [ ] **ritmo** (12 min): Semicorcheas (4 por pulso) a 60, contando 1-y-2-y…
-- [ ] **lectura** (10 min): Mezcla de Do4 a Sol6. *(musictheory.net (Exercises → Note Identification))*
+- [ ] **ritmo** (10 min): Semicorcheas (4 por pulso) a 60, contando 1-y-2-y…
 - [ ] **oido** (12 min): La Llorona: saca de oído en la guitarra la primera frase.
+
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 **Día 11**: descanso.
 
-### Día 12 · Mapa de dedos
+### Día 12 · Si · La · Sol
 
-*Sesión 9 · 45 min* — Aprender las digitaciones sin flauta.
+*Sesión 9 · 47 min* — La tercera nota y el mapa de dedos en la flauta.
 
-- [ ] **respiracion** (8 min): Soplido 'sss': objetivo 20 s.
-- [ ] **tecnica** (15 min): Postura de la flauta (con un tubo o palo como sustituto) y tabla de digitaciones de Si, La, Sol, Do y Re graves 'al aire'.
-- [ ] **lectura** (12 min): Primera vista: canta una melodía nueva de 4 compases con el nombre de las notas.
-- [ ] **escucha** (10 min): Busca a 3 flautistas en una misma obra (por ejemplo, Syrinx de Debussy) y compáralos.
+- [ ] **respiracion** (5 min): Rutina de respiración: inhala 4, exhala 8, cinco veces.
+- [ ] **sonido** (12 min): Notas largas en Si4, La4 y Sol4 con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla.
+- [ ] **tecnica** (12 min): Digitaciones de Si, La, Sol, Do y Re graves en la flauta, sin soplar: nombra cada nota en voz alta mientras la digitas.
+- [ ] **lectura** (10 min): Primera vista: canta una melodía nueva de 4 compases con el nombre de las notas.
+- [ ] **escucha** (8 min): Busca a 3 flautistas en una misma obra (por ejemplo, Syrinx de Debussy) y compáralos.
 
-🏅 Logros posibles: Aire largo
+🏅 Logros posibles: Respirar desde abajo, Flauta revisada
+
+> Esta semana lleva la flauta al técnico o a la tienda, dentro del plazo de devolución: sellado, ajuste y afinación. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 ### Día 13 · Repaso de la semana
 
-*Sesión 10 · 48 min* — Test de agudas y La Llorona.
+*Sesión 10 · 45 min* — Test de agudas, La Llorona y tu primera autoevaluación de postura.
 
 - [ ] **repaso** (10 min): Test de Do4 a Do7: meta de 20 notas en menos de 60 s. *(musictheory.net (Exercises → Note Identification))*
-- [ ] **ritmo** (10 min): 8 compases con puntillos y semicorcheas a 60.
-- [ ] **guitarra** (20 min): La Llorona completa de oído.
-- [ ] **teoria** (8 min): Repaso: escalas de Do, Sol, Re y Fa.
+- [ ] **revision** (10 min): Autoevaluación con video: grábate de frente y de lado tocando Si-La-Sol 1 min. Revísalo con la lista de postura y embocadura de docs/plan.md (hombros, muñecas, cabeza, labios, apertura) y anota 2 cosas a corregir.
+- [ ] **ritmo** (8 min): 8 compases con puntillos y semicorcheas a 60.
+- [ ] **guitarra** (17 min): La Llorona completa de oído.
 
-🏅 Logros posibles: Clave de sol, Puntillos y ligaduras, Respirar desde abajo
+🏅 Logros posibles: Clave de sol, Puntillos y ligaduras, Aire largo, Postura revisada, Clase de chequeo
+
+> Si puedes, toma estas semanas una clase suelta de chequeo (presencial o en línea): es opcional, pero corrige a tiempo los vicios de embocadura y postura, los más difíciles de quitar después. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 **Día 14**: descanso.
 
-## Semana 3 · días 15–21 · sin flauta
+## Semana 3 · días 15–21 · con flauta
 
 ### Día 15 · Círculo de quintas (sostenidos)
 
-*Sesión 11 · 50 min* — Entender las armaduras con sostenidos.
+*Sesión 11 · 47 min* — Entender las armaduras con sostenidos y asentar Si-La-Sol.
 
-- [ ] **respiracion** (8 min): Soplido 'sss' de 20 s, tres repeticiones.
-- [ ] **teoria** (15 min): Círculo de quintas: armaduras de 1 a 3 sostenidos (Sol, Re, La). *(teoria.com (ejercicios en español))*
-- [ ] **lectura** (10 min): Agudas hasta Do7. *(musictheory.net (Exercises → Note Identification))*
-- [ ] **tecnica** (7 min): Digitación al aire de Re4 a Re5.
+- [ ] **respiracion** (5 min): Soplido 'sss' de 20 s, tres repeticiones.
+- [ ] **sonido** (12 min): Notas largas Si-La-Sol aplicando las 2 correcciones de tu autoevaluación. Meta: 4 s claras cada una.
+- [ ] **teoria** (12 min): Círculo de quintas: armaduras de 1 a 3 sostenidos (Sol, Re, La). *(teoria.com (ejercicios en español))*
+- [ ] **lectura** (8 min): Agudas hasta Do7. *(musictheory.net (Exercises → Note Identification))*
 - [ ] **oido** (10 min): Intervalos de 4ª y 5ª. *(teoria.com (ejercicios en español))*
+
+🏅 Logros posibles: Si · La · Sol
+
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 ### Día 16 · Bemoles y primera transcripción
 
-*Sesión 12 · 50 min* — Armaduras con bemoles y empezar a transcribir.
+*Sesión 12 · 47 min* — Armaduras con bemoles y empezar a transcribir.
 
-- [ ] **respiracion** (8 min): Respiración diafragmática + soplido.
-- [ ] **teoria** (12 min): Armaduras de 1 a 3 bemoles (Fa, Sib, Mib).
-- [ ] **ritmo** (8 min): Introducción a la síncopa: palmea 4 compases.
-- [ ] **oido** (22 min): TRANSCRIPCIÓN: Isabella's Lullaby, frase 1. Escúchala en bucle, cántala y encuéntrala en la guitarra. *(Karne Flute Covers – Isabella's Lullaby)*
+- [ ] **respiracion** (5 min): Respiración diafragmática + soplido.
+- [ ] **sonido** (12 min): Melodías inventadas con Si-La-Sol en negras a 60. Inhala en los silencios, nunca a mitad de la nota.
+- [ ] **teoria** (10 min): Armaduras de 1 a 3 bemoles (Fa, Sib, Mib).
+- [ ] **oido** (20 min): TRANSCRIPCIÓN: Isabella's Lullaby, frase 1. Escúchala en bucle, cántala y encuéntrala en la guitarra. *(Karne Flute Covers – Isabella's Lullaby)*
 
 🏅 Logros posibles: Círculo de quintas
 
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
+
 ### Día 17 · Intervalos en el papel
 
-*Sesión 13 · 50 min* — Medir intervalos y digitar la segunda octava.
+*Sesión 13 · 48 min* — Medir intervalos y conocer la segunda octava en la flauta.
 
-- [ ] **respiracion** (8 min): Soplido 'sss' de 20–25 s.
-- [ ] **teoria** (12 min): Intervalos en el papel: cuenta semitonos (2ª, 3ª, 4ª, 5ª, 8ª).
-- [ ] **tecnica** (10 min): Digitación al aire de la segunda octava (Re5 a Re6).
+- [ ] **calentamiento** (8 min): Cabeza sola: 3 sonidos de 4 s. Después, Si-La-Sol en notas largas.
+- [ ] **teoria** (10 min): Intervalos en el papel: cuenta semitonos (2ª, 3ª, 4ª, 5ª, 8ª).
+- [ ] **tecnica** (10 min): Digitación de la segunda octava (Re5 a Re6) en la flauta, sin soplar: nombra cada nota.
 - [ ] **oido** (20 min): Isabella's Lullaby, frase 2. Escribe en pentagrama lo transcrito (papel o MuseScore).
 
 🏅 Logros posibles: Medir distancias, Mapa de dedos
+
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 **Día 18**: descanso.
 
@@ -167,70 +192,83 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 *Sesión 14 · 50 min* — Terminar la transcripción y medir tu lectura a mitad de fase.
 
-- [ ] **respiracion** (8 min): Rutina de respiración completa.
-- [ ] **lectura** (12 min): Test de lectura de mitad de fase: compáralo con el del día 1.
+- [ ] **calentamiento** (8 min): Notas largas Si-La-Sol con el afinador a la vista.
+- [ ] **lectura** (12 min): Test de lectura de mitad de fase: compáralo con el del día 1. *(musictheory.net (Exercises → Note Identification))*
 - [ ] **oido** (15 min): Termina Isabella's Lullaby.
-- [ ] **teoria** (15 min): Repaso: armaduras e intervalos.
+- [ ] **teoria** (10 min): Repaso: armaduras e intervalos.
+- [ ] **oido** (5 min): En la flauta: toca de oído frases simples con Si, La y Sol.
 
 🏅 Logros posibles: Primera transcripción
 
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
+
 ### Día 20 · Repaso de la semana
 
-*Sesión 15 · 50 min* — Afianzar lo de las tres primeras semanas.
+*Sesión 15 · 48 min* — Afianzar lo de las tres primeras semanas y grabar tu punto de partida.
 
-- [ ] **repaso** (20 min): Armaduras e intervalos: 10 ejercicios en papel, sin mirar las respuestas.
-- [ ] **guitarra** (20 min): Isabella's Lullaby completa en guitarra con metrónomo.
-- [ ] **lectura** (10 min): Drill de notas, con foco en las agudas.
+- [ ] **repaso** (15 min): Armaduras e intervalos: 10 ejercicios en papel, sin mirar las respuestas.
+- [ ] **sonido** (10 min): Notas largas Si-La-Sol.
+- [ ] **grabacion** (8 min): Graba en audio Si-La-Sol en notas largas, para compararlo dentro de dos semanas.
+- [ ] **guitarra** (15 min): Isabella's Lullaby completa en guitarra con metrónomo.
+
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 **Día 21**: descanso.
 
-## Semana 4 · días 22–28 · sin flauta
+## Semana 4 · días 22–28 · con flauta
 
 ### Día 22 · Escuchar Hallownest
 
 *Sesión 16 · 50 min* — Empezar a preparar el jefe 0.
 
-- [ ] **respiracion** (8 min): Rutina de respiración.
-- [ ] **teoria** (10 min): Escalas menores relativas (introducción): La menor y Mi menor.
+- [ ] **calentamiento** (10 min): Notas largas Si-La-Sol con el afinador; cada nota, 2 veces de 4 s.
+- [ ] **teoria** (8 min): Escalas menores relativas (introducción): La menor y Mi menor.
 - [ ] **oido** (25 min): JEFE 0: escucha Enter Hallownest 3 veces, canta la melodía y busca en la guitarra la tonalidad y la primera nota. *(Karne Flute Covers – Enter Hallownest)*
 - [ ] **lectura** (7 min): Drill de notas. *(musictheory.net (Exercises → Note Identification))*
 
 🏅 Logros posibles: Oído afinado
 
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
+
 ### Día 23 · Hallownest, sección A
 
 *Sesión 17 · 50 min* — Transcribir la primera sección.
 
-- [ ] **respiracion** (8 min): Soplido 'sss' de 25 s.
-- [ ] **oido** (30 min): Transcribe la sección A de Enter Hallownest en la guitarra.
+- [ ] **calentamiento** (10 min): Notas largas Si-La-Sol y pasos Si→La→Sol ligados, sin cortar el aire.
+- [ ] **oido** (28 min): Transcribe la sección A de Enter Hallownest en la guitarra.
 - [ ] **lectura** (12 min): Primera vista: 8 compases nuevos cantados a 60.
 
 🏅 Logros posibles: Primera vista
 
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
+
 ### Día 24 · Hallownest, sección B
 
-*Sesión 18 · 48 min* — Terminar la transcripción y escribirla.
+*Sesión 18 · 45 min* — Terminar la transcripción y escribirla.
 
-- [ ] **respiracion** (8 min): Rutina de respiración.
-- [ ] **oido** (25 min): Sección B; escribe todo en pentagrama.
-- [ ] **tecnica** (15 min): Always With Me: solfea la partitura y digítala al aire. *(Yayoi FLUTE / そのちゃんフルート)*
+- [ ] **calentamiento** (10 min): Notas largas Si-La-Sol.
+- [ ] **oido** (22 min): Sección B; escribe todo en pentagrama.
+- [ ] **tecnica** (13 min): Always With Me: solfea la partitura y digítala en la flauta, sin soplar. *(Yayoi FLUTE / そのちゃんフルート)*
 
 🏅 Logros posibles: Las agudas ya no asustan
+
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 **Día 25**: descanso.
 
 ### Día 26 · Ensayo del jefe 0
 
-*Sesión 19 · 50 min* — Tocar la transcripción con metrónomo y probar la grabación.
+*Sesión 19 · 45 min* — Tocar la transcripción con metrónomo y probar la grabación.
 
-- [ ] **respiracion** (8 min): Rutina de respiración.
+- [ ] **calentamiento** (8 min): Notas largas suaves Si-La-Sol.
 - [ ] **guitarra** (25 min): Enter Hallownest en guitarra con metrónomo: 50 → 55 → 60.
 - [ ] **grabacion** (12 min): Prueba de grabación: graba una toma corta y escúchala.
-- [ ] **repaso** (5 min): Prepara la llegada de la flauta: lee la lista de revisión (docs/plan.md, Guía de la flauta) y busca un técnico de instrumentos de viento (o pregunta en la tienda) que pueda revisarla dentro del plazo de devolución.
+
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 ### Día 27 · ⚔️ JEFE 0: El Eco de Hallownest
 
-*Sesión 20 · 50 min* — Vencer al primer jefe y cerrar la fase sin flauta.
+*Sesión 20 · 50 min* — Vencer al primer jefe y cerrar la zona 0.
 
 - [ ] **respiracion** (5 min): Rutina corta para calmar los nervios.
 - [ ] **guitarra** (10 min): Calienta tocando la transcripción a 50.
@@ -241,71 +279,66 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 ⚔️ **El Eco de Hallownest**: condiciones de victoria en [mapa.md](mapa.md).
 
-> Fin de la fase sin flauta. ¡Celébralo!
+> Fin de la zona 0. ¡Celébralo!
 
 **Día 28**: descanso.
 
 ## Semana 5 · días 29–35 · con flauta
 
-### Día 29 · Llega la flauta
+### Día 29 · Más aire, mejor sonido
 
-*Sesión 21 · 45 min* — Revisarla, armarla y sacar el primer sonido.
+*Sesión 21 · 47 min* — Un sonido más estable y más largo en Si-La-Sol.
 
-- [ ] **revision** (20 min): Revisión al recibirla (lista en docs/plan.md): estado, zapatillas, mecanismo y papeles de la garantía. Graba un video de unboxing como evidencia.
-- [ ] **sonido** (15 min): Cabeza sola: primer sonido, tapando el extremo y con el extremo abierto. 5 bloques de 2 min con descanso.
+- [ ] **calentamiento** (10 min): Cabeza sola: 3 sonidos de 4 s. Después, notas largas Si-La-Sol.
+- [ ] **sonido** (15 min): Si-La-Sol de 6 s con el afinador (Trevor Wye, Practice Book vol. 1: Tono). Busca el mismo color de sonido en las tres.
+- [ ] **estudios** (12 min): Combina Si-La-Sol en ritmos de negras y corcheas a 60.
 - [ ] **lectura** (10 min): Solfea Always With Me.
 
-🏅 Logros posibles: Primer aliento
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-> Fecha estimada. Si la flauta no ha llegado, repite una sesión de lectura y oído, y empieza esta el día que llegue (anota la fecha real en tu perfil). Esta semana, lleva la flauta a revisar con un técnico o la tienda, dentro del plazo de devolución. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
+### Día 30 · Embocadura bajo la lupa
 
-### Día 30 · Embocadura frente al espejo
+*Sesión 22 · 50 min* — Comparar tu embocadura con la de tu primer video y probar el Do.
 
-*Sesión 22 · 50 min* — Un sonido estable con la cabeza sola.
-
-- [ ] **sonido** (15 min): Cabeza sola frente al espejo: labios relajados y apertura pequeña. Busca un sonido de 4 s.
-- [ ] **tecnica** (15 min): Armado completo y postura: posición de manos y apoyo de la flauta. Grábate 1 min de frente y de lado; el viernes lo revisarás con la lista de postura.
-- [ ] **sonido** (10 min): Si sale: Si4 con la flauta completa.
+- [ ] **sonido** (15 min): Cabeza sola y flauta completa frente al espejo: labios relajados, apertura pequeña, el aire hacia el borde.
+- [ ] **tecnica** (15 min): Grábate 1 min de frente y de lado y compáralo con el video del día 13: ¿corregiste lo que anotaste?
+- [ ] **sonido** (10 min): Primeros intentos de Do5 (mira su digitación en la tabla de tu método): 4 s, sin forzar.
 - [ ] **lectura** (10 min): Drill de notas. *(musictheory.net (Exercises → Note Identification))*
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-### Día 31 · Si · La · Sol
+### Día 31 · Si · La · Sol con metrónomo
 
-*Sesión 23 · 45 min* — Las tres primeras notas.
+*Sesión 23 · 45 min* — Tocar en el pulso.
 
-- [ ] **calentamiento** (8 min): Cabeza sola: 3 sonidos de 4 s.
-- [ ] **sonido** (15 min): Notas largas en Si4, La4 y Sol4 (Trevor Wye, Practice Book vol. 1: Tono, primeras páginas).
-- [ ] **estudios** (12 min): Combina Si-La-Sol en ritmos de negras a 60.
+- [ ] **calentamiento** (8 min): Notas largas Si-La-Sol.
+- [ ] **sonido** (15 min): Notas largas en Si4, La4 y Sol4 con el afinador; corrige con el aire, no apretando los labios.
+- [ ] **estudios** (12 min): Si-La-Sol en ritmos de negras a 60 con metrónomo.
 - [ ] **lectura** (10 min): Lee melodías sencillas con Si, La y Sol.
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 **Día 32**: descanso.
 
-### Día 33 · Revisión de la flauta y de tu postura
+### Día 33 · Segunda revisión de postura
 
-*Sesión 24 · 45 min* — Autoevaluar tu embocadura y tu postura con video, y revisar la flauta.
+*Sesión 24 · 45 min* — Comprobar con video que la postura se mantiene cuando tocas más rato.
 
-- [ ] **revision** (15 min): Autoevaluación con video: grábate de frente y de lado tocando Si-La-Sol 1 min. Revísalo con la lista de postura y embocadura de docs/plan.md (hombros, muñecas, cabeza, labios, apertura) y anota 2 cosas a corregir. Si ya llevaste la flauta al técnico, apunta lo que te dijo.
+- [ ] **revision** (15 min): Autoevaluación con video: grábate de frente y de lado tocando Si-La-Sol 2 min seguidos. Revísalo con la lista de docs/plan.md y compáralo con el del día 13: anota qué mejoró y 2 cosas a corregir.
 - [ ] **sonido** (15 min): Notas largas Si-La-Sol corrigiendo lo que viste en el video.
-- [ ] **estudios** (10 min): Inventa y lee melodías con Si-La-Sol con metrónomo a 60. Inhala en los silencios, nunca a mitad de la nota.
+- [ ] **estudios** (10 min): Inventa y lee melodías con Si-La-Sol con metrónomo a 60. Inhala en los silencios.
 - [ ] **oido** (5 min): Toca de oído en la flauta frases simples con esas 3 notas.
 
-🏅 Logros posibles: Postura revisada, Flauta revisada, Clase de chequeo
-
-> Si puedes, toma esta semana o la siguiente una clase suelta de chequeo (presencial o en línea): es opcional, pero corrige a tiempo los vicios de embocadura y postura, los más difíciles de quitar después. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
+> Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 ### Día 34 · Repaso de la semana
 
-*Sesión 25 · 45 min* — Grabar tu punto de partida.
+*Sesión 25 · 45 min* — Medir cuánto ha crecido tu sonido.
 
 - [ ] **calentamiento** (8 min): Cabeza sola + Si-La-Sol.
-- [ ] **grabacion** (10 min): Graba en audio Si-La-Sol en notas largas, para compararlo dentro de un mes.
+- [ ] **grabacion** (10 min): Graba en audio Si-La-Sol en notas largas y compáralo con la grabación del día 20.
 - [ ] **estudios** (15 min): Melodías de 3 notas.
 - [ ] **lectura** (12 min): Wellerman: lee la partitura y nombra las notas.
-
-🏅 Logros posibles: Si · La · Sol
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 

@@ -54,11 +54,11 @@ Sin maestro, el plan elige los estudios. Gariboldi, Köhler y Andersen son de do
 
 ### Estructura de cada sesión (45–60 min)
 
-| Bloque | Sin flauta (semanas 1–4) | Con flauta (semanas 5–13) |
+| Bloque | Antes de la flauta (días 1–4) y bloque corto (semanas 1–4) | Con flauta (semanas 5–13) |
 |---|---|---|
-| Calentamiento | Respiración y soplido sostenido | Notas largas (Trevor Wye, Tono) |
+| Calentamiento | Respiración, soplido sostenido y, desde el día 5, cabeza sola y notas largas Si-La-Sol | Notas largas (Trevor Wye, Tono) |
 | Técnica | Lectura, ritmo y teoría | Escalas y articulación |
-| Estudios | Digitación «al aire» | Ejercicios y lectura |
+| Estudios | Digitación en la flauta, sin soplar | Ejercicios y lectura |
 | Repertorio | Transcribir de oído con la guitarra | Piezas de tu lista |
 
 ### Cuidar el cuerpo
@@ -85,7 +85,7 @@ Grabar es parte de cada jefe: el video es la prueba de la victoria. El equipo (c
 
 **Datos:** plateada, **agujeros abiertos** (se toca con los tapones puestos), **Sol desfasado** y **mecanismo de Mi partido**. Las reseñas hablan de una buena relación calidad-precio, pero con variación entre unidades (algún caso de zapatillas que no sellan bien y mecanismo algo lento). Por eso es tan importante revisarla dentro del plazo de devolución.
 
-### Al recibirla (día 29 o el día que llegue)
+### Al recibirla (día 5, o el día que llegue)
 
 1. **Graba el unboxing.** Si hay un problema, ese video es tu evidencia para la garantía.
 2. **Revisa el contenido:** estuche, varilla de limpieza, paño, **tapones de los agujeros abiertos**, garantía y factura. Guarda la caja hasta que pase el plazo de devolución.
@@ -151,6 +151,6 @@ Lleva la flauta, tu cuaderno y un video reciente tuyo tocando. Elige las pregunt
 
 ## 5. Pendiente
 
-- [ ] Confirmar la **fecha real de llegada de la flauta** (el plan asume el ≈ 7 de diciembre, día 29) y anotarla en `/perfil`.
+- [ ] Confirmar que la flauta llegó (el plan la espera el **día 5**, martes 15 dic 2026) y anotarla en `/perfil`.
 - [ ] Buscar un **técnico** (o confirmar con la tienda) para revisar la flauta dentro del plazo de devolución.
 - [ ] **Canciones nuevas:** clasificarlas con [clasificar-cancion.md](clasificar-cancion.md).

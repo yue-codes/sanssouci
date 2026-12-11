@@ -121,47 +121,48 @@
   {
     "id": "dia-05",
     "numero": 5,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 4,
-    "titulo": "La escala mayor",
-    "objetivo": "Entender cómo se construye una escala mayor.",
+    "titulo": "Llega la flauta",
+    "objetivo": "Revisarla, armarla y sacar el primer sonido con la cabeza sola.",
     "bloques": [
       {
+        "tipo": "revision",
+        "minutos": 15,
+        "actividad": "Revisión al recibirla (lista en docs/plan.md, Guía de la flauta): estado, zapatillas, mecanismo y papeles de la garantía. Graba un video de unboxing como evidencia y anota el plazo de devolución."
+      },
+      {
+        "tipo": "sonido",
+        "minutos": 12,
+        "actividad": "Cabeza sola: primer sonido, tapando el extremo con la palma y con el extremo abierto. 5 bloques de 2 min con descanso entre uno y otro."
+      },
+      {
         "tipo": "respiracion",
-        "minutos": 8,
-        "actividad": "Inhala 4 tiempos, sopla 'sss' 8 tiempos. Repite 6 veces."
+        "minutos": 5,
+        "actividad": "Inhala 4 tiempos y sopla 'sss' 8 tiempos, 5 veces, sin subir los hombros."
       },
       {
         "tipo": "teoria",
         "minutos": 15,
-        "actividad": "Fórmula T-T-S-T-T-T-S. Construye la escala de Do mayor y tócala en la guitarra.",
+        "actividad": "La escala mayor: fórmula T-T-S-T-T-T-S. Construye la escala de Do mayor y tócala en la guitarra.",
         "recurso": "teoria.com (ejercicios en español)"
-      },
-      {
-        "tipo": "lectura",
-        "minutos": 12,
-        "actividad": "Do4–Sol5: meta de menos de 3 s por nota.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
-      },
-      {
-        "tipo": "escucha",
-        "minutos": 10,
-        "actividad": "Jean-Pierre Rampal: escucha y compara su sonido con el de Galway."
       }
     ],
     "logrosPosibles": [
+      "logro-primer-sonido",
       "logro-escalas-mayores-teoria"
-    ]
+    ],
+    "notas": "Anota hoy la llegada en tu perfil. Busca ya un técnico de instrumentos de viento (o pregunta en la tienda) que pueda revisarla dentro del plazo de devolución: con las fiestas, pide cita cuanto antes. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-06",
     "numero": 6,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 5,
     "titulo": "Repaso de la semana",
-    "objetivo": "Cerrar la semana y medir tu avance.",
+    "objetivo": "Cerrar la primera semana y medir tu avance.",
     "bloques": [
       {
         "tipo": "repaso",
@@ -170,29 +171,30 @@
         "recurso": "musictheory.net (Exercises → Note Identification)"
       },
       {
-        "tipo": "ritmo",
+        "tipo": "sonido",
         "minutos": 12,
+        "actividad": "Cabeza sola frente al espejo: labios relajados, apertura pequeña. Busca un sonido limpio de 4 s."
+      },
+      {
+        "tipo": "ritmo",
+        "minutos": 10,
         "actividad": "Lectura rítmica de 8 compases (negras, corcheas y silencios) a 60."
       },
       {
         "tipo": "guitarra",
-        "minutos": 18,
+        "minutos": 15,
         "actividad": "Bella Ciao completa de oído en la guitarra."
-      },
-      {
-        "tipo": "escucha",
-        "minutos": 8,
-        "actividad": "Emmanuel Pahud: anota 3 observaciones."
       }
     ],
     "logrosPosibles": [
       "logro-primera-semana"
-    ]
+    ],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-07",
     "numero": 7,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
     "objetivo": "Descansar también es entrenar: los labios y la memoria se consolidan.",
@@ -202,59 +204,75 @@
   {
     "id": "dia-08",
     "numero": 8,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 6,
-    "titulo": "Las primeras agudas",
-    "objetivo": "Leer por encima del pentagrama.",
+    "titulo": "Armar la flauta y las primeras agudas",
+    "objetivo": "Sostener la flauta completa con buena postura y leer por encima del pentagrama.",
     "bloques": [
       {
         "tipo": "respiracion",
-        "minutos": 8,
+        "minutos": 5,
         "actividad": "Soplido 'sss': intenta 15 s parejos."
       },
       {
+        "tipo": "sonido",
+        "minutos": 10,
+        "actividad": "Cabeza sola: 4 sonidos de 4 s, tapada y abierta."
+      },
+      {
+        "tipo": "tecnica",
+        "minutos": 10,
+        "actividad": "Flauta completa frente al espejo: armado (la embocadura alineada con la primera llave), posición de las manos y apoyo en tres puntos (barbilla, base del índice izquierdo y pulgar derecho). Sin soplar todavía."
+      },
+      {
         "tipo": "lectura",
-        "minutos": 15,
+        "minutos": 12,
         "actividad": "Líneas adicionales arriba: La5, Si5 y Do6. Drill de 5 rondas.",
         "recurso": "musictheory.net (Exercises → Note Identification)"
       },
       {
         "tipo": "ritmo",
-        "minutos": 12,
+        "minutos": 10,
         "actividad": "Puntillo: blanca con puntillo y negra con puntillo, a 60."
       },
       {
         "tipo": "teoria",
-        "minutos": 12,
-        "actividad": "Escala de Sol mayor (Fa#). Escríbela y tócala en guitarra."
+        "minutos": 8,
+        "actividad": "Escala de Sol mayor (Fa#). Escríbela y tócala en la guitarra."
       }
     ],
-    "logrosPosibles": []
+    "logrosPosibles": [],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-09",
     "numero": 9,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 7,
-    "titulo": "Más arriba",
-    "objetivo": "Seguir subiendo en la lectura.",
+    "titulo": "Primer Si",
+    "objetivo": "La primera nota con la flauta completa.",
     "bloques": [
       {
         "tipo": "respiracion",
-        "minutos": 8,
-        "actividad": "Respiración diafragmática de pie, con buena postura."
+        "minutos": 5,
+        "actividad": "Respiración diafragmática de pie, con la postura de la flauta."
+      },
+      {
+        "tipo": "sonido",
+        "minutos": 12,
+        "actividad": "Si4 con la flauta completa (mano izquierda: pulgar e índice; meñique derecho en la llave de Mi bemol). Notas largas de 4 s, sin apretar los labios (Trevor Wye, Practice Book vol. 1: Tono, primeras páginas)."
       },
       {
         "tipo": "lectura",
-        "minutos": 15,
+        "minutos": 12,
         "actividad": "Re6 a Sol6. Ve más despacio y sin errores.",
         "recurso": "musictheory.net (Exercises → Note Identification)"
       },
       {
         "tipo": "ritmo",
-        "minutos": 10,
+        "minutos": 8,
         "actividad": "Ligaduras de prolongación."
       },
       {
@@ -262,30 +280,31 @@
         "minutos": 10,
         "actividad": "Intervalos de 2ª y 3ª al oído.",
         "recurso": "teoria.com (ejercicios en español)"
-      },
-      {
-        "tipo": "guitarra",
-        "minutos": 7,
-        "actividad": "Escala de Sol mayor en la guitarra, nombrando las notas."
       }
     ],
     "logrosPosibles": [
       "logro-ritmo-basico"
-    ]
+    ],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-10",
     "numero": 10,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 8,
-    "titulo": "Semicorcheas",
-    "objetivo": "Subdividir el pulso.",
+    "titulo": "Si y La",
+    "objetivo": "La segunda nota y las semicorcheas.",
     "bloques": [
       {
         "tipo": "respiracion",
-        "minutos": 8,
+        "minutos": 5,
         "actividad": "Soplido 'sss' de 15–20 s."
+      },
+      {
+        "tipo": "sonido",
+        "minutos": 12,
+        "actividad": "Notas largas en Si4 y La4. Pasa de una a otra sin cortar el aire."
       },
       {
         "tipo": "teoria",
@@ -294,14 +313,8 @@
       },
       {
         "tipo": "ritmo",
-        "minutos": 12,
-        "actividad": "Semicorcheas (4 por pulso) a 60, contando 1-y-2-y…"
-      },
-      {
-        "tipo": "lectura",
         "minutos": 10,
-        "actividad": "Mezcla de Do4 a Sol6.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
+        "actividad": "Semicorcheas (4 por pulso) a 60, contando 1-y-2-y…"
       },
       {
         "tipo": "oido",
@@ -309,12 +322,13 @@
         "actividad": "La Llorona: saca de oído en la guitarra la primera frase."
       }
     ],
-    "logrosPosibles": []
+    "logrosPosibles": [],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-11",
     "numero": 11,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
     "objetivo": "Descansar también es entrenar: los labios y la memoria se consolidan.",
@@ -324,45 +338,52 @@
   {
     "id": "dia-12",
     "numero": 12,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 9,
-    "titulo": "Mapa de dedos",
-    "objetivo": "Aprender las digitaciones sin flauta.",
+    "titulo": "Si · La · Sol",
+    "objetivo": "La tercera nota y el mapa de dedos en la flauta.",
     "bloques": [
       {
         "tipo": "respiracion",
-        "minutos": 8,
-        "actividad": "Soplido 'sss': objetivo 20 s."
+        "minutos": 5,
+        "actividad": "Rutina de respiración: inhala 4, exhala 8, cinco veces."
+      },
+      {
+        "tipo": "sonido",
+        "minutos": 12,
+        "actividad": "Notas largas en Si4, La4 y Sol4 con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
       },
       {
         "tipo": "tecnica",
-        "minutos": 15,
-        "actividad": "Postura de la flauta (con un tubo o palo como sustituto) y tabla de digitaciones de Si, La, Sol, Do y Re graves 'al aire'."
+        "minutos": 12,
+        "actividad": "Digitaciones de Si, La, Sol, Do y Re graves en la flauta, sin soplar: nombra cada nota en voz alta mientras la digitas."
       },
       {
         "tipo": "lectura",
-        "minutos": 12,
+        "minutos": 10,
         "actividad": "Primera vista: canta una melodía nueva de 4 compases con el nombre de las notas."
       },
       {
         "tipo": "escucha",
-        "minutos": 10,
+        "minutos": 8,
         "actividad": "Busca a 3 flautistas en una misma obra (por ejemplo, Syrinx de Debussy) y compáralos."
       }
     ],
     "logrosPosibles": [
-      "logro-soplido-20s"
-    ]
+      "logro-respiracion-diafragmatica",
+      "logro-flauta-revisada"
+    ],
+    "notas": "Esta semana lleva la flauta al técnico o a la tienda, dentro del plazo de devolución: sellado, ajuste y afinación. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-13",
     "numero": 13,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 10,
     "titulo": "Repaso de la semana",
-    "objetivo": "Test de agudas y La Llorona.",
+    "objetivo": "Test de agudas, La Llorona y tu primera autoevaluación de postura.",
     "bloques": [
       {
         "tipo": "repaso",
@@ -371,31 +392,34 @@
         "recurso": "musictheory.net (Exercises → Note Identification)"
       },
       {
-        "tipo": "ritmo",
+        "tipo": "revision",
         "minutos": 10,
+        "actividad": "Autoevaluación con video: grábate de frente y de lado tocando Si-La-Sol 1 min. Revísalo con la lista de postura y embocadura de docs/plan.md (hombros, muñecas, cabeza, labios, apertura) y anota 2 cosas a corregir."
+      },
+      {
+        "tipo": "ritmo",
+        "minutos": 8,
         "actividad": "8 compases con puntillos y semicorcheas a 60."
       },
       {
         "tipo": "guitarra",
-        "minutos": 20,
+        "minutos": 17,
         "actividad": "La Llorona completa de oído."
-      },
-      {
-        "tipo": "teoria",
-        "minutos": 8,
-        "actividad": "Repaso: escalas de Do, Sol, Re y Fa."
       }
     ],
     "logrosPosibles": [
       "logro-clave-sol",
       "logro-ritmo-puntillo",
-      "logro-respiracion-diafragmatica"
-    ]
+      "logro-soplido-20s",
+      "logro-postura",
+      "logro-primera-clase"
+    ],
+    "notas": "Si puedes, toma estas semanas una clase suelta de chequeo (presencial o en línea): es opcional, pero corrige a tiempo los vicios de embocadura y postura, los más difíciles de quitar después. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-14",
     "numero": 14,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
     "objetivo": "Descansar también es entrenar: los labios y la memoria se consolidan.",
@@ -405,33 +429,33 @@
   {
     "id": "dia-15",
     "numero": 15,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 11,
     "titulo": "Círculo de quintas (sostenidos)",
-    "objetivo": "Entender las armaduras con sostenidos.",
+    "objetivo": "Entender las armaduras con sostenidos y asentar Si-La-Sol.",
     "bloques": [
       {
         "tipo": "respiracion",
-        "minutos": 8,
+        "minutos": 5,
         "actividad": "Soplido 'sss' de 20 s, tres repeticiones."
       },
       {
+        "tipo": "sonido",
+        "minutos": 12,
+        "actividad": "Notas largas Si-La-Sol aplicando las 2 correcciones de tu autoevaluación. Meta: 4 s claras cada una."
+      },
+      {
         "tipo": "teoria",
-        "minutos": 15,
+        "minutos": 12,
         "actividad": "Círculo de quintas: armaduras de 1 a 3 sostenidos (Sol, Re, La).",
         "recurso": "teoria.com (ejercicios en español)"
       },
       {
         "tipo": "lectura",
-        "minutos": 10,
+        "minutos": 8,
         "actividad": "Agudas hasta Do7.",
         "recurso": "musictheory.net (Exercises → Note Identification)"
-      },
-      {
-        "tipo": "tecnica",
-        "minutos": 7,
-        "actividad": "Digitación al aire de Re4 a Re5."
       },
       {
         "tipo": "oido",
@@ -440,12 +464,15 @@
         "recurso": "teoria.com (ejercicios en español)"
       }
     ],
-    "logrosPosibles": []
+    "logrosPosibles": [
+      "logro-primeras-notas"
+    ],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-16",
     "numero": 16,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 12,
     "titulo": "Bemoles y primera transcripción",
@@ -453,53 +480,54 @@
     "bloques": [
       {
         "tipo": "respiracion",
-        "minutos": 8,
+        "minutos": 5,
         "actividad": "Respiración diafragmática + soplido."
       },
       {
-        "tipo": "teoria",
+        "tipo": "sonido",
         "minutos": 12,
+        "actividad": "Melodías inventadas con Si-La-Sol en negras a 60. Inhala en los silencios, nunca a mitad de la nota."
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 10,
         "actividad": "Armaduras de 1 a 3 bemoles (Fa, Sib, Mib)."
       },
       {
-        "tipo": "ritmo",
-        "minutos": 8,
-        "actividad": "Introducción a la síncopa: palmea 4 compases."
-      },
-      {
         "tipo": "oido",
-        "minutos": 22,
+        "minutos": 20,
         "actividad": "TRANSCRIPCIÓN: Isabella's Lullaby, frase 1. Escúchala en bucle, cántala y encuéntrala en la guitarra.",
         "recurso": "Karne Flute Covers – Isabella's Lullaby"
       }
     ],
     "logrosPosibles": [
       "logro-armaduras"
-    ]
+    ],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-17",
     "numero": 17,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 13,
     "titulo": "Intervalos en el papel",
-    "objetivo": "Medir intervalos y digitar la segunda octava.",
+    "objetivo": "Medir intervalos y conocer la segunda octava en la flauta.",
     "bloques": [
       {
-        "tipo": "respiracion",
+        "tipo": "calentamiento",
         "minutos": 8,
-        "actividad": "Soplido 'sss' de 20–25 s."
+        "actividad": "Cabeza sola: 3 sonidos de 4 s. Después, Si-La-Sol en notas largas."
       },
       {
         "tipo": "teoria",
-        "minutos": 12,
+        "minutos": 10,
         "actividad": "Intervalos en el papel: cuenta semitonos (2ª, 3ª, 4ª, 5ª, 8ª)."
       },
       {
         "tipo": "tecnica",
         "minutos": 10,
-        "actividad": "Digitación al aire de la segunda octava (Re5 a Re6)."
+        "actividad": "Digitación de la segunda octava (Re5 a Re6) en la flauta, sin soplar: nombra cada nota."
       },
       {
         "tipo": "oido",
@@ -510,12 +538,13 @@
     "logrosPosibles": [
       "logro-intervalos",
       "logro-digitaciones-al-aire"
-    ]
+    ],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-18",
     "numero": 18,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
     "objetivo": "Descansar también es entrenar: los labios y la memoria se consolidan.",
@@ -525,21 +554,22 @@
   {
     "id": "dia-19",
     "numero": 19,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 14,
     "titulo": "Cerrar Isabella's Lullaby",
     "objetivo": "Terminar la transcripción y medir tu lectura a mitad de fase.",
     "bloques": [
       {
-        "tipo": "respiracion",
+        "tipo": "calentamiento",
         "minutos": 8,
-        "actividad": "Rutina de respiración completa."
+        "actividad": "Notas largas Si-La-Sol con el afinador a la vista."
       },
       {
         "tipo": "lectura",
         "minutos": 12,
-        "actividad": "Test de lectura de mitad de fase: compáralo con el del día 1."
+        "actividad": "Test de lectura de mitad de fase: compáralo con el del día 1.",
+        "recurso": "musictheory.net (Exercises → Note Identification)"
       },
       {
         "tipo": "oido",
@@ -548,45 +578,57 @@
       },
       {
         "tipo": "teoria",
-        "minutos": 15,
+        "minutos": 10,
         "actividad": "Repaso: armaduras e intervalos."
+      },
+      {
+        "tipo": "oido",
+        "minutos": 5,
+        "actividad": "En la flauta: toca de oído frases simples con Si, La y Sol."
       }
     ],
     "logrosPosibles": [
       "logro-primera-transcripcion"
-    ]
+    ],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-20",
     "numero": 20,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 15,
     "titulo": "Repaso de la semana",
-    "objetivo": "Afianzar lo de las tres primeras semanas.",
+    "objetivo": "Afianzar lo de las tres primeras semanas y grabar tu punto de partida.",
     "bloques": [
       {
         "tipo": "repaso",
-        "minutos": 20,
+        "minutos": 15,
         "actividad": "Armaduras e intervalos: 10 ejercicios en papel, sin mirar las respuestas."
       },
       {
-        "tipo": "guitarra",
-        "minutos": 20,
-        "actividad": "Isabella's Lullaby completa en guitarra con metrónomo."
+        "tipo": "sonido",
+        "minutos": 10,
+        "actividad": "Notas largas Si-La-Sol."
       },
       {
-        "tipo": "lectura",
-        "minutos": 10,
-        "actividad": "Drill de notas, con foco en las agudas."
+        "tipo": "grabacion",
+        "minutos": 8,
+        "actividad": "Graba en audio Si-La-Sol en notas largas, para compararlo dentro de dos semanas."
+      },
+      {
+        "tipo": "guitarra",
+        "minutos": 15,
+        "actividad": "Isabella's Lullaby completa en guitarra con metrónomo."
       }
     ],
-    "logrosPosibles": []
+    "logrosPosibles": [],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-21",
     "numero": 21,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
     "objetivo": "Descansar también es entrenar: los labios y la memoria se consolidan.",
@@ -596,20 +638,20 @@
   {
     "id": "dia-22",
     "numero": 22,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 16,
     "titulo": "Escuchar Hallownest",
     "objetivo": "Empezar a preparar el jefe 0.",
     "bloques": [
       {
-        "tipo": "respiracion",
-        "minutos": 8,
-        "actividad": "Rutina de respiración."
+        "tipo": "calentamiento",
+        "minutos": 10,
+        "actividad": "Notas largas Si-La-Sol con el afinador; cada nota, 2 veces de 4 s."
       },
       {
         "tipo": "teoria",
-        "minutos": 10,
+        "minutos": 8,
         "actividad": "Escalas menores relativas (introducción): La menor y Mi menor."
       },
       {
@@ -627,25 +669,26 @@
     ],
     "logrosPosibles": [
       "logro-oido-intervalos"
-    ]
+    ],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-23",
     "numero": 23,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 17,
     "titulo": "Hallownest, sección A",
     "objetivo": "Transcribir la primera sección.",
     "bloques": [
       {
-        "tipo": "respiracion",
-        "minutos": 8,
-        "actividad": "Soplido 'sss' de 25 s."
+        "tipo": "calentamiento",
+        "minutos": 10,
+        "actividad": "Notas largas Si-La-Sol y pasos Si→La→Sol ligados, sin cortar el aire."
       },
       {
         "tipo": "oido",
-        "minutos": 30,
+        "minutos": 28,
         "actividad": "Transcribe la sección A de Enter Hallownest en la guitarra."
       },
       {
@@ -656,42 +699,44 @@
     ],
     "logrosPosibles": [
       "logro-primera-vista"
-    ]
+    ],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-24",
     "numero": 24,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 18,
     "titulo": "Hallownest, sección B",
     "objetivo": "Terminar la transcripción y escribirla.",
     "bloques": [
       {
-        "tipo": "respiracion",
-        "minutos": 8,
-        "actividad": "Rutina de respiración."
+        "tipo": "calentamiento",
+        "minutos": 10,
+        "actividad": "Notas largas Si-La-Sol."
       },
       {
         "tipo": "oido",
-        "minutos": 25,
+        "minutos": 22,
         "actividad": "Sección B; escribe todo en pentagrama."
       },
       {
         "tipo": "tecnica",
-        "minutos": 15,
-        "actividad": "Always With Me: solfea la partitura y digítala al aire.",
+        "minutos": 13,
+        "actividad": "Always With Me: solfea la partitura y digítala en la flauta, sin soplar.",
         "recurso": "Yayoi FLUTE / そのちゃんフルート"
       }
     ],
     "logrosPosibles": [
       "logro-lectura-agudas"
-    ]
+    ],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-25",
     "numero": 25,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
     "objetivo": "Descansar también es entrenar: los labios y la memoria se consolidan.",
@@ -701,16 +746,16 @@
   {
     "id": "dia-26",
     "numero": 26,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 19,
     "titulo": "Ensayo del jefe 0",
     "objetivo": "Tocar la transcripción con metrónomo y probar la grabación.",
     "bloques": [
       {
-        "tipo": "respiracion",
+        "tipo": "calentamiento",
         "minutos": 8,
-        "actividad": "Rutina de respiración."
+        "actividad": "Notas largas suaves Si-La-Sol."
       },
       {
         "tipo": "guitarra",
@@ -721,23 +766,19 @@
         "tipo": "grabacion",
         "minutos": 12,
         "actividad": "Prueba de grabación: graba una toma corta y escúchala."
-      },
-      {
-        "tipo": "repaso",
-        "minutos": 5,
-        "actividad": "Prepara la llegada de la flauta: lee la lista de revisión (docs/plan.md, Guía de la flauta) y busca un técnico de instrumentos de viento (o pregunta en la tienda) que pueda revisarla dentro del plazo de devolución."
       }
     ],
-    "logrosPosibles": []
+    "logrosPosibles": [],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-27",
     "numero": 27,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 20,
     "titulo": "JEFE 0: El Eco de Hallownest",
-    "objetivo": "Vencer al primer jefe y cerrar la fase sin flauta.",
+    "objetivo": "Vencer al primer jefe y cerrar la zona 0.",
     "bloques": [
       {
         "tipo": "respiracion",
@@ -765,12 +806,12 @@
       "logro-racha-4-semanas"
     ],
     "jefe": "jefe-0",
-    "notas": "Fin de la fase sin flauta. ¡Celébralo!"
+    "notas": "Fin de la zona 0. ¡Celébralo!"
   },
   {
     "id": "dia-28",
     "numero": 28,
-    "fase": "sin-flauta",
+    "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
     "objetivo": "Descansar también es entrenar: los labios y la memoria se consolidan.",
@@ -783,18 +824,23 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 21,
-    "titulo": "Llega la flauta",
-    "objetivo": "Revisarla, armarla y sacar el primer sonido.",
+    "titulo": "Más aire, mejor sonido",
+    "objetivo": "Un sonido más estable y más largo en Si-La-Sol.",
     "bloques": [
       {
-        "tipo": "revision",
-        "minutos": 20,
-        "actividad": "Revisión al recibirla (lista en docs/plan.md): estado, zapatillas, mecanismo y papeles de la garantía. Graba un video de unboxing como evidencia."
+        "tipo": "calentamiento",
+        "minutos": 10,
+        "actividad": "Cabeza sola: 3 sonidos de 4 s. Después, notas largas Si-La-Sol."
       },
       {
         "tipo": "sonido",
         "minutos": 15,
-        "actividad": "Cabeza sola: primer sonido, tapando el extremo y con el extremo abierto. 5 bloques de 2 min con descanso."
+        "actividad": "Si-La-Sol de 6 s con el afinador (Trevor Wye, Practice Book vol. 1: Tono). Busca el mismo color de sonido en las tres."
+      },
+      {
+        "tipo": "estudios",
+        "minutos": 12,
+        "actividad": "Combina Si-La-Sol en ritmos de negras y corcheas a 60."
       },
       {
         "tipo": "lectura",
@@ -802,10 +848,8 @@
         "actividad": "Solfea Always With Me."
       }
     ],
-    "logrosPosibles": [
-      "logro-primer-sonido"
-    ],
-    "notas": "Fecha estimada. Si la flauta no ha llegado, repite una sesión de lectura y oído, y empieza esta el día que llegue (anota la fecha real en tu perfil). Esta semana, lleva la flauta a revisar con un técnico o la tienda, dentro del plazo de devolución. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
+    "logrosPosibles": [],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-30",
@@ -813,23 +857,23 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 22,
-    "titulo": "Embocadura frente al espejo",
-    "objetivo": "Un sonido estable con la cabeza sola.",
+    "titulo": "Embocadura bajo la lupa",
+    "objetivo": "Comparar tu embocadura con la de tu primer video y probar el Do.",
     "bloques": [
       {
         "tipo": "sonido",
         "minutos": 15,
-        "actividad": "Cabeza sola frente al espejo: labios relajados y apertura pequeña. Busca un sonido de 4 s."
+        "actividad": "Cabeza sola y flauta completa frente al espejo: labios relajados, apertura pequeña, el aire hacia el borde."
       },
       {
         "tipo": "tecnica",
         "minutos": 15,
-        "actividad": "Armado completo y postura: posición de manos y apoyo de la flauta. Grábate 1 min de frente y de lado; el viernes lo revisarás con la lista de postura."
+        "actividad": "Grábate 1 min de frente y de lado y compáralo con el video del día 13: ¿corregiste lo que anotaste?"
       },
       {
         "tipo": "sonido",
         "minutos": 10,
-        "actividad": "Si sale: Si4 con la flauta completa."
+        "actividad": "Primeros intentos de Do5 (mira su digitación en la tabla de tu método): 4 s, sin forzar."
       },
       {
         "tipo": "lectura",
@@ -847,23 +891,23 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 23,
-    "titulo": "Si · La · Sol",
-    "objetivo": "Las tres primeras notas.",
+    "titulo": "Si · La · Sol con metrónomo",
+    "objetivo": "Tocar en el pulso.",
     "bloques": [
       {
         "tipo": "calentamiento",
         "minutos": 8,
-        "actividad": "Cabeza sola: 3 sonidos de 4 s."
+        "actividad": "Notas largas Si-La-Sol."
       },
       {
         "tipo": "sonido",
         "minutos": 15,
-        "actividad": "Notas largas en Si4, La4 y Sol4 (Trevor Wye, Practice Book vol. 1: Tono, primeras páginas)."
+        "actividad": "Notas largas en Si4, La4 y Sol4 con el afinador; corrige con el aire, no apretando los labios."
       },
       {
         "tipo": "estudios",
         "minutos": 12,
-        "actividad": "Combina Si-La-Sol en ritmos de negras a 60."
+        "actividad": "Si-La-Sol en ritmos de negras a 60 con metrónomo."
       },
       {
         "tipo": "lectura",
@@ -890,13 +934,13 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 24,
-    "titulo": "Revisión de la flauta y de tu postura",
-    "objetivo": "Autoevaluar tu embocadura y tu postura con video, y revisar la flauta.",
+    "titulo": "Segunda revisión de postura",
+    "objetivo": "Comprobar con video que la postura se mantiene cuando tocas más rato.",
     "bloques": [
       {
         "tipo": "revision",
         "minutos": 15,
-        "actividad": "Autoevaluación con video: grábate de frente y de lado tocando Si-La-Sol 1 min. Revísalo con la lista de postura y embocadura de docs/plan.md (hombros, muñecas, cabeza, labios, apertura) y anota 2 cosas a corregir. Si ya llevaste la flauta al técnico, apunta lo que te dijo."
+        "actividad": "Autoevaluación con video: grábate de frente y de lado tocando Si-La-Sol 2 min seguidos. Revísalo con la lista de docs/plan.md y compáralo con el del día 13: anota qué mejoró y 2 cosas a corregir."
       },
       {
         "tipo": "sonido",
@@ -906,7 +950,7 @@
       {
         "tipo": "estudios",
         "minutos": 10,
-        "actividad": "Inventa y lee melodías con Si-La-Sol con metrónomo a 60. Inhala en los silencios, nunca a mitad de la nota."
+        "actividad": "Inventa y lee melodías con Si-La-Sol con metrónomo a 60. Inhala en los silencios."
       },
       {
         "tipo": "oido",
@@ -914,12 +958,8 @@
         "actividad": "Toca de oído en la flauta frases simples con esas 3 notas."
       }
     ],
-    "logrosPosibles": [
-      "logro-postura",
-      "logro-flauta-revisada",
-      "logro-primera-clase"
-    ],
-    "notas": "Si puedes, toma esta semana o la siguiente una clase suelta de chequeo (presencial o en línea): es opcional, pero corrige a tiempo los vicios de embocadura y postura, los más difíciles de quitar después. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
+    "logrosPosibles": [],
+    "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-34",
@@ -928,7 +968,7 @@
     "tipo": "practica",
     "sesion": 25,
     "titulo": "Repaso de la semana",
-    "objetivo": "Grabar tu punto de partida.",
+    "objetivo": "Medir cuánto ha crecido tu sonido.",
     "bloques": [
       {
         "tipo": "calentamiento",
@@ -938,7 +978,7 @@
       {
         "tipo": "grabacion",
         "minutos": 10,
-        "actividad": "Graba en audio Si-La-Sol en notas largas, para compararlo dentro de un mes."
+        "actividad": "Graba en audio Si-La-Sol en notas largas y compáralo con la grabación del día 20."
       },
       {
         "tipo": "estudios",
@@ -951,9 +991,7 @@
         "actividad": "Wellerman: lee la partitura y nombra las notas."
       }
     ],
-    "logrosPosibles": [
-      "logro-primeras-notas"
-    ],
+    "logrosPosibles": [],
     "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {

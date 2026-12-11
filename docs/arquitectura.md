@@ -16,9 +16,11 @@ src/
 │   ├── youtube.ts     URLs de YouTube: urlYoutube, urlEmbedYoutube, miniaturaYoutube (puras)
 │   ├── canciones.ts   resumirCancion → CancionResumen (datos planos para las islas)
 │   ├── catalogo.ts    filtros del catálogo: filtrarCanciones, filtrosDesdeURL… (puras, van al navegador)
+│   ├── plan.ts        el ritmo del plan sin fechas: semanaDelDia, posicionEnSemana,
+│   │                  esDiaDeDescanso, DIAS_DEL_PLAN (puras; también las usan los scripts)
 │   ├── fechas.ts      utilidades de fechas: diaDelPlan, hoyIso (hoy en una zona horaria),
-│   │                  diaDelPlanHoy, fechaLarga… (puras, van al navegador)
-│   ├── progreso.ts    reglas del progreso: Progreso, estadoLogro, ordenZonaActual, racha… (puras)
+│   │                  diaDelPlanHoy, fechaDelDia (tu fecha del día N), fechaLarga… (puras, van al navegador)
+│   ├── progreso.ts    reglas del progreso: Progreso, estadoLogro, ordenZonaActual, racha, sesionAtrasada… (puras)
 │   ├── mapa.ts        datos del sendero: construirSendero, siguientePaso
 │   ├── logros.ts      logrosConEstado, usosDeLogros (qué abre cada logro), avancePorCategoria
 │   ├── jefes.ts       jefesEnOrden, diaDelJefe
@@ -28,8 +30,8 @@ src/
 │   ├── partitura.ts   los 90 días como partitura: componerPartitura (pura, va al navegador)
 │   ├── arbol.ts       nodos y disposición del árbol: construirNodosArbol, posicionarArbol
 │   ├── supabase.ts    crearClienteServidor, usuarioActual, rutaInterna (solo servidor)
-│   ├── progreso-usuario.ts  progreso real desde Supabase: cargarProgreso, progresoDeVisita,
-│   │                  cargarProgresoUsuario (panel), PROGRESO_VACIO (solo servidor)
+│   ├── progreso-usuario.ts  progreso real desde Supabase: cargarProgreso, progresoDeVisita
+│   │                  (con tu día 1 y «hoy»), hoyDelPlan, cargarProgresoUsuario (panel), PROGRESO_VACIO (solo servidor)
 │   ├── estado-cancion.ts  ESTADOS_CANCION (pendiente/aprendiendo/dominada) (pura, va al navegador)
 │   ├── perfil.ts      validarPerfil: el formulario de /perfil (solo servidor)
 │   ├── cuenta.ts      correo y contraseña: validarCredenciales, validarCorreo,
@@ -114,7 +116,7 @@ Una isla se ejecuta **también en el navegador**, así que todo lo que importe (
   <AvisoProgreso sesion={sesion} fallo={fallo} volver="/mapa" que="el mapa" />
   ```
   `progresoDeVisita` nunca lanza: sin sesión devuelve `PROGRESO_VACIO`; si Supabase falla, vacío y `fallo: true` (la página se ve igual, con un aviso de error). `AvisoProgreso` (`ui/`) dice «estás viendo esto sin progreso» con un enlace a `/entrar?siguiente=…`, o el error. Una ruta con parámetro (`/niveles/[id]`) ya no tiene `getStaticPaths`: busca el id y, si no existe, devuelve `404`. Sus imágenes salen sin transformar (ver «Imágenes»), por eso están optimizadas a mano.
-- **«Hoy» en una página estática:** no se puede calcular al compilar (sería la fecha del build). O la página es de servidor (`diaDelPlanHoy(inicio, SITIO.zonaHoraria)`, como `/calendario`), o lo calcula una isla pequeña en el navegador (`jefes/FaltanDias.tsx`, que no pinta nada hasta montarse).
+- **«Hoy» en una página estática:** no se puede calcular al compilar (sería la fecha del build). Además, «hoy» depende de TU día 1, que solo conoce el servidor con tu sesión. O la página es de servidor (`progresoDeVisita` → `hoy`, como `/calendario`), o una Server Island trae tu día 1 y una isla pequeña calcula «hoy» en el navegador (`jefes/FaltanDias.tsx`, que lo recibe por `estadoJefe` y no pinta nada hasta entonces).
 - **Escribir el progreso: Astro Actions** (`src/actions/index.ts`). Una isla llama `await actions.marcarDia({ … })` y recibe `{ data, error }`. Cada acción valida con Zod, exige sesión (`exigirSesion` → `UNAUTHORIZED`), comprueba las reglas del contenido (un descanso no se marca; un logro solo se consigue con todo lo que `requiere` y no se quita si otro conseguido depende de él) y devuelve datos planos para repintar sin recargar. Errores como `ActionError`, con mensaje para la persona; el detalle técnico va a `console.error` del servidor.
 
 ## Colores, tipografía y tema
@@ -263,7 +265,7 @@ Reglas que cumple cada página. **`pnpm auditar`** comprueba sobre el HTML gener
 | `/arbol` | `pages/arbol.astro` | Server Island `ArbolConProgreso`: `construirNodosArbol` → isla `ArbolTalentos` (usa `ancestrosDe` y `rangoTalentos`) |
 | `/niveles/[id]` | `pages/niveles/[id].astro` (servidor; 404 si el id no existe) | `progresoDeVisita`, `cargarEstadosCanciones`; `construirSendero` (todas las zonas, para el `MiniMapa`), `logrosConEstado` (misiones secundarias) |
 | `/jefes/[id]` | `pages/jefes/[id].astro` | `jefesEnOrden`, `diaDelJefe` → `CabeceraJefe` (islas `VidaJefe`, `LlavesPuerta`, `FaltanDias`) + Server Island `ArenaConProgreso` (isla `CombateJefe`) |
-| `/calendario` | `pages/calendario.astro` (servidor, solo por «hoy») | `diaDelPlanHoy`, `semanasDelPlan`, `hitosDelDia`, `zonaDelDia` (puertas tras cada jefe) → `RecorridoPlan` + `SemanaCalendario` → `CeldaDia` |
+| `/calendario` | `pages/calendario.astro` (servidor: tu día 1 y «hoy») | `progresoDeVisita` (`inicio`, `hoy`), `semanasDelPlan` (semanas del plan, no de lunes a domingo; columnas con tus días de la semana o «Día 1… Día 7»), `hitosDelDia`, `zonaDelDia` (puertas tras cada jefe) → `RecorridoPlan` + `SemanaCalendario` → `CeldaDia`. Los actos («sin flauta» / «con flauta») se parten por el primer día con flauta; un acto vacío no se pinta |
 | `/dias/[n]` | `pages/dias/[n].astro` | `hitosDelDia`, `zonaDelDia` → `RecorridoPlan`, `AnuncioJefe`; Server Island `MisionConProgreso` (isla `MisionDelDia` y «Recompensas posibles» con `logrosConEstado`) |
 | `/canciones` | `pages/canciones/index.astro` | Server Island `CatalogoConProgreso`: `resumirCancion` (con el progreso: `faltan` y `estado`) → isla `CatalogoCanciones` (filtros en la URL: `?ruta=…&zona=…&max=…&oido=1&partitura=1&listas=1&estado=…&q=…&orden=…`); leyenda con `RAREZAS` |
 | `/canciones/[id]` | `pages/canciones/[id].astro` | Server Island `CartaConProgreso` (sello, `SelectorEstado`, `ListaMisiones`), `rarezaDe`, `diaDelJefe` → `AnuncioJefe`; vecinos dentro de la misma ruta, por dificultad |

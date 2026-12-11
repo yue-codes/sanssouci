@@ -6,24 +6,27 @@
 
 ## 0. Al abrir la próxima sesión
 
-1. `git status`. Todo lo hecho tiene commit (último: `8adf53f`, 3 nov 2026). Fases 1 a 4 terminadas; la web está publicada (fase 5) en https://sanssouci.eduardo-jes-angeles-hdz.workers.dev.
+1. `git status`. Lo pendiente de la fase 7 está en §0a. (Hasta la fase 6, último commit `8adf53f`, 3 nov 2026.) Fases 1 a 4 terminadas; la web está publicada (fase 5) en https://sanssouci.eduardo-jes-angeles-hdz.workers.dev.
    - Verificado: `pnpm astro check` 0 errores, `pnpm build` y `pnpm auditar` sin problemas (226 páginas prerenderizadas, más las de servidor auditadas aparte; ver «Accesibilidad» en `docs/arquitectura.md`). El usuario probó todo en local y en producción.
    - **Pendiente:** antes de compartir la web, cambiar las imágenes ajenas (§2, punto 7). Después, lo que pida el usuario (ideas aplazadas en §4).
 2. ✅ (3 nov 2026) El usuario aprobó todo el rediseño: `/niveles/[id]`, `/logros`, `/canciones`, `/canciones/[id]`, `/panel` y `/entrar`.
    - **No ejecutes `pnpm dev` tú.**
 
-## 0a. Fase 7 (10 dic 2026): plan sin fechas, en curso
+## 0a. Fase 7 (10 dic 2026): plan sin fechas, hecha y aprobada
 
-Decidido con el usuario el 10 dic 2026: el plan va **por días, no por fechas**; cada persona elige su día 1; los descansos son los días 4 y 7 de cada semana del plan; «Retomar donde lo dejé» corre el día 1 si falta. Su progreso se reinició y su **día 1 = viernes 11 dic 2026** (ya guardado en Supabase). La flauta llega el **martes 15 dic = día 5**.
+Decidido con el usuario el 10 dic 2026: el plan va **por días, no por fechas**; cada persona elige su día 1; los descansos son los días 4 y 7 de cada semana del plan; «Retomar donde lo dejé» corre el día 1 si falta. Su progreso se reinició y su **día 1 = viernes 11 dic 2026** (ya guardado en Supabase). La flauta llega el **martes 15 dic = día 5**. Diseño y porqués: `docs/diseno-fase-7.md`.
 
-Hecho (7a–7c): datos sin fechas (`dias.json`, `arranque.json`, `semanas.json`; los festivos de los días 47 y 54 son ahora sesiones normales), `src/lib/plan.ts`, `verificar` y `generar-docs` sin fechas, `pnpm reprogramar` retirado, migraciones `inicio_opcional` y `flauta_sin_limite` aplicadas y tipos regenerados, `progresoDeVisita` con `inicio` y `hoy`, todas las páginas con tu día 1, `ControlPlan` («Empezar hoy / mañana», «Retomar») y acciones `empezarPlan` / `retomarPlan`. Verificado: `pnpm verificar`, `pnpm astro check` (0 errores), `pnpm auditar` (248 páginas) y las páginas de servidor sin sesión (200).
+Hecho:
+- **7a–7c (commit `2e1cc43`):** datos sin fechas (`dias.json`, `arranque.json`, `semanas.json`; los festivos de los días 47 y 54 son ahora sesiones normales), `src/lib/plan.ts`, `verificar` y `generar-docs` sin fechas, `pnpm reprogramar` retirado, migraciones `inicio_opcional` y `flauta_sin_limite` aplicadas y tipos regenerados, `progresoDeVisita` con `inicio` y `hoy`, todas las páginas con tu día 1, `ControlPlan` («Empezar hoy / mañana», «Retomar») y acciones `empezarPlan` / `retomarPlan`.
+- **7d:** días 5 a 34 reescritos con la flauta desde el día 5 (bloque corto que crece; Si-La-Sol en las semanas 2–3; técnico el día 12; videos de postura los días 13 y 33; los jefes no se mueven). El calendario no pinta un acto vacío. Documentación al día (`CLAUDE.md` §5, `docs/plan.md`, este archivo, `docs/arquitectura.md`, `docs/supabase.md`).
+- Verificado: `pnpm verificar`, `pnpm astro check` (0 errores), `pnpm auditar` (248 páginas) y las páginas de servidor sin sesión (200).
 
 **Falta:**
-1. **Antes del martes 15 dic:** reescribir los días 5 a 35 de `dias.json` para que la flauta entre el día 5 (bloque de flauta que crece poco a poco, sin perder lectura, teoría, oído ni el jefe 0 del día 27; revisión del técnico hacia el día 12). Los jefes no se mueven. Enseñárselo al usuario antes de cerrarlo. Después, reescribir la sección 5 de `CLAUDE.md`.
-2. Escribir `docs/diseno-fase-7.md` con las decisiones.
-3. Que el usuario pruebe con sesión: el panel (hoy, 10 dic, debe decir «Empiezas mañana»), `/calendario` con sus fechas, «Retomar» cuando falte un día.
+1. ✅ (10 dic 2026) Visto bueno del usuario a las sesiones de flauta (días 5–34).
+2. Que pruebe con sesión: el panel (el 10 dic debe decir «Empiezas mañana»), `/calendario` con sus fechas, la página de un jefe (fecha y cuenta atrás) y «Retomar» cuando falte un día.
+3. Que revoque el *access token* de Supabase que se usó para las migraciones.
 
-Límites conocidos: la página de cada día (`/dias/[n]`) es estática y no enseña tu fecha (solo «Día N de 90»); la del jefe sí (por `estadoJefe`).
+Límites conocidos: la página de cada día (`/dias/[n]`) es estática y no enseña tu fecha (solo «Día N de 90»); la del jefe sí (por `estadoJefe`). Las sesiones de la semana 0 y de la rutina siguen sin guardarse en el progreso.
 
 ## 0b. Fase 6 (3 nov 2026): hecha, falta el visto bueno del usuario
 
@@ -128,7 +131,7 @@ Cuida que la página sin sesión siga funcionando (contenido para todos, progres
 
 ## 3. Datos que solo sabe el usuario
 
-- Fecha real de llegada de la flauta (Jean Paul FL-430, ≈ principios de diciembre de 2026). Se guardará en `/perfil`; hasta entonces, `dias.json` la estima en el día 29 (≈ 7 dic 2026).
+- ~~Fecha real de llegada de la flauta~~: martes 15 dic 2026, día 5 de su plan (dicho el 10 dic 2026). Que la anote en `/perfil` el día que la tenga.
 - Técnico para revisar la flauta dentro del plazo de devolución (el maestro casi no existirá: ver `docs/plan.md`, autoevaluación).
 - Canciones nuevas: clasificarlas con `docs/clasificar-cancion.md`, añadir el video a `canciones.txt` y pasar `pnpm verificar`.
 

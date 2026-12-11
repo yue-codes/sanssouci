@@ -49,18 +49,19 @@ const estadisticas = [
 const semanaFlauta = semanaDelDia(diaFlauta);
 const actos = [
   {
-    numero: "I",
     titulo: "Sin flauta",
     texto: "Lectura, teoría, respiración, oído y guitarra. Preparas todo lo que la flauta va a pedir.",
     semanas: semanas.filter((s) => s.numero < semanaFlauta),
   },
   {
-    numero: "II",
     titulo: "Con flauta",
     texto: "Llega la flauta: revisión con un técnico, autoevaluación en video, sonido, primeras notas y primeras piezas.",
     semanas: semanas.filter((s) => s.numero >= semanaFlauta),
   },
-];
+  // Si la flauta llega en la semana 1, no hay acto «sin flauta»: no se pinta vacío.
+].filter((a) => a.semanas.length > 0)
+  // Se numeran después de filtrar, para que el único acto no se llame «II».
+  .map((a, i) => ({ ...a, numero: ["I", "II"][i] }));
 
 /** La puerta tras la semana de un jefe: a qué zona se pasa (o el final de los 90 días). */
 function puertaTras(semana: (typeof semanas)[number]) {
@@ -85,7 +86,7 @@ const columnas = Array.from({ length: DIAS_POR_SEMANA }, (_, k) => (inicio ? dia
         <p class="eyebrow">90 días · {inicio && fin ? `${fechaConAnio(inicio)} → ${fechaConAnio(fin)}` : "empiezas cuando quieras"}</p>
         <h1 id="titulo-calendario" class="mt-4 text-6xl leading-[0.92] sm:text-8xl">La campaña</h1>
         <p class="mt-5 max-w-[52ch] text-lg text-tenue">
-          Dos actos, tres jefes y 65 misiones. Práctica de 8 a 10 pm cinco días por semana; los días 4 y 7
+          {actos.length === 2 ? "Dos actos, tres" : "Tres"} jefes y 65 misiones. Práctica de 8 a 10 pm cinco días por semana; los días 4 y 7
           de cada semana, campamento. Las semanas cuentan desde tu día 1.
         </p>
         <dl class="mt-8 flex flex-wrap gap-x-10 gap-y-4">
