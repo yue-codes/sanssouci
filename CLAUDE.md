@@ -55,7 +55,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Sistema: Linux CachyOS, shell **fish** (ojo: la sintaxis de fish difiere de bash).
 - Stack: **Astro (prioridad), Tailwind CSS y Preact.**
 - Gestor de paquetes: **pnpm siempre**, nunca npm ni yarn.
-- **NUNCA ejecutes `pnpm dev`.** Lo corre él. Para verificar, usa `pnpm build` / `pnpm astro check` si hace falta.
+- **NUNCA ejecutes `pnpm dev`** salvo que él lo pida expresamente (y entonces no lo apagues hasta que lo diga). Para verificar, usa `pnpm build` / `pnpm astro check`. En Astro 7, `pnpm dev` deja el servidor **en segundo plano** (no se para con `Ctrl+C`): `pnpm astro dev stop` lo detiene, `pnpm astro dev status` dice si está encendido y `pnpm astro dev logs` enseña su salida.
 - Filosofía **DRY**: componentes pequeños y modulares, lógica reutilizable (hooks, utilidades), datos separados de la presentación.
 - Diseño: moderno, profesional y equilibrado. Rico pero limpio, sin minimalismo extremo que dañe la usabilidad. Buenas prácticas actuales de UX/UI y accesibilidad.
 
