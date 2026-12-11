@@ -15,20 +15,16 @@ import MundoMapa from "@/components/mapa/MundoMapa.astro";
 import AvisoProgreso from "@/components/ui/AvisoProgreso.astro";
 import { cargarContenido } from "@/lib/contenido";
 import { construirSendero } from "@/lib/mapa";
-import { diaDelPlanHoy } from "@/lib/fechas";
 import { progresoDeVisita } from "@/lib/progreso-usuario";
-import { SITIO } from "@/config/sitio";
 
 export const prerender = false;
 
 const c = await cargarContenido();
-const { progreso, sesion, fallo } = await progresoDeVisita(Astro.locals);
+const { progreso, hoy, inicio, sesion, fallo } = await progresoDeVisita(Astro.locals);
 // Esta respuesta es de UNA persona: que ningún CDN ni navegador compartido la guarde.
 Astro.response.headers.set("Cache-Control", "private, no-store");
 const paradas = construirSendero(c, progreso);
 const actual = paradas.find((p) => p.estado === "actual") ?? paradas[paradas.length - 1];
-const inicio = c.dias[0].data.fecha;
-const hoy = diaDelPlanHoy(inicio, SITIO.zonaHoraria);
 
 // El próximo jefe sin vencer, en el orden del camino.
 const proximo = paradas

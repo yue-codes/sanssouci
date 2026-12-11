@@ -22,6 +22,8 @@ export interface EstadoJefe {
   vencido: boolean;
   /** Ids de los logros que tienes (para saber qué llaves de su puerta son tuyas). */
   obtenidos: ReadonlySet<string>;
+  /** Tu día 1 («AAAA-MM-DD»), para la fecha y la cuenta atrás del combate; `null` sin él. */
+  inicio: string | null;
 }
 
 /** Estado del jefe para quien visita; `undefined` mientras llega del servidor. */

@@ -15,9 +15,8 @@
 /** Lo mínimo de un día que necesita la partitura (datos planos, aptos para una isla). */
 export interface DiaPartitura {
   numero: number;
-  /** Fecha ISO «AAAA-MM-DD». */
-  fecha: string;
   titulo: string;
+  /** Semana del plan (ver `semanaDelDia`). */
   semana: number;
   descanso: boolean;
   conFlauta: boolean;
@@ -95,8 +94,8 @@ const MEDIDAS = {
 
 /**
  * Altura de la nota de un día: una base que sube semana a semana y un pequeño
- * dibujo dentro de cada semana (lunes a domingo), como una escala que se repite
- * un poco más arriba cada vez. El sábado es la nota más alta (los jefes caen en sábado).
+ * dibujo dentro de cada semana del plan (días 1 a 7), como una escala que se repite
+ * un poco más arriba cada vez. El día 6 es la nota más alta (los jefes caen en día 6).
  */
 function pasoDelDia(numero: number, semana: number): number {
   const DIBUJO_SEMANA = [0, 1, 2, 2, 1, 3, 2];

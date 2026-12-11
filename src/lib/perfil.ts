@@ -11,7 +11,7 @@ import { z } from "astro/zod";
 /** Los campos del formulario, con el `name` de cada `<input>`. */
 export interface ValoresPerfil {
   nombre: string;
-  /** Día 1 del plan, «AAAA-MM-DD». */
+  /** Día 1 del plan, «AAAA-MM-DD», o "" si aún no empiezas. */
   fechaInicio: string;
   /** Día en que llegó la flauta, «AAAA-MM-DD», o "" si aún no llega. */
   fechaFlauta: string;
@@ -20,7 +20,7 @@ export interface ValoresPerfil {
 /** Los datos ya limpios, con los nombres de las columnas de `perfiles`. */
 export interface DatosPerfil {
   nombre: string | null;
-  fecha_inicio: string;
+  fecha_inicio: string | null;
   fecha_llegada_flauta: string | null;
 }
 
@@ -33,13 +33,10 @@ const esquema = z
   .object({
     // Vacío = sin nombre (el panel usará el de tu correo).
     nombre: z.string().trim().max(80, "El nombre puede tener hasta 80 letras."),
-    fechaInicio: z.iso.date({ error: "Elige la fecha en que empezaste (día 1)." }),
+    // Vacío = aún no empiezas (como antes de pulsar «Empezar» en el panel).
+    fechaInicio: z.union([z.literal(""), z.iso.date({ error: "Esa fecha no es válida." })]),
+    // La flauta puede llegar antes de tu día 1: ya la tienes cuando empiezas.
     fechaFlauta: z.union([z.literal(""), z.iso.date({ error: "Esa fecha no es válida." })]),
-  })
-  // Las fechas «AAAA-MM-DD» se pueden comparar como texto. La tabla lo exige también.
-  .refine((d) => !d.fechaFlauta || d.fechaFlauta >= d.fechaInicio, {
-    path: ["fechaFlauta"],
-    message: "La flauta no puede llegar antes del día 1 del plan.",
   });
 
 /**
@@ -74,6 +71,6 @@ export function validarPerfil(valores: ValoresPerfil): ResultadoPerfil {
   }
   return {
     ok: true,
-    datos: { nombre: r.data.nombre || null, fecha_inicio: r.data.fechaInicio, fecha_llegada_flauta: r.data.fechaFlauta || null },
+    datos: { nombre: r.data.nombre || null, fecha_inicio: r.data.fechaInicio || null, fecha_llegada_flauta: r.data.fechaFlauta || null },
   };
 }

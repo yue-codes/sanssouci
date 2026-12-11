@@ -19,10 +19,10 @@ import { fechaLarga } from "@/lib/fechas";
 interface Props {
   /** Zonas en orden (ver `construirSendero`). */
   paradas: ParadaSendero[];
-  /** Número de día de hoy (cuenta atrás de los jefes). */
-  hoy: number;
-  /** Fecha ISO del día 1 (el inicio del camino). */
-  inicio: string;
+  /** Número de día de hoy (cuenta atrás de los jefes); `null` sin día 1. */
+  hoy: number | null;
+  /** Tu día 1 («AAAA-MM-DD»), el inicio del camino; `null` si aún no lo eliges. */
+  inicio: string | null;
 }
 const { paradas, hoy, inicio } = Astro.props;
 const actual = paradas.find((p) => p.estado === "actual")?.nivel.data.orden ?? paradas.length - 1;
@@ -42,7 +42,7 @@ const densidad = (orden: number) => 0.3 + 0.7 * ((orden - actual - 2) / Math.max
     </span>
     <div>
       <p class="font-mono text-[0.625rem] tracking-[0.08em] text-acento uppercase">Inicio del camino</p>
-      <p class="mt-1 font-display text-2xl">{fechaLarga(inicio)}</p>
+      <p class="mt-1 font-display text-2xl">{inicio ? fechaLarga(inicio) : "Tu día 1, cuando digas"}</p>
     </div>
   </FilaCamino>
 

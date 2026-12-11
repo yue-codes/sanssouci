@@ -99,3 +99,19 @@ export function racha(diasPractica: readonly number[], completados: ReadonlySet<
   }
   return cuenta;
 }
+
+/**
+ * La primera sesión que se quedó atrás: un día de práctica ANTERIOR a hoy sin marcar.
+ * Es desde donde «Retomar donde lo dejé» vuelve a poner el plan.
+ *
+ * @param diasPractica Números de los días de práctica del plan (en cualquier orden).
+ * @param completados  Números de los días completados.
+ * @param hoy          Número de día de hoy (ver `diaDelPlan`).
+ * @returns El número de esa sesión, o `undefined` si vas al día.
+ * @example
+ * sesionAtrasada([1, 2, 3, 5], new Set([1]), 5) // → 2 (el 2 y el 3 se quedaron sin hacer)
+ * sesionAtrasada([1, 2, 3, 5], new Set([1, 2, 3]), 5) // → undefined (hoy toca el 5)
+ */
+export function sesionAtrasada(diasPractica: readonly number[], completados: ReadonlySet<number>, hoy: number): number | undefined {
+  return [...diasPractica].sort((a, b) => a - b).find((n) => n < hoy && !completados.has(n));
+}

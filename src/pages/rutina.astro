@@ -6,7 +6,7 @@
  * semana tipo de otra zona (para ver lo que viene).
  *
  * Es de servidor (`prerender = false`): depende de TU zona actual (progreso) y de
- * «hoy». Las sesiones de la rutina no se guardan en el progreso (la tabla de días
+ * «hoy» contado desde tu día 1. Las sesiones de la rutina no se guardan en el progreso (la tabla de días
  * solo tiene los 90 del plan): se anotan en el cuaderno.
  */
 import { CalendarCheck } from "lucide-preact";
@@ -17,21 +17,18 @@ import MisionDelDia from "@/components/sesion/MisionDelDia";
 import { TIPO_BLOQUE } from "@/components/sesion/bloques";
 import { cargarContenido } from "@/lib/contenido";
 import { construirSendero } from "@/lib/mapa";
-import { diaDelPlanHoy, fechaLarga, hoyIso } from "@/lib/fechas";
+import { fechaDelDia, fechaLarga } from "@/lib/fechas";
+import { DIAS_DEL_PLAN } from "@/lib/plan";
 import { progresoDeVisita } from "@/lib/progreso-usuario";
 import { SEMANAS_POR_REVISION, semanaDeZona, sesionDeRutina } from "@/lib/rutina";
-import { SITIO } from "@/config/sitio";
 
 export const prerender = false;
 
 const c = await cargarContenido();
-const { progreso, sesion: conSesion, fallo } = await progresoDeVisita(Astro.locals);
+const { progreso, hoy, inicio, sesion: conSesion, fallo } = await progresoDeVisita(Astro.locals);
 // Esta respuesta es de UNA persona: que ningún CDN ni navegador compartido la guarde.
 Astro.response.headers.set("Cache-Control", "private, no-store");
 
-const dias = [...c.dias].sort((a, b) => a.data.numero - b.data.numero);
-const dia90 = dias[dias.length - 1].data.fecha;
-const hoy = diaDelPlanHoy(dias[0].data.fecha, SITIO.zonaHoraria);
 
 const paradas = construirSendero(c, progreso);
 const actual = (paradas.find((p) => p.estado === "actual") ?? paradas[paradas.length - 1]).nivel;
@@ -42,12 +39,12 @@ const zona = c.nivelPorId.get(semana.data.nivel.id)!;
 const esLaTuya = zona.id === semanaDeZona(c.semanas, c.niveles, actual.data.orden).data.nivel.id;
 
 // Hasta el día 90 manda el calendario; la sesión de hoy de la rutina solo existe después.
-const deHoy = hoy > dias.length && esLaTuya ? sesionDeRutina(semana, hoyIso(SITIO.zonaHoraria), dia90) : undefined;
+const deHoy = hoy !== null && inicio && hoy > DIAS_DEL_PLAN && esLaTuya ? sesionDeRutina(semana, hoy, inicio) : undefined;
 const zonasConSemana = c.niveles.filter((n) => c.semanas.some((s) => s.data.nivel.id === n.id));
 const minutos = (bloques: { minutos: number }[]) => bloques.reduce((t, b) => t + b.minutos, 0);
 const otras = [
-  ...semana.data.sesiones.map((s) => ({ ...s, etiqueta: s.diaSemana })),
-  { ...semana.data.revision, etiqueta: `sábado, cada ${SEMANAS_POR_REVISION} semanas` },
+  ...semana.data.sesiones.map((s, i) => ({ ...s, etiqueta: `Sesión ${i + 1}` })),
+  { ...semana.data.revision, etiqueta: `Revisión: en lugar de la sesión 5, cada ${SEMANAS_POR_REVISION} semanas` },
 ];
 ---
 
@@ -57,14 +54,14 @@ const otras = [
     <h1 class="mt-4 text-6xl leading-[0.92] sm:text-8xl">Tu <em class="text-acento">rutina</em></h1>
     <p class="mt-5 max-w-[56ch] text-lg text-tenue">
       Sin calendario: cada semana repites la semana tipo de tu zona hasta pasarla. Foco: {semana.data.foco}
-      Cada {SEMANAS_POR_REVISION} semanas, el sábado es de revisión.
+      Cinco sesiones por semana (días 1, 2, 3, 5 y 6; el 4 y el 7, descanso) y, cada {SEMANAS_POR_REVISION} semanas, la quinta es de revisión.
     </p>
-    {hoy <= dias.length && (
+    {(hoy === null || hoy <= DIAS_DEL_PLAN) && (
       <p class="mt-6 flex max-w-xl items-start gap-2.5 rounded-md border border-resalte/40 bg-resalte/10 px-4 py-3 text-sm">
         <CalendarCheck size={16} class="mt-0.5 shrink-0 text-resalte" aria-hidden="true" />
         <span>
-          Aún estás en los 90 días: tu sesión de hoy está en el <a href="/calendario" class="font-semibold text-resalte underline-offset-2 hover:underline">calendario</a>.
-          Esta rutina empieza al terminar el plan ({fechaLarga(dia90)}).
+          Aún no terminas los 90 días: tu sesión de hoy está en el <a href="/calendario" class="font-semibold text-resalte underline-offset-2 hover:underline">calendario</a>.
+          Esta rutina empieza al terminar el plan{inicio ? ` (${fechaLarga(fechaDelDia(inicio, DIAS_DEL_PLAN))})` : ", después de tu día 90"}.
         </span>
       </p>
     )}
@@ -103,7 +100,7 @@ const otras = [
   )}
 
   <section class="mt-16" aria-labelledby="titulo-semana">
-    <EncabezadoSeccion id="titulo-semana" eyebrow={`Zona ${zona.data.orden}`} titulo="La semana tipo" descripcion="Jueves y domingo, descanso." />
+    <EncabezadoSeccion id="titulo-semana" eyebrow={`Zona ${zona.data.orden}`} titulo="La semana tipo" descripcion="Los días 4 y 7 de cada semana, descanso." />
     <ol class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
       {otras.map((s) => (
         <li class="tarjeta flex flex-col p-5">

@@ -38,18 +38,22 @@ const cancion = c.cancionPorId.get(j.cancion.id)!;
 
 let progreso: Progreso = PROGRESO_VACIO;
 let victoria: Victoria | null = null;
+let inicio: string | null = null;
 let fallo = false;
 if (usuario) {
   // Si Supabase falla, la arena se pinta igual (sin progreso) con un aviso: si esta
   // isla lanzara un error, el esqueleto se quedaría en pantalla para siempre.
   try {
-    const [p, v] = await Promise.all([
+    const [p, v, perfil] = await Promise.all([
       cargarProgreso(supabase),
       supabase.from("victorias_jefe").select("video_url, tempo_logrado, vencido_en").eq("jefe_id", jefeId).maybeSingle(),
+      supabase.from("perfiles").select("fecha_inicio").single(),
     ]);
     if (v.error) throw new Error(v.error.message);
+    if (perfil.error) throw new Error(perfil.error.message);
     progreso = p;
     victoria = v.data;
+    inicio = perfil.data.fecha_inicio;
   } catch (e) {
     console.error("[ArenaConProgreso]", e);
     fallo = true;
@@ -86,6 +90,7 @@ const referencia = cancion.data.versiones.find((v) => v.youtubeId === j.version)
       obtenidos={[...progreso.obtenidos]}
       victoria={victoria}
       sesion={!!usuario && !fallo}
+      inicio={inicio}
     />
   </div>
 </section>

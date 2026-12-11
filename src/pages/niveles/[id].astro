@@ -28,11 +28,9 @@ import { cargarContenido } from "@/lib/contenido";
 import { construirSendero } from "@/lib/mapa";
 import { logrosConEstado } from "@/lib/logros";
 import { resumirCancion } from "@/lib/canciones";
-import { diaDelPlanHoy } from "@/lib/fechas";
 import type { EstadoCancion } from "@/lib/estado-cancion";
 import { cargarEstadosCanciones, progresoDeVisita } from "@/lib/progreso-usuario";
 import { IMAGEN_ZONA, IMAGENES } from "@/config/imagenes";
-import { SITIO } from "@/config/sitio";
 
 export const prerender = false;
 
@@ -40,7 +38,7 @@ const id = Astro.params.id ?? "";
 const c = await cargarContenido();
 if (!c.nivelPorId.has(id)) return new Response("Esa zona no existe.", { status: 404 });
 
-const { progreso, sesion, fallo } = await progresoDeVisita(Astro.locals);
+const { progreso, hoy, sesion, fallo } = await progresoDeVisita(Astro.locals);
 // Tu avance con cada canción (para el sello de sus cartas). Si falla, se ven sin sello.
 const estados: ReadonlyMap<string, EstadoCancion> = sesion
   ? await cargarEstadosCanciones(Astro.locals.supabase).catch(() => new Map())
@@ -53,7 +51,6 @@ const i = paradas.findIndex((p) => p.nivel.id === id);
 const parada = paradas[i];
 const n = parada.nivel.data;
 const imagen = IMAGEN_ZONA[id] ?? IMAGENES.animeCian;
-const hoy = diaDelPlanHoy(c.dias[0].data.fecha, SITIO.zonaHoraria);
 
 const canciones = c.canciones
   .filter((s) => s.data.nivel.id === id)
@@ -166,7 +163,7 @@ const vecino = (p?: (typeof paradas)[number]) =>
             cancion={j.cancion}
             zona={n.orden}
             diaDelPlan={j.dia}
-            diasRestantes={j.dia !== undefined && !j.vencido && hoy <= j.dia ? j.dia - Math.max(hoy, 0) : undefined}
+            diasRestantes={j.dia !== undefined && !j.vencido && hoy !== null && hoy <= j.dia ? j.dia - Math.max(hoy, 0) : undefined}
             etiqueta={j.jefe.data.final ? "Jefe final" : "Guardián"}
           />
         ))}

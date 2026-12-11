@@ -17,6 +17,9 @@ import { ActionError, defineAction, type ActionAPIContext } from "astro:actions"
 import { getCollection, getEntry } from "astro:content";
 import { z } from "astro/zod";
 import { idDeDia } from "@/lib/calendario";
+import { diaDelPlan, hoyIso, inicioParaQueHoySea, parsearFecha } from "@/lib/fechas";
+import { sesionAtrasada } from "@/lib/progreso";
+import { SITIO } from "@/config/sitio";
 import { ESTADOS_CANCION, type EstadoCancion } from "@/lib/estado-cancion";
 import type { RegistroDia, Victoria } from "@/lib/progreso-usuario";
 import type { ClienteSupabase } from "@/lib/supabase";
@@ -119,6 +122,62 @@ export const server = {
       const { error } = await supabase.from("dias_completados").delete().eq("dia_id", idDeDia(dia));
       if (error) errorDeGuardado(error.message);
       return null;
+    },
+  }),
+
+  /**
+   * Pone tu día 1 hoy o mañana: «Empezar» en el panel. También sirve para empezar
+   * de nuevo (lo ya marcado no se borra). Se manda desde un `<form>` (`accept: "form"`),
+   * así funciona aunque el JavaScript no haya cargado.
+   *
+   * @returns Tu nuevo día 1, «AAAA-MM-DD».
+   */
+  empezarPlan: defineAction({
+    accept: "form",
+    input: z.object({ cuando: z.enum(["hoy", "manana"]) }),
+    handler: async ({ cuando }, context): Promise<string> => {
+      const supabase = exigirSesion(context);
+      const inicio = inicioParaQueHoySea(hoyIso(SITIO.zonaHoraria), cuando === "hoy" ? 1 : 0);
+      const { error } = await supabase.from("perfiles").update({ fecha_inicio: inicio }).eq("id", context.locals.usuario!.id);
+      if (error) errorDeGuardado(error.message);
+      return inicio;
+    },
+  }),
+
+  /**
+   * «Retomar donde lo dejé»: corre tu día 1 para que hoy sea la primera sesión que
+   * se quedó sin hacer. Los descansos se corren con él (van por posición en la semana).
+   * El servidor calcula esa sesión con tus datos: no se fía de lo que mande el navegador.
+   *
+   * @returns El día del plan que pasa a ser hoy.
+   */
+  retomarPlan: defineAction({
+    accept: "form",
+    handler: async (_entrada, context): Promise<number> => {
+      const supabase = exigirSesion(context);
+      const [perfil, hechos, dias] = await Promise.all([
+        supabase.from("perfiles").select("fecha_inicio").single(),
+        supabase.from("dias_completados").select("dia_id"),
+        getCollection("dias"),
+      ]);
+      if (perfil.error) errorDeGuardado(perfil.error.message);
+      if (hechos.error) errorDeGuardado(hechos.error.message);
+      if (!perfil.data.fecha_inicio) throw new ActionError({ code: "BAD_REQUEST", message: "Aún no has empezado el plan." });
+
+      const fechaHoy = hoyIso(SITIO.zonaHoraria);
+      const hoy = diaDelPlan(parsearFecha(fechaHoy), perfil.data.fecha_inicio);
+      const ids = new Set(hechos.data.map((h) => h.dia_id));
+      const practica = dias.filter((d) => d.data.tipo !== "descanso");
+      const completados = new Set(practica.filter((d) => ids.has(d.id)).map((d) => d.data.numero));
+      const desde = sesionAtrasada(practica.map((d) => d.data.numero), completados, hoy);
+      if (desde === undefined) throw new ActionError({ code: "BAD_REQUEST", message: "Vas al día: no hay nada que retomar." });
+
+      const { error: errorGuardar } = await supabase
+        .from("perfiles")
+        .update({ fecha_inicio: inicioParaQueHoySea(fechaHoy, desde) })
+        .eq("id", context.locals.usuario!.id);
+      if (errorGuardar) errorDeGuardado(errorGuardar.message);
+      return desde;
     },
   }),
 

@@ -1,0 +1,73 @@
+---
+/**
+ * @component ControlPlan
+ * La tarjeta del panel que mueve TU plan en el tiempo:
+ * - `empezar`: aún no tienes día 1 → «Empezar hoy» o «Empezar mañana».
+ * - `retomar`: se te quedaron sesiones atrás → «Retomar desde el día N» (tu día 1
+ *   se corre y hoy pasa a ser esa sesión).
+ *
+ * Son formularios normales que llaman a las acciones `empezarPlan` y `retomarPlan`
+ * (`accept: "form"`): funcionan aunque el JavaScript no haya cargado. La página
+ * `/panel` recoge el resultado y redirige (POST → redirección → GET).
+ *
+ * @example
+ * <ControlPlan modo="empezar" />
+ * <ControlPlan modo="retomar" desde={5} hoy={8} />
+ */
+import { actions } from "astro:actions";
+import { History, Play, TriangleAlert } from "lucide-preact";
+
+type Props =
+  | { /** Aún no hay día 1. */ modo: "empezar"; /** Mensaje si la acción falló. */ error?: string; class?: string }
+  | {
+      /** Hay sesiones atrasadas. */
+      modo: "retomar";
+      /** Primera sesión que quedó sin hacer (ver `sesionAtrasada`). */
+      desde: number;
+      /** Qué día del plan es hoy. */
+      hoy: number;
+      /** Mensaje si la acción falló. */
+      error?: string;
+      /** Clases extra (por ejemplo, márgenes). */
+      class?: string;
+    };
+const props = Astro.props;
+const clase = props.class ?? "";
+---
+
+<section
+  class:list={["rounded-md border p-5 sm:p-6", props.modo === "empezar" ? "border-acento/60 bg-acento-suave/40" : "border-resalte/50 bg-resalte/10", clase]}
+  aria-labelledby="titulo-control-plan"
+>
+  {props.modo === "empezar" ? (
+    <>
+      <p class="font-mono text-[0.625rem] tracking-[0.08em] text-acento uppercase">Tu día 1</p>
+      <h2 id="titulo-control-plan" class="mt-1 font-display text-3xl leading-tight">¿Cuándo empiezas?</h2>
+      <p class="mt-2 text-sm text-tenue">
+        El plan va por días, no por fechas: el día que elijas es tu día 1 y de ahí salen tus 90. Descansas los días 4 y 7 de cada semana.
+      </p>
+      <form method="POST" action={actions.empezarPlan} class="mt-5 flex flex-wrap gap-3">
+        <button type="submit" name="cuando" value="hoy" class="boton"><Play size={16} aria-hidden="true" /> Empezar hoy</button>
+        <button type="submit" name="cuando" value="manana" class="boton-borde">Empezar mañana</button>
+      </form>
+    </>
+  ) : (
+    <>
+      <p class="font-mono text-[0.625rem] tracking-[0.08em] text-resalte uppercase">Se te quedaron sesiones atrás</p>
+      <h2 id="titulo-control-plan" class="mt-1 font-display text-3xl leading-tight">Retoma desde el día {props.desde}</h2>
+      <p class="mt-2 text-sm text-tenue">
+        Si las hiciste, márcalas en <a href={`/dias/${props.desde}`} class="text-texto underline-offset-2 hover:text-acento hover:underline">su página</a>.
+        Si no, retoma: tu plan se corre {props.hoy - props.desde} {props.hoy - props.desde === 1 ? "día" : "días"} y hoy pasa a ser el día {props.desde}. No pierdes nada de lo marcado.
+      </p>
+      <form method="POST" action={actions.retomarPlan} class="mt-5">
+        <button type="submit" class="boton"><History size={16} aria-hidden="true" /> Retomar desde el día {props.desde}</button>
+      </form>
+    </>
+  )}
+  {props.error && (
+    <p role="alert" class="mt-4 flex items-start gap-2 text-sm text-peligro">
+      <TriangleAlert size={15} class="mt-0.5 shrink-0" aria-hidden="true" />
+      {props.error}
+    </p>
+  )}
+</section>

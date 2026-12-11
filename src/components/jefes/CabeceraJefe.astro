@@ -20,19 +20,16 @@ import VidaJefe from "./VidaJefe";
 import type { Cancion, Jefe, Nivel, Ruta } from "@/lib/contenido";
 import { nombreCortoRuta } from "@/lib/contenido";
 import { imagenDeJefe } from "@/config/imagenes";
-import { fechaLarga } from "@/lib/fechas";
 
 interface Props {
   jefe: Jefe;
   nivel: Nivel;
   cancion: Cancion;
   ruta: Ruta;
-  /** Día del plan en que toca enfrentarlo, si cae en los 90 días. */
-  dia?: { numero: number; fecha: string };
-  /** Fecha del día 1 del plan (la cuenta atrás se calcula en el navegador, con `FaltanDias`). */
-  inicio: string;
+  /** Día del plan en que toca enfrentarlo, si cae en los 90 días. Su fecha y la cuenta atrás las pone `FaltanDias`. */
+  dia?: number;
 }
-const { jefe, nivel, cancion, ruta, dia, inicio } = Astro.props;
+const { jefe, nivel, cancion, ruta, dia } = Astro.props;
 const j = jefe.data;
 const imagen = imagenDeJefe(jefe.id);
 const llaves = j.requiere.map((r) => r.id);
@@ -90,10 +87,10 @@ const Icono = j.final ? Crown : Swords;
           <dt class="font-mono text-[0.625rem] text-tenue uppercase">Cuándo</dt>
           <dd class="mt-1">
             {dia ? (
-              <a href={`/dias/${dia.numero}`} class="group inline-flex items-center gap-2 hover:text-acento-claro">
+              <a href={`/dias/${dia}`} class="group inline-flex items-center gap-2 hover:text-acento-claro">
                 <CalendarDays size={16} class="text-peligro" aria-hidden="true" />
-                <span class="font-display text-2xl">Día {dia.numero}</span>
-                <span class="text-sm text-tenue">· {fechaLarga(dia.fecha)}<FaltanDias client:load dia={dia.numero} inicio={inicio} /></span>
+                <span class="font-display text-2xl">Día {dia}</span>
+                <span class="text-sm text-tenue"><FaltanDias client:load dia={dia} /></span>
               </a>
             ) : (
               <span class="text-sm text-tenue">Fuera de los 90 días: se enfrenta cuando cumplas los criterios de la zona ({nivel.data.estimacion}).</span>

@@ -5,7 +5,6 @@
     "foco": "Registro grave y primera pieza.",
     "sesiones": [
       {
-        "diaSemana": "lunes",
         "titulo": "Sonido grave",
         "objetivo": "Un sonido estable en el registro grave.",
         "bloques": [
@@ -27,7 +26,6 @@
         ]
       },
       {
-        "diaSemana": "martes",
         "titulo": "Lectura y postura",
         "objetivo": "Leer y digitar a la vez, con buena postura.",
         "bloques": [
@@ -54,7 +52,6 @@
         ]
       },
       {
-        "diaSemana": "miércoles",
         "titulo": "Oído",
         "objetivo": "Llevar a la flauta lo que oyes.",
         "bloques": [
@@ -76,7 +73,6 @@
         ]
       },
       {
-        "diaSemana": "viernes",
         "titulo": "Escalas",
         "objetivo": "Las primeras escalas, despacio.",
         "bloques": [
@@ -103,7 +99,6 @@
         ]
       },
       {
-        "diaSemana": "sábado",
         "titulo": "Grabación",
         "objetivo": "Escucharte con oído crítico.",
         "bloques": [
@@ -153,7 +148,6 @@
     "foco": "Segunda octava, Sol y Re mayor, picado y ligado, primeras canciones.",
     "sesiones": [
       {
-        "diaSemana": "lunes",
         "titulo": "Segunda octava",
         "objetivo": "Saltos de octava limpios.",
         "bloques": [
@@ -175,7 +169,6 @@
         ]
       },
       {
-        "diaSemana": "martes",
         "titulo": "Escalas y articulación",
         "objetivo": "Sol y Re mayor, picadas y ligadas.",
         "bloques": [
@@ -202,7 +195,6 @@
         ]
       },
       {
-        "diaSemana": "miércoles",
         "titulo": "Oído",
         "objetivo": "Sacar melodías sin partitura.",
         "bloques": [
@@ -224,7 +216,6 @@
         ]
       },
       {
-        "diaSemana": "viernes",
         "titulo": "Estudios",
         "objetivo": "Sonido y lectura con material nuevo.",
         "bloques": [
@@ -246,7 +237,6 @@
         ]
       },
       {
-        "diaSemana": "sábado",
         "titulo": "Repertorio vivo",
         "objetivo": "Repasar lo vencido y grabar lo nuevo.",
         "bloques": [
@@ -301,7 +291,6 @@
     "foco": "Dos octavas, siete escalas, staccato y primeros estudios (Gariboldi, Moyse).",
     "sesiones": [
       {
-        "diaSemana": "lunes",
         "titulo": "Sonido y escalas",
         "objetivo": "Igualar el sonido y ampliar escalas.",
         "bloques": [
@@ -323,7 +312,6 @@
         ]
       },
       {
-        "diaSemana": "martes",
         "titulo": "Gariboldi",
         "objetivo": "Un estudio por semana.",
         "bloques": [
@@ -351,7 +339,6 @@
         ]
       },
       {
-        "diaSemana": "miércoles",
         "titulo": "Oído y transcripción",
         "objetivo": "Una transcripción completa, poco a poco.",
         "bloques": [
@@ -373,7 +360,6 @@
         ]
       },
       {
-        "diaSemana": "viernes",
         "titulo": "Staccato y estudio",
         "objetivo": "Lengua ligera y el estudio a tempo.",
         "bloques": [
@@ -400,7 +386,6 @@
         ]
       },
       {
-        "diaSemana": "sábado",
         "titulo": "Repertorio vivo",
         "objetivo": "Repasar lo vencido y grabar lo nuevo.",
         "bloques": [
@@ -455,7 +440,6 @@
     "foco": "Tercera octava hasta Sol6, cromática, las doce mayores, síncopa y Köhler.",
     "sesiones": [
       {
-        "diaSemana": "lunes",
         "titulo": "Tres octavas",
         "objetivo": "Abrir la tercera octava sin forzar.",
         "bloques": [
@@ -477,7 +461,6 @@
         ]
       },
       {
-        "diaSemana": "martes",
         "titulo": "Köhler",
         "objetivo": "Estudios progresivos de técnica.",
         "bloques": [
@@ -505,7 +488,6 @@
         ]
       },
       {
-        "diaSemana": "miércoles",
         "titulo": "Oído fino",
         "objetivo": "Dictado e intervalos.",
         "bloques": [
@@ -527,7 +509,6 @@
         ]
       },
       {
-        "diaSemana": "viernes",
         "titulo": "Ritmo",
         "objetivo": "Síncopa y cromática estables.",
         "bloques": [
@@ -554,7 +535,6 @@
         ]
       },
       {
-        "diaSemana": "sábado",
         "titulo": "Repertorio vivo",
         "objetivo": "Repasar lo vencido y grabar lo nuevo.",
         "bloques": [
@@ -609,7 +589,6 @@
     "foco": "Vibrato, dinámicas, tercera octava hasta Si6, menores, Taffanel & Gaubert y Köhler II.",
     "sesiones": [
       {
-        "diaSemana": "lunes",
         "titulo": "Vibrato y dinámicas",
         "objetivo": "Un sonido que canta.",
         "bloques": [
@@ -631,7 +610,6 @@
         ]
       },
       {
-        "diaSemana": "martes",
         "titulo": "Taffanel & Gaubert",
         "objetivo": "La rutina de técnica para siempre.",
         "bloques": [
@@ -658,7 +636,6 @@
         ]
       },
       {
-        "diaSemana": "miércoles",
         "titulo": "Melodía y acordes",
         "objetivo": "Oír también la armonía.",
         "bloques": [
@@ -680,7 +657,6 @@
         ]
       },
       {
-        "diaSemana": "viernes",
         "titulo": "Agudos y trinos",
         "objetivo": "La tercera octava afinada.",
         "bloques": [
@@ -707,7 +683,6 @@
         ]
       },
       {
-        "diaSemana": "sábado",
         "titulo": "Repertorio vivo",
         "objetivo": "Repasar lo vencido y grabar lo nuevo.",
         "bloques": [
@@ -762,7 +737,6 @@
     "foco": "Doble y triple picado, tercera octava completa, Taffanel & Gaubert EJ 4 y Andersen.",
     "sesiones": [
       {
-        "diaSemana": "lunes",
         "titulo": "Doble picado",
         "objetivo": "La lengua rápida, desde cero.",
         "bloques": [
@@ -784,7 +758,6 @@
         ]
       },
       {
-        "diaSemana": "martes",
         "titulo": "Andersen",
         "objetivo": "Estudios de articulación y velocidad.",
         "bloques": [
@@ -812,7 +785,6 @@
         ]
       },
       {
-        "diaSemana": "miércoles",
         "titulo": "Oído de rayo",
         "objetivo": "Transcribir pasajes rápidos.",
         "bloques": [
@@ -834,7 +806,6 @@
         ]
       },
       {
-        "diaSemana": "viernes",
         "titulo": "Triple picado",
         "objetivo": "Tresillos parejos.",
         "bloques": [
@@ -861,7 +832,6 @@
         ]
       },
       {
-        "diaSemana": "sábado",
         "titulo": "Repertorio vivo",
         "objetivo": "Repasar lo vencido y grabar lo nuevo.",
         "bloques": [
@@ -916,7 +886,6 @@
     "foco": "Obras de concierto: lengua de rayo, terceras, arpegios, resistencia y tu propio arreglo.",
     "sesiones": [
       {
-        "diaSemana": "lunes",
         "titulo": "Terceras",
         "objetivo": "La base de los pasajes de concierto.",
         "bloques": [
@@ -938,7 +907,6 @@
         ]
       },
       {
-        "diaSemana": "martes",
         "titulo": "Arpegios y estudios",
         "objetivo": "Todas las tonalidades.",
         "bloques": [
@@ -966,7 +934,6 @@
         ]
       },
       {
-        "diaSemana": "miércoles",
         "titulo": "Arreglista",
         "objetivo": "Tu propia versión de una canción.",
         "bloques": [
@@ -988,7 +955,6 @@
         ]
       },
       {
-        "diaSemana": "viernes",
         "titulo": "Resistencia",
         "objetivo": "Aguantar una obra entera.",
         "bloques": [
@@ -1015,7 +981,6 @@
         ]
       },
       {
-        "diaSemana": "sábado",
         "titulo": "Repertorio vivo",
         "objetivo": "Repasar lo vencido y grabar lo nuevo.",
         "bloques": [
@@ -1070,7 +1035,6 @@
     "foco": "La cumbre: respiración circular y todo a velocidad de concierto.",
     "sesiones": [
       {
-        "diaSemana": "lunes",
         "titulo": "Respiración circular",
         "objetivo": "Tocar sin cortar el aire.",
         "bloques": [
@@ -1092,7 +1056,6 @@
         ]
       },
       {
-        "diaSemana": "martes",
         "titulo": "Técnica de concierto",
         "objetivo": "Velocidad con control.",
         "bloques": [
@@ -1120,7 +1083,6 @@
         ]
       },
       {
-        "diaSemana": "miércoles",
         "titulo": "Escuchar a los grandes",
         "objetivo": "Aprender de otras versiones.",
         "bloques": [
@@ -1142,7 +1104,6 @@
         ]
       },
       {
-        "diaSemana": "viernes",
         "titulo": "Pasajes",
         "objetivo": "Los pasajes del jefe como estudios.",
         "bloques": [
@@ -1164,7 +1125,6 @@
         ]
       },
       {
-        "diaSemana": "sábado",
         "titulo": "Repertorio vivo",
         "objetivo": "Repasar lo vencido y grabar lo nuevo.",
         "bloques": [

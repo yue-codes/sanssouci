@@ -1,18 +1,20 @@
 /**
  * @file La rutina después del día 90: semanas tipo por zona (`semanas.json`).
  *
- * Del día 91 en adelante no hay calendario. Cada semana repite la semana tipo de tu
- * zona actual (lunes, martes, miércoles, viernes y sábado; jueves y domingo, descanso),
- * y cada 4 semanas el sábado se cambia por la revisión del mes. Funciones puras.
+ * Del día 91 en adelante no hay plan día a día. Cada semana repite la semana tipo de
+ * tu zona actual con el mismo ritmo que el plan (días 1, 2, 3, 5 y 6 de cada semana;
+ * el 4 y el 7, descanso: ver `@/lib/plan`), y cada 4 semanas la quinta sesión se
+ * cambia por la revisión del mes. Se sigue contando desde tu día 1. Funciones puras.
  */
 import type { Nivel, SemanaTipo } from "@/lib/contenido";
-import { diasEntre, indiceDiaSemana, parsearFecha, sumarDias } from "@/lib/fechas";
+import { fechaDelDia } from "@/lib/fechas";
+import { DIAS_DEL_PLAN, posicionEnSemana, semanaDelDia } from "@/lib/plan";
 
-/** Cada cuántas semanas el sábado es de revisión. */
+/** Cada cuántas semanas la quinta sesión es de revisión. */
 export const SEMANAS_POR_REVISION = 4;
 
-/** Posición de cada día de práctica en la semana (0 = lunes) → índice de su sesión en la semana tipo. */
-const SESION_DEL_DIA = new Map([[0, 0], [1, 1], [2, 2], [4, 3], [5, 4]]);
+/** Posición de cada día de práctica en la semana del plan (1 a 7) → índice de su sesión en la semana tipo. */
+const SESION_DE_LA_POSICION = new Map([[1, 0], [2, 1], [3, 2], [5, 3], [6, 4]]);
 
 /**
  * La semana tipo de una zona. Si esa zona no tiene (la 0, la de antes de la flauta),
@@ -28,18 +30,20 @@ export function semanaDeZona(semanas: readonly SemanaTipo[], niveles: readonly N
   return enOrden.find((s) => ordenDe(s) >= orden) ?? enOrden[enOrden.length - 1];
 }
 
-/** Una sesión de la rutina con su fecha. */
+/** Una sesión de la rutina, con su día y su fecha. */
 export interface SesionDeRutina {
   titulo: string;
   objetivo: string;
   bloques: SemanaTipo["data"]["revision"]["bloques"];
+  /** Número de día contado desde tu día 1 (91 en adelante). */
+  dia: number;
   /** Fecha (ISO) en que toca. */
   fecha: string;
-  /** ¿Es la revisión del mes (en lugar de la sesión normal del sábado)? */
+  /** ¿Es la revisión del mes (en lugar de la quinta sesión)? */
   revision: boolean;
   /** `hoy` si toca hoy; `proxima` si hoy es descanso y es la siguiente. */
   motivo: "hoy" | "proxima";
-  /** Número de semana desde que acabó el plan (la 1 empieza el lunes siguiente al día 90). */
+  /** Número de semana desde que acabó el plan (la 1 es la primera semana completa después del día 90). */
   semana: number;
 }
 
@@ -47,20 +51,27 @@ export interface SesionDeRutina {
  * La sesión de la rutina que toca hoy (o la siguiente, si hoy se descansa).
  *
  * @param semana La semana tipo de tu zona (ver `semanaDeZona`).
- * @param fechaHoy Fecha de hoy, «AAAA-MM-DD».
- * @param dia90 Fecha del día 90 del plan: la rutina cuenta las semanas desde el lunes siguiente.
- * @example sesionDeRutina(semana, "2027-03-06", "2027-02-06") // sábado de la semana 4 → la revisión del mes
+ * @param hoy Número de día de hoy contado desde tu día 1 (más de 90).
+ * @param inicio Tu día 1, «AAAA-MM-DD» (para la fecha de la sesión).
+ * @example sesionDeRutina(semana, 118, "2026-12-11") // día 6 de la semana 17 = 4.ª semana de rutina → la revisión
  */
-export function sesionDeRutina(semana: SemanaTipo, fechaHoy: string, dia90: string): SesionDeRutina {
-  const lunes = sumarDias(dia90, 2); // el día 90 es sábado: el lunes siguiente es +2
-  for (let k = 0; k < 7; k++) {
-    const fecha = sumarDias(fechaHoy, k);
-    const i = SESION_DEL_DIA.get(indiceDiaSemana(fecha));
+export function sesionDeRutina(semana: SemanaTipo, hoy: number, inicio: string): SesionDeRutina {
+  for (let dia = hoy; dia < hoy + 7; dia++) {
+    const i = SESION_DE_LA_POSICION.get(posicionEnSemana(dia));
     if (i === undefined) continue;
-    const numSemana = Math.max(1, Math.floor(diasEntre(parsearFecha(lunes), parsearFecha(fecha)) / 7) + 1);
+    const numSemana = Math.max(1, semanaDelDia(dia) - semanaDelDia(DIAS_DEL_PLAN));
     const revision = i === 4 && numSemana % SEMANAS_POR_REVISION === 0;
     const s = revision ? semana.data.revision : semana.data.sesiones[i];
-    return { titulo: s.titulo, objetivo: s.objetivo, bloques: s.bloques, fecha, revision, motivo: k === 0 ? "hoy" : "proxima", semana: numSemana };
+    return {
+      titulo: s.titulo,
+      objetivo: s.objetivo,
+      bloques: s.bloques,
+      dia,
+      fecha: fechaDelDia(inicio, dia),
+      revision,
+      motivo: dia === hoy ? "hoy" : "proxima",
+      semana: numSemana,
+    };
   }
   throw new Error("Una semana siempre tiene algún día de práctica.");
 }

@@ -33,8 +33,8 @@ const CAMPO =
 /** Los tres campos, con lo que cambia entre ellos. */
 const campos = [
   { id: "nombre", etiqueta: "Nombre", tipo: "text", Icono: User, ayuda: "Cómo te saluda el panel. Si lo dejas vacío, usa tu correo.", extra: { maxlength: 80, autocomplete: "nickname" } },
-  { id: "fechaInicio", etiqueta: "Día 1 del plan", tipo: "date", Icono: CalendarDays, ayuda: "El día en que empezaste. De aquí sale «Día N de 90».", extra: { required: true } },
-  { id: "fechaFlauta", etiqueta: "Llegada de la flauta", tipo: "date", Icono: CalendarDays, ayuda: "Déjalo vacío hasta que la tengas en las manos.", extra: { min: valores.fechaInicio || undefined } },
+  { id: "fechaInicio", etiqueta: "Día 1 del plan", tipo: "date", Icono: CalendarDays, ayuda: "De aquí sale «Día N de 90». Vacío = aún no empiezas. Para retomar tras faltar, usa «Retomar» en el panel.", extra: {} },
+  { id: "fechaFlauta", etiqueta: "Llegada de la flauta", tipo: "date", Icono: CalendarDays, ayuda: "Déjalo vacío hasta que la tengas en las manos.", extra: {} },
 ] as const;
 ---
 

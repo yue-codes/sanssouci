@@ -2,9 +2,6 @@
   {
     "id": "dia-01",
     "numero": 1,
-    "fecha": "2026-11-09",
-    "diaSemana": "lunes",
-    "semana": 1,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 1,
@@ -41,9 +38,6 @@
   {
     "id": "dia-02",
     "numero": 2,
-    "fecha": "2026-11-10",
-    "diaSemana": "martes",
-    "semana": 1,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 2,
@@ -79,9 +73,6 @@
   {
     "id": "dia-03",
     "numero": 3,
-    "fecha": "2026-11-11",
-    "diaSemana": "miércoles",
-    "semana": 1,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 3,
@@ -120,9 +111,6 @@
   {
     "id": "dia-04",
     "numero": 4,
-    "fecha": "2026-11-12",
-    "diaSemana": "jueves",
-    "semana": 1,
     "fase": "sin-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -133,9 +121,6 @@
   {
     "id": "dia-05",
     "numero": 5,
-    "fecha": "2026-11-13",
-    "diaSemana": "viernes",
-    "semana": 1,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 4,
@@ -172,9 +157,6 @@
   {
     "id": "dia-06",
     "numero": 6,
-    "fecha": "2026-11-14",
-    "diaSemana": "sábado",
-    "semana": 1,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 5,
@@ -210,9 +192,6 @@
   {
     "id": "dia-07",
     "numero": 7,
-    "fecha": "2026-11-15",
-    "diaSemana": "domingo",
-    "semana": 1,
     "fase": "sin-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -223,9 +202,6 @@
   {
     "id": "dia-08",
     "numero": 8,
-    "fecha": "2026-11-16",
-    "diaSemana": "lunes",
-    "semana": 2,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 6,
@@ -259,9 +235,6 @@
   {
     "id": "dia-09",
     "numero": 9,
-    "fecha": "2026-11-17",
-    "diaSemana": "martes",
-    "semana": 2,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 7,
@@ -303,9 +276,6 @@
   {
     "id": "dia-10",
     "numero": 10,
-    "fecha": "2026-11-18",
-    "diaSemana": "miércoles",
-    "semana": 2,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 8,
@@ -344,9 +314,6 @@
   {
     "id": "dia-11",
     "numero": 11,
-    "fecha": "2026-11-19",
-    "diaSemana": "jueves",
-    "semana": 2,
     "fase": "sin-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -357,9 +324,6 @@
   {
     "id": "dia-12",
     "numero": 12,
-    "fecha": "2026-11-20",
-    "diaSemana": "viernes",
-    "semana": 2,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 9,
@@ -394,9 +358,6 @@
   {
     "id": "dia-13",
     "numero": 13,
-    "fecha": "2026-11-21",
-    "diaSemana": "sábado",
-    "semana": 2,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 10,
@@ -434,9 +395,6 @@
   {
     "id": "dia-14",
     "numero": 14,
-    "fecha": "2026-11-22",
-    "diaSemana": "domingo",
-    "semana": 2,
     "fase": "sin-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -447,9 +405,6 @@
   {
     "id": "dia-15",
     "numero": 15,
-    "fecha": "2026-11-23",
-    "diaSemana": "lunes",
-    "semana": 3,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 11,
@@ -490,9 +445,6 @@
   {
     "id": "dia-16",
     "numero": 16,
-    "fecha": "2026-11-24",
-    "diaSemana": "martes",
-    "semana": 3,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 12,
@@ -528,9 +480,6 @@
   {
     "id": "dia-17",
     "numero": 17,
-    "fecha": "2026-11-25",
-    "diaSemana": "miércoles",
-    "semana": 3,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 13,
@@ -566,9 +515,6 @@
   {
     "id": "dia-18",
     "numero": 18,
-    "fecha": "2026-11-26",
-    "diaSemana": "jueves",
-    "semana": 3,
     "fase": "sin-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -579,9 +525,6 @@
   {
     "id": "dia-19",
     "numero": 19,
-    "fecha": "2026-11-27",
-    "diaSemana": "viernes",
-    "semana": 3,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 14,
@@ -616,9 +559,6 @@
   {
     "id": "dia-20",
     "numero": 20,
-    "fecha": "2026-11-28",
-    "diaSemana": "sábado",
-    "semana": 3,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 15,
@@ -646,9 +586,6 @@
   {
     "id": "dia-21",
     "numero": 21,
-    "fecha": "2026-11-29",
-    "diaSemana": "domingo",
-    "semana": 3,
     "fase": "sin-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -659,9 +596,6 @@
   {
     "id": "dia-22",
     "numero": 22,
-    "fecha": "2026-11-30",
-    "diaSemana": "lunes",
-    "semana": 4,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 16,
@@ -698,9 +632,6 @@
   {
     "id": "dia-23",
     "numero": 23,
-    "fecha": "2026-12-01",
-    "diaSemana": "martes",
-    "semana": 4,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 17,
@@ -730,9 +661,6 @@
   {
     "id": "dia-24",
     "numero": 24,
-    "fecha": "2026-12-02",
-    "diaSemana": "miércoles",
-    "semana": 4,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 18,
@@ -763,9 +691,6 @@
   {
     "id": "dia-25",
     "numero": 25,
-    "fecha": "2026-12-03",
-    "diaSemana": "jueves",
-    "semana": 4,
     "fase": "sin-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -776,9 +701,6 @@
   {
     "id": "dia-26",
     "numero": 26,
-    "fecha": "2026-12-04",
-    "diaSemana": "viernes",
-    "semana": 4,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 19,
@@ -811,9 +733,6 @@
   {
     "id": "dia-27",
     "numero": 27,
-    "fecha": "2026-12-05",
-    "diaSemana": "sábado",
-    "semana": 4,
     "fase": "sin-flauta",
     "tipo": "practica",
     "sesion": 20,
@@ -851,9 +770,6 @@
   {
     "id": "dia-28",
     "numero": 28,
-    "fecha": "2026-12-06",
-    "diaSemana": "domingo",
-    "semana": 4,
     "fase": "sin-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -864,9 +780,6 @@
   {
     "id": "dia-29",
     "numero": 29,
-    "fecha": "2026-12-07",
-    "diaSemana": "lunes",
-    "semana": 5,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 21,
@@ -897,9 +810,6 @@
   {
     "id": "dia-30",
     "numero": 30,
-    "fecha": "2026-12-08",
-    "diaSemana": "martes",
-    "semana": 5,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 22,
@@ -934,9 +844,6 @@
   {
     "id": "dia-31",
     "numero": 31,
-    "fecha": "2026-12-09",
-    "diaSemana": "miércoles",
-    "semana": 5,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 23,
@@ -970,9 +877,6 @@
   {
     "id": "dia-32",
     "numero": 32,
-    "fecha": "2026-12-10",
-    "diaSemana": "jueves",
-    "semana": 5,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -983,9 +887,6 @@
   {
     "id": "dia-33",
     "numero": 33,
-    "fecha": "2026-12-11",
-    "diaSemana": "viernes",
-    "semana": 5,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 24,
@@ -1023,9 +924,6 @@
   {
     "id": "dia-34",
     "numero": 34,
-    "fecha": "2026-12-12",
-    "diaSemana": "sábado",
-    "semana": 5,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 25,
@@ -1061,9 +959,6 @@
   {
     "id": "dia-35",
     "numero": 35,
-    "fecha": "2026-12-13",
-    "diaSemana": "domingo",
-    "semana": 5,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -1074,9 +969,6 @@
   {
     "id": "dia-36",
     "numero": 36,
-    "fecha": "2026-12-14",
-    "diaSemana": "lunes",
-    "semana": 6,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 26,
@@ -1105,14 +997,11 @@
       }
     ],
     "logrosPosibles": [],
-    "notas": "Aplica hoy las 2 correcciones que anotaste en tu autoevaluación del viernes. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
+    "notas": "Aplica hoy las 2 correcciones que anotaste en tu autoevaluación de la sesión anterior. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-37",
     "numero": 37,
-    "fecha": "2026-12-15",
-    "diaSemana": "martes",
-    "semana": 6,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 27,
@@ -1146,9 +1035,6 @@
   {
     "id": "dia-38",
     "numero": 38,
-    "fecha": "2026-12-16",
-    "diaSemana": "miércoles",
-    "semana": 6,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 28,
@@ -1182,9 +1068,6 @@
   {
     "id": "dia-39",
     "numero": 39,
-    "fecha": "2026-12-17",
-    "diaSemana": "jueves",
-    "semana": 6,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -1195,9 +1078,6 @@
   {
     "id": "dia-40",
     "numero": 40,
-    "fecha": "2026-12-18",
-    "diaSemana": "viernes",
-    "semana": 6,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 29,
@@ -1226,9 +1106,6 @@
   {
     "id": "dia-41",
     "numero": 41,
-    "fecha": "2026-12-19",
-    "diaSemana": "sábado",
-    "semana": 6,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 30,
@@ -1260,9 +1137,6 @@
   {
     "id": "dia-42",
     "numero": 42,
-    "fecha": "2026-12-20",
-    "diaSemana": "domingo",
-    "semana": 6,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -1273,9 +1147,6 @@
   {
     "id": "dia-43",
     "numero": 43,
-    "fecha": "2026-12-21",
-    "diaSemana": "lunes",
-    "semana": 7,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 31,
@@ -1314,9 +1185,6 @@
   {
     "id": "dia-44",
     "numero": 44,
-    "fecha": "2026-12-22",
-    "diaSemana": "martes",
-    "semana": 7,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 32,
@@ -1346,9 +1214,6 @@
   {
     "id": "dia-45",
     "numero": 45,
-    "fecha": "2026-12-23",
-    "diaSemana": "miércoles",
-    "semana": 7,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 33,
@@ -1376,9 +1241,6 @@
   {
     "id": "dia-46",
     "numero": 46,
-    "fecha": "2026-12-24",
-    "diaSemana": "jueves",
-    "semana": 7,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -1389,35 +1251,38 @@
   {
     "id": "dia-47",
     "numero": 47,
-    "fecha": "2026-12-25",
-    "diaSemana": "viernes",
-    "semana": 7,
     "fase": "con-flauta",
-    "tipo": "festivo-opcional",
+    "tipo": "practica",
     "sesion": 34,
-    "titulo": "Navidad (opcional)",
-    "objetivo": "Sesión corta y sin presión.",
+    "titulo": "Picado en la melodía",
+    "objetivo": "Llevar el picado simple a Wellerman sin perder el sonido.",
     "bloques": [
       {
         "tipo": "calentamiento",
         "minutos": 10,
-        "actividad": "Notas largas suaves."
+        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+      },
+      {
+        "tipo": "tecnica",
+        "minutos": 15,
+        "actividad": "Picado simple 'tu' en Re-Mi-Fa#-Sol: 4 negras por nota a 60, luego corcheas a 50. La lengua toca detrás de los dientes; el aire no se corta."
       },
       {
         "tipo": "repertorio",
-        "minutos": 15,
-        "actividad": "Toca lo que te apetezca: Wellerman o un villancico de oído."
+        "minutos": 20,
+        "actividad": "Wellerman frase a frase con picado limpio, a 60. Si una frase se ensucia, tócala ligada y luego vuelve a picarla."
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 3,
+        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
       }
     ],
-    "logrosPosibles": [],
-    "notas": "Festivo: sesión opcional de 20–30 min."
+    "logrosPosibles": []
   },
   {
     "id": "dia-48",
     "numero": 48,
-    "fecha": "2026-12-26",
-    "diaSemana": "sábado",
-    "semana": 7,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 35,
@@ -1445,9 +1310,6 @@
   {
     "id": "dia-49",
     "numero": 49,
-    "fecha": "2026-12-27",
-    "diaSemana": "domingo",
-    "semana": 7,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -1458,9 +1320,6 @@
   {
     "id": "dia-50",
     "numero": 50,
-    "fecha": "2026-12-28",
-    "diaSemana": "lunes",
-    "semana": 8,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 36,
@@ -1488,9 +1347,6 @@
   {
     "id": "dia-51",
     "numero": 51,
-    "fecha": "2026-12-29",
-    "diaSemana": "martes",
-    "semana": 8,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 37,
@@ -1518,9 +1374,6 @@
   {
     "id": "dia-52",
     "numero": 52,
-    "fecha": "2026-12-30",
-    "diaSemana": "miércoles",
-    "semana": 8,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 38,
@@ -1553,9 +1406,6 @@
   {
     "id": "dia-53",
     "numero": 53,
-    "fecha": "2026-12-31",
-    "diaSemana": "jueves",
-    "semana": 8,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -1566,14 +1416,11 @@
   {
     "id": "dia-54",
     "numero": 54,
-    "fecha": "2027-01-01",
-    "diaSemana": "viernes",
-    "semana": 8,
     "fase": "con-flauta",
-    "tipo": "festivo-opcional",
+    "tipo": "practica",
     "sesion": 39,
-    "titulo": "Año Nuevo (opcional)",
-    "objetivo": "Sesión corta y suave.",
+    "titulo": "Afinación consciente",
+    "objetivo": "Escuchar hacia dónde se va cada nota y corregirla con el aire, no con los labios apretados.",
     "bloques": [
       {
         "tipo": "calentamiento",
@@ -1581,20 +1428,26 @@
         "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
       },
       {
-        "tipo": "repertorio",
+        "tipo": "sonido",
         "minutos": 15,
-        "actividad": "Wellerman tranquila, solo para disfrutar."
+        "actividad": "Mi5, Fa#5 y Sol5: toca cada nota 4 s sin mirar el afinador y luego compruébalo. Si sube, abre un poco el labio y dirige el aire más abajo; si baja, al revés."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 20,
+        "actividad": "Wellerman a 66, atento a la afinación de las notas largas de cada frase."
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 3,
+        "actividad": "Cuaderno (sin soplar): anota qué notas tienden a irse altas o bajas en tu flauta."
       }
     ],
-    "logrosPosibles": [],
-    "notas": "Festivo: sesión opcional de 20–30 min."
+    "logrosPosibles": []
   },
   {
     "id": "dia-55",
     "numero": 55,
-    "fecha": "2027-01-02",
-    "diaSemana": "sábado",
-    "semana": 8,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 40,
@@ -1622,9 +1475,6 @@
   {
     "id": "dia-56",
     "numero": 56,
-    "fecha": "2027-01-03",
-    "diaSemana": "domingo",
-    "semana": 8,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -1635,9 +1485,6 @@
   {
     "id": "dia-57",
     "numero": 57,
-    "fecha": "2027-01-04",
-    "diaSemana": "lunes",
-    "semana": 9,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 41,
@@ -1665,9 +1512,6 @@
   {
     "id": "dia-58",
     "numero": 58,
-    "fecha": "2027-01-05",
-    "diaSemana": "martes",
-    "semana": 9,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 42,
@@ -1695,9 +1539,6 @@
   {
     "id": "dia-59",
     "numero": 59,
-    "fecha": "2027-01-06",
-    "diaSemana": "miércoles",
-    "semana": 9,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 43,
@@ -1725,9 +1566,6 @@
   {
     "id": "dia-60",
     "numero": 60,
-    "fecha": "2027-01-07",
-    "diaSemana": "jueves",
-    "semana": 9,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -1738,9 +1576,6 @@
   {
     "id": "dia-61",
     "numero": 61,
-    "fecha": "2027-01-08",
-    "diaSemana": "viernes",
-    "semana": 9,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 44,
@@ -1768,9 +1603,6 @@
   {
     "id": "dia-62",
     "numero": 62,
-    "fecha": "2027-01-09",
-    "diaSemana": "sábado",
-    "semana": 9,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 45,
@@ -1800,9 +1632,6 @@
   {
     "id": "dia-63",
     "numero": 63,
-    "fecha": "2027-01-10",
-    "diaSemana": "domingo",
-    "semana": 9,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -1813,9 +1642,6 @@
   {
     "id": "dia-64",
     "numero": 64,
-    "fecha": "2027-01-11",
-    "diaSemana": "lunes",
-    "semana": 10,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 46,
@@ -1850,9 +1676,6 @@
   {
     "id": "dia-65",
     "numero": 65,
-    "fecha": "2027-01-12",
-    "diaSemana": "martes",
-    "semana": 10,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 47,
@@ -1882,9 +1705,6 @@
   {
     "id": "dia-66",
     "numero": 66,
-    "fecha": "2027-01-13",
-    "diaSemana": "miércoles",
-    "semana": 10,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 48,
@@ -1914,9 +1734,6 @@
   {
     "id": "dia-67",
     "numero": 67,
-    "fecha": "2027-01-14",
-    "diaSemana": "jueves",
-    "semana": 10,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -1927,9 +1744,6 @@
   {
     "id": "dia-68",
     "numero": 68,
-    "fecha": "2027-01-15",
-    "diaSemana": "viernes",
-    "semana": 10,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 49,
@@ -1958,9 +1772,6 @@
   {
     "id": "dia-69",
     "numero": 69,
-    "fecha": "2027-01-16",
-    "diaSemana": "sábado",
-    "semana": 10,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 50,
@@ -1991,9 +1802,6 @@
   {
     "id": "dia-70",
     "numero": 70,
-    "fecha": "2027-01-17",
-    "diaSemana": "domingo",
-    "semana": 10,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -2004,9 +1812,6 @@
   {
     "id": "dia-71",
     "numero": 71,
-    "fecha": "2027-01-18",
-    "diaSemana": "lunes",
-    "semana": 11,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 51,
@@ -2034,9 +1839,6 @@
   {
     "id": "dia-72",
     "numero": 72,
-    "fecha": "2027-01-19",
-    "diaSemana": "martes",
-    "semana": 11,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 52,
@@ -2064,9 +1866,6 @@
   {
     "id": "dia-73",
     "numero": 73,
-    "fecha": "2027-01-20",
-    "diaSemana": "miércoles",
-    "semana": 11,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 53,
@@ -2094,9 +1893,6 @@
   {
     "id": "dia-74",
     "numero": 74,
-    "fecha": "2027-01-21",
-    "diaSemana": "jueves",
-    "semana": 11,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -2107,9 +1903,6 @@
   {
     "id": "dia-75",
     "numero": 75,
-    "fecha": "2027-01-22",
-    "diaSemana": "viernes",
-    "semana": 11,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 54,
@@ -2139,9 +1932,6 @@
   {
     "id": "dia-76",
     "numero": 76,
-    "fecha": "2027-01-23",
-    "diaSemana": "sábado",
-    "semana": 11,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 55,
@@ -2171,9 +1961,6 @@
   {
     "id": "dia-77",
     "numero": 77,
-    "fecha": "2027-01-24",
-    "diaSemana": "domingo",
-    "semana": 11,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -2184,9 +1971,6 @@
   {
     "id": "dia-78",
     "numero": 78,
-    "fecha": "2027-01-25",
-    "diaSemana": "lunes",
-    "semana": 12,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 56,
@@ -2216,9 +2000,6 @@
   {
     "id": "dia-79",
     "numero": 79,
-    "fecha": "2027-01-26",
-    "diaSemana": "martes",
-    "semana": 12,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 57,
@@ -2246,9 +2027,6 @@
   {
     "id": "dia-80",
     "numero": 80,
-    "fecha": "2027-01-27",
-    "diaSemana": "miércoles",
-    "semana": 12,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 58,
@@ -2276,9 +2054,6 @@
   {
     "id": "dia-81",
     "numero": 81,
-    "fecha": "2027-01-28",
-    "diaSemana": "jueves",
-    "semana": 12,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -2289,9 +2064,6 @@
   {
     "id": "dia-82",
     "numero": 82,
-    "fecha": "2027-01-29",
-    "diaSemana": "viernes",
-    "semana": 12,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 59,
@@ -2319,9 +2091,6 @@
   {
     "id": "dia-83",
     "numero": 83,
-    "fecha": "2027-01-30",
-    "diaSemana": "sábado",
-    "semana": 12,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 60,
@@ -2350,9 +2119,6 @@
   {
     "id": "dia-84",
     "numero": 84,
-    "fecha": "2027-01-31",
-    "diaSemana": "domingo",
-    "semana": 12,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -2363,9 +2129,6 @@
   {
     "id": "dia-85",
     "numero": 85,
-    "fecha": "2027-02-01",
-    "diaSemana": "lunes",
-    "semana": 13,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 61,
@@ -2393,9 +2156,6 @@
   {
     "id": "dia-86",
     "numero": 86,
-    "fecha": "2027-02-02",
-    "diaSemana": "martes",
-    "semana": 13,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 62,
@@ -2423,9 +2183,6 @@
   {
     "id": "dia-87",
     "numero": 87,
-    "fecha": "2027-02-03",
-    "diaSemana": "miércoles",
-    "semana": 13,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 63,
@@ -2453,9 +2210,6 @@
   {
     "id": "dia-88",
     "numero": 88,
-    "fecha": "2027-02-04",
-    "diaSemana": "jueves",
-    "semana": 13,
     "fase": "con-flauta",
     "tipo": "descanso",
     "titulo": "Descanso",
@@ -2466,9 +2220,6 @@
   {
     "id": "dia-89",
     "numero": 89,
-    "fecha": "2027-02-05",
-    "diaSemana": "viernes",
-    "semana": 13,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 64,
@@ -2496,9 +2247,6 @@
   {
     "id": "dia-90",
     "numero": 90,
-    "fecha": "2027-02-06",
-    "diaSemana": "sábado",
-    "semana": 13,
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 65,

@@ -23,6 +23,8 @@ interface Props {
   victoria: Victoria | null;
   /** ¿Hay sesión? Sin ella, al vencer se invita a entrar. */
   sesion: boolean;
+  /** Tu día 1 («AAAA-MM-DD»), o `null`; se publica en `estadoJefe` para `FaltanDias`. */
+  inicio: string | null;
 }
 
 /** Clase de los campos del formulario de victoria. */
@@ -46,7 +48,7 @@ const ETIQUETA = "font-mono text-[0.6875rem] tracking-[0.06em] text-tenue upperc
  * y lectores de pantalla sin trabajo extra.
  */
 export default function CombateJefe(props: Props) {
-  const { jefe, nombre, criterios, tempo, llaves, obtenidos, sesion } = props;
+  const { jefe, nombre, criterios, tempo, llaves, obtenidos, sesion, inicio } = props;
   const victoria = useSignal(props.victoria);
   const video = useSignal("");
   const tempoLogrado = useSignal("");
@@ -61,7 +63,7 @@ export default function CombateJefe(props: Props) {
 
   // Publica tu progreso para la portada; y otra vez cuando vences o anulas.
   useEffect(() => {
-    estadoJefe.value = { vencido, obtenidos: new Set(obtenidos) };
+    estadoJefe.value = { vencido, obtenidos: new Set(obtenidos), inicio };
   }, [vencido]);
 
   async function guardar(e: Event) {

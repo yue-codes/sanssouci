@@ -9,6 +9,8 @@ import { esEstadoCancion, type EstadoCancion } from "@/lib/estado-cancion";
 import type { Progreso } from "@/lib/progreso";
 import type { ClienteSupabase } from "@/lib/supabase";
 import type { Database } from "@/lib/tipos-supabase";
+import { diaDelPlanHoy } from "@/lib/fechas";
+import { SITIO } from "@/config/sitio";
 
 /** Fila de `perfiles`. */
 export type Perfil = Database["public"]["Tables"]["perfiles"]["Row"];
@@ -111,10 +113,24 @@ export async function cargarEstadosCanciones(supabase: ClienteSupabase, cancionI
   return new Map(filas);
 }
 
+/**
+ * Qué día del plan es hoy para alguien, según su día 1.
+ *
+ * @param inicio Su día 1 (`perfiles.fecha_inicio`), o `null` si aún no pulsó «Empezar».
+ * @returns El día (≤ 0 si empieza más adelante, > 90 si ya terminó), o `null` sin día 1.
+ */
+export function hoyDelPlan(inicio: string | null): number | null {
+  return inicio ? diaDelPlanHoy(inicio, SITIO.zonaHoraria) : null;
+}
+
 /** El progreso de quien visita una página pública, y en qué situación se cargó. */
 export interface ProgresoDeVisita {
   /** Su progreso, o `PROGRESO_VACIO` sin sesión o si Supabase falló. */
   progreso: Progreso;
+  /** Su día 1 («AAAA-MM-DD»), o `null` sin sesión o si aún no empezó. */
+  inicio: string | null;
+  /** Qué día del plan es hoy para esta persona (ver `hoyDelPlan`); `null` sin día 1. */
+  hoy: number | null;
   /** ¿Hay sesión (y se pudo leer el progreso)? Sin ella, la página invita a entrar. */
   sesion: boolean;
   /** Hay sesión pero Supabase falló: la página se pinta igual y avisa. */
@@ -129,17 +145,24 @@ export interface ProgresoDeVisita {
  * Island, un error dejaría el esqueleto en pantalla para siempre).
  *
  * @param locals `Astro.locals` (el middleware deja ahí el cliente y el usuario).
- * @returns El progreso y si hay sesión o hubo un fallo.
+ * @returns El progreso, tu día 1 y «hoy», y si hay sesión o hubo un fallo.
  *
  * @example
- * const { progreso, sesion, fallo } = await progresoDeVisita(Astro.locals);
+ * const { progreso, hoy, inicio, sesion, fallo } = await progresoDeVisita(Astro.locals);
  */
 export async function progresoDeVisita(locals: App.Locals): Promise<ProgresoDeVisita> {
-  if (!locals.usuario) return { progreso: PROGRESO_VACIO, sesion: false, fallo: false };
+  const vacio = { progreso: PROGRESO_VACIO, inicio: null, hoy: null };
+  if (!locals.usuario) return { ...vacio, sesion: false, fallo: false };
   try {
-    return { progreso: await cargarProgreso(locals.supabase), sesion: true, fallo: false };
+    const [progreso, perfil] = await Promise.all([
+      cargarProgreso(locals.supabase),
+      locals.supabase.from("perfiles").select("fecha_inicio").single(),
+    ]);
+    if (perfil.error) throw new Error(`No se pudo leer el perfil: ${perfil.error.message}`);
+    const inicio = perfil.data.fecha_inicio;
+    return { progreso, inicio, hoy: hoyDelPlan(inicio), sesion: true, fallo: false };
   } catch (e) {
     console.error("[progresoDeVisita]", e);
-    return { progreso: PROGRESO_VACIO, sesion: false, fallo: true };
+    return { ...vacio, sesion: false, fallo: true };
   }
 }

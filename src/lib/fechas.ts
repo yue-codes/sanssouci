@@ -2,8 +2,9 @@
  * @file Utilidades de fechas del plan.
  *
  * Son funciones puras (no leen nada global), así que sirven igual en el servidor,
- * en el navegador y en pruebas. Las fechas de los JSON van en formato ISO
- * ("AAAA-MM-DD") y se interpretan en la hora local.
+ * en el navegador y en pruebas. El contenido no tiene fechas: salen del día 1 de
+ * cada persona (`fechaDelDia`). Van en formato ISO ("AAAA-MM-DD") y se
+ * interpretan en la hora local.
  */
 
 /**
@@ -58,6 +59,14 @@ export function fechaCorta(iso: string): string {
 }
 
 /**
+ * Día de la semana abreviado, sin punto.
+ * @example diaSemanaCorto("2026-12-11") // → "vie"
+ */
+export function diaSemanaCorto(iso: string): string {
+  return parsearFecha(iso).toLocaleDateString("es-MX", { weekday: "short" }).replace(".", "");
+}
+
+/**
  * Suma días a una fecha ISO.
  * @example sumarDias("2026-11-09", 89) // → "2027-02-06"
  */
@@ -65,6 +74,29 @@ export function sumarDias(iso: string, dias: number): string {
   const f = parsearFecha(iso);
   f.setDate(f.getDate() + dias);
   return `${f.getFullYear()}-${String(f.getMonth() + 1).padStart(2, "0")}-${String(f.getDate()).padStart(2, "0")}`;
+}
+
+/**
+ * Fecha de un día del plan para quien empezó en `inicioIso`.
+ *
+ * @param inicioIso Tu día 1, «AAAA-MM-DD» (`perfiles.fecha_inicio`).
+ * @param numero Número del día del plan (1 = el día de inicio).
+ * @example fechaDelDia("2026-12-11", 5) // → "2026-12-15"
+ */
+export function fechaDelDia(inicioIso: string, numero: number): string {
+  return sumarDias(inicioIso, numero - 1);
+}
+
+/**
+ * El día 1 que hace que `fechaHoy` sea el día `numero` del plan (para «Retomar»
+ * y para «Empezar hoy / mañana»).
+ *
+ * @param fechaHoy Fecha de hoy, «AAAA-MM-DD» (ver `hoyIso`).
+ * @param numero Día del plan que debe ser hoy (1 = empezar hoy, 0 = empezar mañana).
+ * @example inicioParaQueHoySea("2026-12-20", 5) // → "2026-12-16"
+ */
+export function inicioParaQueHoySea(fechaHoy: string, numero: number): string {
+  return sumarDias(fechaHoy, 1 - numero);
 }
 
 /**
@@ -76,14 +108,6 @@ export function fechaConAnio(iso: string, formato: "corta" | "larga" = "corta"):
   const f = parsearFecha(iso);
   if (formato === "larga") return f.toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" });
   return `${fechaCorta(iso)} ${f.getFullYear()}`;
-}
-
-/**
- * Posición del día en una semana que empieza en lunes: 0 = lunes … 6 = domingo.
- * (`Date.getDay()` empieza en domingo = 0; aquí se desplaza).
- */
-export function indiceDiaSemana(iso: string): number {
-  return (parsearFecha(iso).getDay() + 6) % 7;
 }
 
 /**

@@ -22,7 +22,8 @@ export const SITIO = {
  * `inicio` y dura lo que sumen sus bloques (45 a 60 min).
  */
 export const HORARIO = {
-  dias: "lun, mar, mié, vie y sáb",
+  /** Los días de práctica van por posición en cada semana del plan (ver `@/lib/plan`), no por día de la semana. */
+  dias: "5 días por semana",
   inicio: "20:00",
   fin: "22:00",
 } as const;

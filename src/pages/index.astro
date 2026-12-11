@@ -5,8 +5,8 @@
  * puerta del próximo jefe, el sendero de zonas y las rutas del repertorio.
  *
  * Es de servidor (`prerender = false`): «hoy» (qué sesión toca) se calcula en cada
- * visita, y el sendero y el próximo jefe salen de TU progreso (`progresoDeVisita`).
- * Sin sesión, como si empezaras. Las imágenes salen tal cual (el worker no las
+ * visita desde TU día 1, y el sendero y el próximo jefe salen de TU progreso
+ * (`progresoDeVisita`). Sin sesión o sin día 1, el plan se ve desde el día 1, sin fechas. Las imágenes salen tal cual (el worker no las
  * transforma), por eso ya vienen optimizadas (`pnpm optimizar-imagenes`).
  */
 import { Picture, getImage } from "astro:assets";
@@ -21,30 +21,29 @@ import AvisoProgreso from "@/components/ui/AvisoProgreso.astro";
 import AvisoArranque from "@/components/sesion/AvisoArranque.astro";
 import AvisoRutina from "@/components/sesion/AvisoRutina.astro";
 import { cargarContenido, nombreCortoRuta } from "@/lib/contenido";
-import { arranqueDeHoy, diasParaPartitura, minutosDelDia, sesionDeReferencia, titularDelDia } from "@/lib/calendario";
-import { diaDelPlanHoy, fechaLarga, hoyIso } from "@/lib/fechas";
+import { diasParaPartitura, minutosDelDia, sesionDeReferencia, titularDelDia } from "@/lib/calendario";
+import { fechaDelDia, fechaLarga } from "@/lib/fechas";
+import { DIAS_DEL_PLAN, semanaDelDia } from "@/lib/plan";
 import { sumarMinutos } from "@/lib/formato";
 import { construirSendero } from "@/lib/mapa";
 import { diaDelJefe } from "@/lib/jefes";
 import { progresoDeVisita } from "@/lib/progreso-usuario";
 import { semanaDeZona, sesionDeRutina } from "@/lib/rutina";
-import { HORARIO, SITIO } from "@/config/sitio";
+import { HORARIO } from "@/config/sitio";
 import { IMAGENES, IMAGEN_RUTA } from "@/config/imagenes";
 
 export const prerender = false;
 
 const c = await cargarContenido();
-const { progreso, sesion: conSesion, fallo } = await progresoDeVisita(Astro.locals);
+const { progreso, hoy, inicio, sesion: conSesion, fallo } = await progresoDeVisita(Astro.locals);
 // Esta respuesta es de UNA persona: que ningún CDN ni navegador compartido la guarde.
 Astro.response.headers.set("Cache-Control", "private, no-store");
 
 const partitura = diasParaPartitura(c);
-const hoy = diaDelPlanHoy(partitura[0].fecha, SITIO.zonaHoraria);
 const { dia: sesion, motivo } = sesionDeReferencia(c.dias, hoy);
 const s = sesion.data;
 const minutos = minutosDelDia(sesion);
-// Antes del día 1: la sesión de la semana 0 que toca (o la próxima).
-const arranque = hoy < 1 ? arranqueDeHoy(c.arranque, hoyIso(SITIO.zonaHoraria)) : undefined;
+const antesDelDia1 = hoy === null || hoy < 1;
 
 const paradas = construirSendero(c, progreso);
 const actual = paradas.find((p) => p.estado === "actual") ?? paradas[paradas.length - 1];
@@ -52,15 +51,18 @@ const proximo = paradas.flatMap((p) => p.jefes.map((j) => ({ ...j, zona: p.nivel
 const diaJefe = proximo && diaDelJefe(c, proximo.jefe.id)?.data.numero;
 // Después del día 90: la sesión de la semana tipo de tu zona.
 const rutina =
-  hoy > partitura.length
-    ? sesionDeRutina(semanaDeZona(c.semanas, c.niveles, actual.nivel.data.orden), hoyIso(SITIO.zonaHoraria), partitura[partitura.length - 1].fecha)
-    : undefined;
+  hoy !== null && inicio && hoy > DIAS_DEL_PLAN ? sesionDeRutina(semanaDeZona(c.semanas, c.niveles, actual.nivel.data.orden), hoy, inicio) : undefined;
 
 // Lo que dice la línea pequeña sobre el título, según el momento del plan.
 const titular = titularDelDia(hoy);
 const antetitulo = {
   hoy: `Día ${hoy} de ${partitura.length} · ${actual.nivel.data.nombre}`,
-  proxima: hoy < 1 ? `Empiezas ${titular.enfasis} · tu primera sesión` : `Hoy descansas · la próxima es el día ${s.numero}`,
+  proxima:
+    hoy === null
+      ? "Tu primera sesión · empieza cuando quieras"
+      : hoy < 1
+        ? `Empiezas ${titular.enfasis} · tu primera sesión`
+        : `Hoy descansas · la próxima es el día ${s.numero}`,
   terminado: `Los ${partitura.length} días terminaron · la última sesión`,
 }[motivo];
 
@@ -88,7 +90,7 @@ const totalJefes = c.jefes.length;
   <section class="contenedor grid gap-8 pt-4 lg:grid-cols-[1fr_1.12fr] lg:gap-0 lg:pt-8" aria-labelledby="titulo-portada">
     <div class="flex flex-col justify-center py-4 lg:py-16 lg:pr-14" data-revelar="hijos">
       <p class="flex flex-wrap gap-x-4 gap-y-1 font-mono text-[0.6875rem] tracking-wide text-tenue uppercase">
-        <span>{fechaLarga(s.fecha)}</span>
+        <span>{inicio ? fechaLarga(fechaDelDia(inicio, s.numero)) : `Día ${s.numero} de ${DIAS_DEL_PLAN}`}</span>
         <span><span class="text-acento">{HORARIO.inicio}</span> – {sumarMinutos(HORARIO.inicio, minutos)}</span>
         <span>{s.fase === "sin-flauta" ? "sin flauta" : "con flauta"}</span>
       </p>
@@ -103,7 +105,7 @@ const totalJefes = c.jefes.length;
         <a href={`/dias/${s.numero}`} class="boton">Empezar la sesión <span aria-hidden="true">→</span></a>
         <a href="/calendario" class="boton-borde">Ver la semana</a>
       </div>
-      {arranque && <AvisoArranque arranque={arranque} class="mt-8 max-w-md" />}
+      {antesDelDia1 && <AvisoArranque arranque={c.arranque} class="mt-8 max-w-md" />}
       {rutina && <AvisoRutina sesion={rutina} class="mt-8 max-w-md" />}
       <AvisoProgreso sesion={conSesion} fallo={fallo} volver="/" que="el camino" class="mt-8 max-w-md" />
     </div>
@@ -131,7 +133,7 @@ const totalJefes = c.jefes.length;
         {[0, 1, 2, 3, 4].map((k) => <line x1="0" x2="100" y1={4 + k * 12} y2={4 + k * 12} stroke="currentColor" stroke-width="0.6" vector-effect="non-scaling-stroke" opacity="0.7" />)}
       </svg>
       <p class="absolute right-5 bottom-5 text-right font-mono text-[0.625rem] leading-relaxed text-texto/80 uppercase">
-        Semana {s.semana} de {Math.max(...partitura.map((d) => d.semana))}<br />
+        Semana {semanaDelDia(s.numero)} de {semanaDelDia(DIAS_DEL_PLAN)}<br />
         Zona {actual.nivel.data.orden} · {actual.nivel.data.zona}
       </p>
     </div>
@@ -147,7 +149,7 @@ const totalJefes = c.jefes.length;
       enlace={{ href: "/calendario", texto: "Calendario completo" }}
       tamano="grande"
     />
-    <PartituraNoventaDias client:load dias={partitura} hoy={hoy} />
+    <PartituraNoventaDias client:load dias={partitura} hoy={hoy ?? 0} inicio={inicio} />
   </section>
 
   <!-- ============ ESTA NOCHE + EL JEFE ============ -->
@@ -155,8 +157,9 @@ const totalJefes = c.jefes.length;
     <div data-revelar>
       <ResumenSesion
         dia={sesion}
+        fecha={inicio ? fechaDelDia(inicio, s.numero) : undefined}
         class="h-full"
-        etiqueta={{ hoy: "Esta noche", proxima: hoy < 1 ? "Tu primera sesión" : "Próxima sesión", terminado: "Última sesión del plan" }[motivo]}
+        etiqueta={{ hoy: "Esta noche", proxima: antesDelDia1 ? "Tu primera sesión" : "Próxima sesión", terminado: "Última sesión del plan" }[motivo]}
       />
     </div>
     {proximo && (
@@ -166,7 +169,7 @@ const totalJefes = c.jefes.length;
           cancion={proximo.cancion}
           zona={proximo.zona}
           diaDelPlan={diaJefe}
-          diasRestantes={diaJefe !== undefined && hoy <= diaJefe ? diaJefe - Math.max(hoy, 0) : undefined}
+          diasRestantes={diaJefe !== undefined && hoy !== null && hoy <= diaJefe ? diaJefe - Math.max(hoy, 0) : undefined}
           class="h-full"
         />
       </div>

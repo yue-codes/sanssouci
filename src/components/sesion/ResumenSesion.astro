@@ -20,12 +20,14 @@ interface Props {
   dia: Dia;
   /** Antetítulo, p. ej. «Hoy toca» o «Próxima sesión». */
   etiqueta: string;
+  /** Su fecha en TU plan («AAAA-MM-DD»). Sin ella (sin día 1), se dice el número de día. */
+  fecha?: string;
   /** Si ya está completada (solo con progreso real). Muestra una marca junto al título. */
   hecha?: boolean;
   /** Clases extra. */
   class?: string;
 }
-const { dia, etiqueta, hecha = false, class: clase = "" } = Astro.props;
+const { dia, etiqueta, fecha, hecha = false, class: clase = "" } = Astro.props;
 const d = dia.data;
 const total = minutosDelDia(dia);
 
@@ -41,7 +43,7 @@ const marcas = [...Array.from({ length: Math.ceil(total / 15) }, (_, i) => i * 1
 
 <article class:list={["tarjeta flex flex-col p-6 sm:p-8", clase]}>
   <div class="flex flex-wrap items-center justify-between gap-2">
-    <p class="eyebrow">{etiqueta} · {fechaLarga(d.fecha)}</p>
+    <p class="eyebrow">{etiqueta} · {fecha ? fechaLarga(fecha) : `día ${d.numero}`}</p>
     {hecha && (
       <span class="inline-flex items-center gap-1 font-mono text-[0.6875rem] text-exito uppercase">
         <CircleCheck size={13} aria-hidden="true" /> Hecha

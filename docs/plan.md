@@ -5,7 +5,7 @@ Este es el documento de entrada. Lo que cambia con frecuencia está en `src/data
 | Documento | Qué contiene |
 |---|---|
 | [mapa.md](mapa.md) | Las 9 zonas, sus jefes con las condiciones de victoria, el temario por zona y todos los logros |
-| [plan-90-dias.md](plan-90-dias.md) | Los 90 días, día por día, con fecha real (2 nov 2026 – 30 ene 2027) |
+| [plan-90-dias.md](plan-90-dias.md) | Los 90 días, día por día (sin fechas: tu día 1 es el día que empiezas) |
 | [catalogo.md](catalogo.md) | Todas las obras de tu lista, por ruta y dificultad, con sus versiones |
 | [clasificar-cancion.md](clasificar-cancion.md) | Cómo clasificar una canción nueva |
 
@@ -66,7 +66,7 @@ Sin maestro, el plan elige los estudios. Gariboldi, Köhler y Andersen son de do
 - **Las primeras semanas con flauta, sopla en bloques de 3 a 5 min con descansos.** Marearse al principio es normal (hiperventilación): para, respira normal y sigue cuando se te pase.
 - **No fuerces los labios.** Si te duelen o tiemblan, se acabó la parte de soplar de ese día y pasas a lectura, teoría u oído. La embocadura se construye con constancia, no con fuerza.
 - **Los hombros, abajo y relajados.** Graba un video de vez en cuando para revisar tu postura.
-- **Respeta los descansos de jueves y domingo**: la memoria motora se consolida mientras descansas.
+- **Respeta los descansos (días 4 y 7 de cada semana del plan)**: la memoria motora se consolida mientras descansas.
 - **Señales para parar** (ese día no se sopla más):
   - dolor en muñecas, cuello, espalda o mandíbula;
   - mareo que no se pasa al respirar normal;

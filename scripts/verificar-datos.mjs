@@ -1,6 +1,8 @@
 // Comprobaciones que el esquema de Zod no cubre (reglas entre varios archivos).
 // Uso: pnpm verificar
 import { readFileSync } from "node:fs";
+// Node entiende TypeScript sencillo: la regla de los descansos vive en un solo sitio.
+import { DIAS_DEL_PLAN, esDiaDeDescanso } from "../src/lib/plan.ts";
 
 const leer = (n) => JSON.parse(readFileSync(new URL(`../src/data/${n}.json`, import.meta.url), "utf8"));
 const canciones = leer("canciones");
@@ -19,44 +21,28 @@ check(repetidos.length === 0, `Videos repetidos: ${repetidos.join(", ")}`);
 const lineas = readFileSync(new URL("../canciones.txt", import.meta.url), "utf8").split("\n").filter((l) => l.trim()).length;
 check(ids.length === lineas, `canciones.txt tiene ${lineas} videos, pero hay ${ids.length} clasificados.`);
 
-// 2. El calendario respeta el horario pactado.
-check(dias.length === 90, `Hay ${dias.length} días (deberían ser 90).`);
+// 2. El plan respeta su ritmo (sin fechas: cada persona elige su día 1).
+check(dias.length === DIAS_DEL_PLAN, `Hay ${dias.length} días (deberían ser ${DIAS_DEL_PLAN}).`);
+const numeros = dias.map((d) => d.numero).sort((a, b) => a - b);
+check(numeros.every((n, i) => n === i + 1), "Los días deben ir del 1 al 90, sin huecos ni repetidos.");
 const practica = dias.filter((d) => d.tipo !== "descanso");
 check(practica.length === 65, `Hay ${practica.length} sesiones (deberían ser 65).`);
 for (const d of dias) {
-  const descanso = d.diaSemana === "jueves" || d.diaSemana === "domingo";
-  check(descanso === (d.tipo === "descanso"), `${d.id} (${d.diaSemana}) tiene tipo "${d.tipo}".`);
+  check(esDiaDeDescanso(d.numero) === (d.tipo === "descanso"), `${d.id}: los días 4 y 7 de cada semana son de descanso, y solo esos (tiene tipo "${d.tipo}").`);
   if (d.tipo === "practica") {
     const min = d.bloques.reduce((s, b) => s + b.minutos, 0);
     check(min >= 45 && min <= 60, `${d.id} dura ${min} min (debe ser entre 45 y 60).`);
   }
 }
-// El día 1 es un lunes y los días van seguidos (la fecha de inicio la pone scripts/reprogramar-dias.mjs).
-const ordenados = [...dias].sort((a, b) => a.numero - b.numero);
-const dia1 = new Date(`${ordenados[0]?.fecha}T00:00:00Z`);
-check(dia1.getUTCDay() === 1, `El día 1 (${ordenados[0]?.fecha}) debe ser lunes.`);
-for (const d of ordenados) {
-  const esperada = new Date(dia1.getTime() + (d.numero - 1) * 86_400_000).toISOString().slice(0, 10);
-  check(d.fecha === esperada, `${d.id} tiene fecha ${d.fecha}; le toca ${esperada}.`);
-}
 
-// 2b. La semana 0 (arranque) va antes del día 1 y nunca en día de descanso.
-for (const a of leer("arranque")) {
-  check(a.fecha < ordenados[0].fecha, `${a.id} (${a.fecha}) debe ir antes del día 1 (${ordenados[0].fecha}).`);
-  const dia = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"][new Date(`${a.fecha}T00:00:00Z`).getUTCDay()];
-  check(dia === a.diaSemana, `${a.id}: ${a.fecha} es ${dia}, no ${a.diaSemana}.`);
-  check(dia !== "jueves" && dia !== "domingo", `${a.id} cae en ${dia}, que es de descanso.`);
-}
-
-// 2c. Semanas tipo (después del día 90): una por zona de la 1 a la 8, sesiones en el
-//     orden del horario y cada una (y la revisión) de 45 a 60 min.
+// 2c. Semanas tipo (después del día 90): una por zona de la 1 a la 8, con 5 sesiones
+//     (Zod ya lo exige) y cada una (y la revisión) de 45 a 60 min.
 const semanas = leer("semanas");
 const minutos = (s) => s.bloques.reduce((t, b) => t + b.minutos, 0);
 for (const n of niveles.filter((x) => x.orden >= 1)) {
   check(semanas.filter((s) => s.nivel === n.id).length === 1, `${n.id} debe tener exactamente una semana tipo.`);
 }
 for (const s of semanas) {
-  check(s.sesiones.map((x) => x.diaSemana).join() === "lunes,martes,miércoles,viernes,sábado", `${s.id}: las sesiones deben ir de lunes a sábado sin jueves.`);
   for (const x of [...s.sesiones, s.revision]) {
     check(minutos(x) >= 45 && minutos(x) <= 60, `${s.id} «${x.titulo}» dura ${minutos(x)} min (debe ser entre 45 y 60).`);
   }

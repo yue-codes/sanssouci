@@ -20,8 +20,8 @@ interface Props {
   ultimaZona: number;
   /** El próximo jefe sin vencer, con el orden de su zona. */
   proximo?: JefeZona & { zona: number };
-  /** Número de día de hoy (para la cuenta atrás del jefe). */
-  hoy: number;
+  /** Número de día de hoy (para la cuenta atrás del jefe); `null` sin día 1 (sin cuenta atrás). */
+  hoy: number | null;
   /** Cifras del jugador. */
   cifras: { logros: number; logrosTotal: number; jefes: number; jefesTotal: number };
 }
@@ -29,7 +29,7 @@ const { actual, ultimaZona, proximo, hoy, cifras } = Astro.props;
 const n = actual.nivel.data;
 const imagen = IMAGEN_ZONA[actual.nivel.id] ?? IMAGENES.animeCian;
 const paso = siguientePaso(actual);
-const faltan = proximo?.dia !== undefined && hoy <= proximo.dia ? proximo.dia - Math.max(hoy, 0) : undefined;
+const faltan = proximo?.dia !== undefined && hoy !== null && hoy <= proximo.dia ? proximo.dia - Math.max(hoy, 0) : undefined;
 
 ---
 

@@ -2,28 +2,33 @@
 /**
  * @component SemanaCalendario
  * Una semana del plan como una fila del tablero: a la izquierda, su número,
- * fechas y fase; a la derecha, sus 7 días de lunes a domingo. Los huecos sin día
- * (final del plan) quedan vacíos para no descuadrar.
+ * fechas (o números de día, sin día 1) y fase; a la derecha, sus 7 días. Los huecos
+ * sin día (final del plan) quedan vacíos para no descuadrar.
  *
- * Los nombres de los días (Lun… Dom) los pinta la página una sola vez, arriba.
+ * Los nombres de las columnas los pinta la página una sola vez, arriba.
  */
 import CeldaDia from "./CeldaDia.astro";
 import type { Contenido } from "@/lib/contenido";
 import type { Semana } from "@/lib/calendario";
 import { hitosDelDia, minutosDelDia } from "@/lib/calendario";
-import { fechaCorta } from "@/lib/fechas";
+import { fechaCorta, fechaDelDia } from "@/lib/fechas";
 
 interface Props {
   /** Semana a mostrar (ver `semanasDelPlan`). */
   semana: Semana;
   /** Número del primer día con flauta, para marcar la llegada. */
   diaFlauta: number;
-  /** Número del día de hoy en el plan. */
+  /** Número del día de hoy en el plan (0 si aún no hay día 1). */
   hoy: number;
+  /** Tu día 1 («AAAA-MM-DD»), para las fechas. Sin él, solo números de día. */
+  inicio: string | null;
   /** Contenido (para el nombre de los jefes). */
   c: Contenido;
 }
-const { semana, diaFlauta, hoy, c } = Astro.props;
+const { semana, diaFlauta, hoy, inicio, c } = Astro.props;
+const rango = inicio
+  ? `${fechaCorta(fechaDelDia(inicio, semana.desde))} – ${fechaCorta(fechaDelDia(inicio, semana.hasta))}`
+  : `Días ${semana.desde}–${semana.hasta}`;
 const FASE = { "sin-flauta": "Sin flauta", "con-flauta": "Con flauta", mixta: "Llega la flauta" };
 const enCurso = semana.dias.some((d) => d?.data.numero === hoy);
 ---
@@ -33,7 +38,7 @@ const enCurso = semana.dias.some((d) => d?.data.numero === hoy);
     <h3 id={`semana-${semana.numero}`} class:list={["font-display text-2xl leading-none", enCurso && "text-acento-claro"]}>
       Semana {semana.numero}
     </h3>
-    <span class="font-mono text-[0.625rem] text-tenue">{fechaCorta(semana.inicio)} – {fechaCorta(semana.fin)}</span>
+    <span class="font-mono text-[0.625rem] text-tenue">{rango}</span>
     <span class:list={[
       "font-mono text-[0.625rem] tracking-[0.06em] uppercase",
       semana.fase === "sin-flauta" ? "text-secundario" : "text-resalte",
@@ -50,6 +55,7 @@ const enCurso = semana.dias.some((d) => d?.data.numero === hoy);
             minutos={minutosDelDia(dia)}
             jefe={dia.data.jefe && c.jefePorId.get(dia.data.jefe.id)!.data.nombre}
             hoy={hoy}
+            fecha={inicio ? fechaDelDia(inicio, dia.data.numero) : undefined}
           />
         )}
       </li>

@@ -1,38 +1,37 @@
 ---
 /**
  * @component AvisoArranque
- * Tarjeta de la semana 0: antes del día 1, dice qué sesión de arranque toca hoy
- * (o la próxima) y lleva a `/arranque`. Se usa en la portada y en el panel solo
- * cuando el plan aún no empieza; quien la usa decide si se pinta (`arranqueDeHoy`).
+ * Tarjeta de la semana 0: antes de tu día 1 (o si aún no lo has elegido), invita a
+ * las sesiones cortas de arranque y lleva a `/arranque`. Son opcionales y no tienen
+ * fecha: se hacen en orden, cuando quieras. Se usa en la portada y en el panel;
+ * quien la usa decide si se pinta.
  *
  * @example
- * {arranque && <AvisoArranque arranque={arranque} class="mt-8" />}
+ * {antesDelDia1 && <AvisoArranque arranque={c.arranque} class="mt-8" />}
  */
 import { Flag } from "lucide-preact";
-import type { ArranqueDeHoy } from "@/lib/calendario";
-import { fechaLarga } from "@/lib/fechas";
+import type { SesionArranque } from "@/lib/contenido";
 
 interface Props {
-  /** La sesión de la semana 0 que toca (de `arranqueDeHoy`). */
-  arranque: ArranqueDeHoy;
+  /** Las sesiones de la semana 0 (`c.arranque`). */
+  arranque: readonly SesionArranque[];
   /** Clases extra (por ejemplo, márgenes). */
   class?: string;
 }
 const { arranque, class: clase = "" } = Astro.props;
-const a = arranque.sesion.data;
-const minutos = a.bloques.reduce((s, b) => s + b.minutos, 0);
+const minutos = arranque.reduce((s, a) => s + a.data.bloques.reduce((t, b) => t + b.minutos, 0), 0);
 ---
 
 <a
-  href={`/arranque#${arranque.sesion.id}`}
+  href="/arranque"
   class:list={["group flex items-start gap-4 rounded-md border border-resalte/40 bg-resalte/10 p-4 transition-colors hover:border-resalte/70 hover:bg-resalte/15", clase]}
 >
   <span class="grid size-10 shrink-0 place-items-center rounded-full bg-resalte/20 text-resalte" aria-hidden="true"><Flag size={18} /></span>
   <span>
-    <span class="block font-mono text-[0.625rem] tracking-[0.08em] text-resalte uppercase">
-      Semana 0 · {arranque.motivo === "hoy" ? "hoy toca" : `próxima: ${fechaLarga(a.fecha)}`}
+    <span class="block font-mono text-[0.625rem] tracking-[0.08em] text-resalte uppercase">Semana 0 · opcional, antes de tu día 1</span>
+    <span class="mt-1 block font-display text-2xl leading-tight group-hover:text-acento-claro">{arranque.length} sesiones de arranque</span>
+    <span class="mt-1 block text-sm text-tenue">
+      Herramientas, respiración y la web, sin presión: {minutos} min en total. <span class="font-semibold text-resalte">Ir al arranque →</span>
     </span>
-    <span class="mt-1 block font-display text-2xl leading-tight group-hover:text-acento-claro">{a.titulo}</span>
-    <span class="mt-1 block text-sm text-tenue">{a.objetivo} {minutos} min. <span class="font-semibold text-resalte">Ir al arranque →</span></span>
   </span>
 </a>

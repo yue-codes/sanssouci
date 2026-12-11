@@ -2,25 +2,25 @@
  * @file Datos del calendario de 90 días: semanas, minutos e hitos de cada día.
  * Funciones puras sobre las entradas de `dias.json`.
  */
-import type { Contenido, Dia, Nivel, SesionArranque } from "@/lib/contenido";
+import type { Contenido, Dia, Nivel } from "@/lib/contenido";
 import type { DiaPartitura } from "@/lib/partitura";
-import { indiceDiaSemana } from "@/lib/fechas";
 import { diaDelJefe, jefesEnOrden } from "@/lib/jefes";
+import { DIAS_POR_SEMANA, posicionEnSemana, semanaDelDia } from "@/lib/plan";
 
 /** Algo destacable de un día, que se marca en el calendario. */
-export type Hito = "jefe" | "clase" | "flauta" | "festivo";
+export type Hito = "jefe" | "clase" | "flauta";
 
-/** Una semana del plan, de lunes a domingo. */
+/** Una semana del plan: 7 días seguidos desde el día 1 (no de lunes a domingo). */
 export interface Semana {
   /** Número de semana (1 a 13). */
   numero: number;
-  /** 7 posiciones (lunes a domingo); `null` donde el plan no tiene día (la última semana). */
+  /** 7 posiciones (días 1 a 7 de la semana); `null` donde el plan no tiene día (la última semana). */
   dias: (Dia | null)[];
   /** Fase de la semana; `mixta` si cambia a mitad de semana. */
   fase: Dia["data"]["fase"] | "mixta";
-  /** Fechas ISO del primer y el último día del plan en esa semana. */
-  inicio: string;
-  fin: string;
+  /** Números del primer y el último día del plan en esa semana. */
+  desde: number;
+  hasta: number;
 }
 
 /**
@@ -36,7 +36,7 @@ export interface Semana {
 export const idDeDia = (numero: number) => `dia-${String(numero).padStart(2, "0")}`;
 
 /**
- * Agrupa los días por semana, colocando cada uno en su día de la semana.
+ * Agrupa los días por semana del plan, cada uno en su posición (1 a 7).
  *
  * @param dias Los días del plan, en cualquier orden.
  * @returns Semanas ordenadas por número.
@@ -44,20 +44,21 @@ export const idDeDia = (numero: number) => `dia-${String(numero).padStart(2, "0"
 export function semanasDelPlan(dias: readonly Dia[]): Semana[] {
   const porSemana = new Map<number, Dia[]>();
   for (const d of [...dias].sort((a, b) => a.data.numero - b.data.numero)) {
-    porSemana.set(d.data.semana, [...(porSemana.get(d.data.semana) ?? []), d]);
+    const semana = semanaDelDia(d.data.numero);
+    porSemana.set(semana, [...(porSemana.get(semana) ?? []), d]);
   }
   return [...porSemana.entries()]
     .sort(([a], [b]) => a - b)
     .map(([numero, ds]) => {
-      const huecos: (Dia | null)[] = Array(7).fill(null);
-      for (const d of ds) huecos[indiceDiaSemana(d.data.fecha)] = d;
+      const huecos: (Dia | null)[] = Array(DIAS_POR_SEMANA).fill(null);
+      for (const d of ds) huecos[posicionEnSemana(d.data.numero) - 1] = d;
       const fases = new Set(ds.map((d) => d.data.fase));
       return {
         numero,
         dias: huecos,
         fase: fases.size > 1 ? "mixta" : ds[0].data.fase,
-        inicio: ds[0].data.fecha,
-        fin: ds[ds.length - 1].data.fecha,
+        desde: ds[0].data.numero,
+        hasta: ds[ds.length - 1].data.numero,
       };
     });
 }
@@ -69,7 +70,7 @@ export function minutosDelDia(dia: Dia): number {
 
 /**
  * Hitos de un día: jefe, clase de chequeo (bloque de tipo «clase»), llegada de la
- * flauta (el primer día de la fase con flauta) o festivo.
+ * flauta (el primer día de la fase con flauta).
  *
  * @param dia Día a evaluar.
  * @param primerDiaConFlauta Número del primer día con flauta (ver `primerDiaConFlauta`).
@@ -80,7 +81,6 @@ export function hitosDelDia(dia: Dia, primerDiaConFlauta: number): Hito[] {
   if (d.numero === primerDiaConFlauta) hitos.push("flauta");
   if (d.bloques.some((b) => b.tipo === "clase")) hitos.push("clase");
   if (d.jefe) hitos.push("jefe");
-  if (d.tipo === "festivo-opcional") hitos.push("festivo");
   return hitos;
 }
 
@@ -95,7 +95,7 @@ export interface SesionDeReferencia {
   dia: Dia;
   /**
    * - `hoy`: hoy toca esta sesión.
-   * - `proxima`: hoy es descanso (o aún no empieza el plan); es la siguiente.
+   * - `proxima`: hoy es descanso (o aún no empieza el plan, o no tiene día 1); es la siguiente.
    * - `terminado`: ya pasaron los 90 días; es la última.
    */
   motivo: "hoy" | "proxima" | "terminado";
@@ -105,33 +105,15 @@ export interface SesionDeReferencia {
  * Elige la sesión que se enseña en la portada a partir del número de día de hoy.
  *
  * @param dias Los días del plan (en cualquier orden).
- * @param hoy Número de día de hoy (ver `diaDelPlan`); puede ser ≤ 0 o > 90.
- * @example sesionDeReferencia(dias, 4) // día 4 es jueves (descanso) → { dia: día 5, motivo: "proxima" }
+ * @param hoy Número de día de hoy (ver `diaDelPlan`); puede ser ≤ 0 o > 90. `null` si aún
+ *   no hay día 1 (sin sesión, o sin pulsar «Empezar»): entonces, la primera sesión.
+ * @example sesionDeReferencia(dias, 4) // día 4 es de descanso → { dia: día 5, motivo: "proxima" }
  */
-export function sesionDeReferencia(dias: readonly Dia[], hoy: number): SesionDeReferencia {
+export function sesionDeReferencia(dias: readonly Dia[], hoy: number | null): SesionDeReferencia {
   const practica = dias.filter((d) => d.data.tipo !== "descanso").sort((a, b) => a.data.numero - b.data.numero);
-  const siguiente = practica.find((d) => d.data.numero >= hoy);
+  const siguiente = practica.find((d) => d.data.numero >= (hoy ?? 1));
   if (!siguiente) return { dia: practica[practica.length - 1], motivo: "terminado" };
   return { dia: siguiente, motivo: siguiente.data.numero === hoy ? "hoy" : "proxima" };
-}
-
-/** La sesión de la semana 0 que se enseña, y si toca hoy o es la siguiente. */
-export interface ArranqueDeHoy {
-  sesion: SesionArranque;
-  motivo: "hoy" | "proxima";
-}
-
-/**
- * Qué sesión de la semana 0 (antes del día 1) toca hoy o es la siguiente.
- *
- * @param arranque Las sesiones de `arranque.json` (en cualquier orden).
- * @param fechaHoy Fecha de hoy, «AAAA-MM-DD» (ver `hoyIso`).
- * @returns La de hoy, o la próxima; `undefined` si ya pasaron todas.
- * @example arranqueDeHoy(c.arranque, "2026-11-05") // jueves → { sesion: la del viernes 6, motivo: "proxima" }
- */
-export function arranqueDeHoy(arranque: readonly SesionArranque[], fechaHoy: string): ArranqueDeHoy | undefined {
-  const siguiente = [...arranque].sort((a, b) => a.data.fecha.localeCompare(b.data.fecha)).find((a) => a.data.fecha >= fechaHoy);
-  return siguiente && { sesion: siguiente, motivo: siguiente.data.fecha === fechaHoy ? "hoy" : "proxima" };
 }
 
 /** Título grande según el momento del plan, en tres trozos (el del medio va resaltado). */
@@ -144,11 +126,13 @@ export interface TitularDelDia {
 /**
  * Qué dice el título grande de la portada y del panel según el día del plan.
  *
- * @param hoy Número de día de hoy (ver `diaDelPlan`); puede ser ≤ 0 o > 90.
- * @example titularDelDia(5)  // → { antes: "Día", enfasis: "5", despues: " de 90." }
- * @example titularDelDia(0)  // → { antes: "Empiezas", enfasis: "mañana", despues: "." }
+ * @param hoy Número de día de hoy (ver `diaDelPlan`); puede ser ≤ 0 o > 90; `null` sin día 1.
+ * @example titularDelDia(5)    // → { antes: "Día", enfasis: "5", despues: " de 90." }
+ * @example titularDelDia(0)    // → { antes: "Empiezas", enfasis: "mañana", despues: "." }
+ * @example titularDelDia(null) // → { antes: "Tu día 1,", enfasis: "cuando digas", despues: "." }
  */
-export function titularDelDia(hoy: number): TitularDelDia {
+export function titularDelDia(hoy: number | null): TitularDelDia {
+  if (hoy === null) return { antes: "Tu día 1,", enfasis: "cuando digas", despues: "." };
   if (hoy < 1) return { antes: "Empiezas", enfasis: hoy === 0 ? "mañana" : `en ${1 - hoy} días`, despues: "." };
   if (hoy > 90) return { antes: "Los 90 días", enfasis: "terminaron", despues: "; el camino sigue." };
   return { antes: "Día", enfasis: String(hoy), despues: " de 90." };
@@ -166,9 +150,8 @@ export function diasParaPartitura(c: Contenido): DiaPartitura[] {
     .sort((a, b) => a.data.numero - b.data.numero)
     .map(({ data: d }) => ({
       numero: d.numero,
-      fecha: d.fecha,
       titulo: d.titulo,
-      semana: d.semana,
+      semana: semanaDelDia(d.numero),
       descanso: d.tipo === "descanso",
       conFlauta: d.fase === "con-flauta",
       jefe: d.jefe ? c.jefePorId.get(d.jefe.id)?.data.nombre : undefined,

@@ -13,7 +13,7 @@ import { Moon } from "lucide-preact";
 import { HITO } from "./hitos";
 import type { Dia } from "@/lib/contenido";
 import type { Hito } from "@/lib/calendario";
-import { fechaCorta } from "@/lib/fechas";
+import { diaSemanaCorto, fechaCorta } from "@/lib/fechas";
 
 interface Props {
   /** Día a mostrar. */
@@ -24,10 +24,12 @@ interface Props {
   minutos: number;
   /** Nombre del jefe, si hoy hay uno. */
   jefe?: string;
-  /** Número del día de hoy en el plan. */
+  /** Número del día de hoy en el plan (0 si aún no hay día 1). */
   hoy: number;
+  /** Su fecha en TU plan («AAAA-MM-DD»). Sin ella (sin día 1), solo el número. */
+  fecha?: string;
 }
-const { dia, hitos, minutos, jefe, hoy } = Astro.props;
+const { dia, hitos, minutos, jefe, hoy, fecha } = Astro.props;
 const d = dia.data;
 const descanso = d.tipo === "descanso";
 const esHoy = d.numero === hoy;
@@ -47,9 +49,9 @@ const tono = esHoy ? "hoy" : hitos.includes("jefe") ? "jefe" : hitos.includes("f
          data-[tono=flauta]:border-resalte data-[tono=flauta]:shadow-[0_0_24px_-10px_var(--resalte)] data-[tono=flauta]:bg-[color-mix(in_oklab,var(--resalte)_10%,var(--superficie))]"
 >
   <span class="flex w-16 shrink-0 flex-col md:w-auto md:flex-row md:items-baseline md:justify-between">
-    <span class="font-mono text-[0.625rem] tracking-[0.06em] text-tenue uppercase md:hidden">{d.diaSemana.slice(0, 3)}</span>
+    {fecha && <span class="font-mono text-[0.625rem] tracking-[0.06em] text-tenue uppercase md:hidden">{diaSemanaCorto(fecha)}</span>}
     <span class="font-display text-2xl leading-none group-data-[tono=hoy]:text-acento-claro">{d.numero}</span>
-    <span class="font-mono text-[0.625rem] text-tenue">{fechaCorta(d.fecha)}</span>
+    {fecha && <span class="font-mono text-[0.625rem] text-tenue">{fechaCorta(fecha)}</span>}
   </span>
 
   <span class="min-w-0 flex-1">

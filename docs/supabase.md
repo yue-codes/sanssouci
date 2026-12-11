@@ -14,6 +14,7 @@ El esquema de la base de datos **no** se describe aquí: vive en `supabase/migra
 | 3. Authentication → URL Configuration | Usuario | ✅ 2 nov 2026 |
 | 4. Instalar `@supabase/supabase-js`, `@supabase/ssr` y `@astrojs/cloudflare` (modo servidor) | Claude | ✅ + `wrangler` (peer del adaptador) |
 | 5. Primera migración: tablas + RLS | Claude | ✅ `progreso_inicial` + `permisos_minimos`, aplicadas por la API de Supabase (2 nov 2026) |
+| 5b. Plan sin fechas (fase 7) | Claude | ✅ `inicio_opcional` (`fecha_inicio` puede ir vacía: aún no empieza; sin valor por defecto) y `flauta_sin_limite` (la flauta puede llegar antes del día 1), aplicadas por la API (10 dic 2026) |
 | 6. Cliente de Supabase en `src/lib/`, middleware, `/entrar` con enlace mágico | Claude | ✅ diseño de `/entrar` aprobado; login probado (2 nov 2026): el trigger creó el perfil |
 | 7. ~~Login con Google~~ → **correo y contraseña** (decidido el 3 nov 2026; Google descartado) | Claude | ✅ código hecho: `/entrar` con tres modos y `/contrasena` |
 | 8. Ajustes de contraseña y plantillas de correo en el panel (§7) | Usuario | ✅ login probado el 3 nov 2026 (si el enlace de un correo falla al abrirlo en otro dispositivo, revisar las plantillas) |

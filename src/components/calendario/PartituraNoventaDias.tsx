@@ -2,13 +2,15 @@ import { useSignal } from "@preact/signals";
 import { useEffect, useRef } from "preact/hooks";
 import { animate, inView, stagger } from "motion";
 import { componerPartitura, type DiaPartitura, type NotaColocada } from "@/lib/partitura";
-import { fechaCorta } from "@/lib/fechas";
+import { fechaCorta, fechaDelDia } from "@/lib/fechas";
 
 interface Props {
   /** Los días del plan como datos planos (ver `DiaPartitura`). */
   dias: DiaPartitura[];
-  /** Número de día de hoy (puede quedar fuera de 1–90). */
+  /** Número de día de hoy (puede quedar fuera de 1–90; 0 si aún no hay día 1). */
   hoy: number;
+  /** Tu día 1 («AAAA-MM-DD»), para poner fecha a cada día. Sin él, solo «Día N». */
+  inicio?: string | null;
   /** Números de los días completados (progreso real). Sin él, la portada no dice qué se hizo. */
   hechos?: number[];
 }
@@ -43,10 +45,15 @@ function colorNota(n: NotaColocada): { cabeza: string; plica: string; hueca: boo
     : { cabeza: "fill-fondo stroke-texto/70", plica: "stroke-texto/40", hueca: true };
 }
 
+/** «Día 5» o, si se conoce tu día 1, «Día 5, 15 dic». */
+function nombreDia(n: NotaColocada, inicio?: string | null): string {
+  return inicio ? `Día ${n.numero}, ${fechaCorta(fechaDelDia(inicio, n.numero))}` : `Día ${n.numero}`;
+}
+
 /** Frase completa de un día, para el anuncio de los lectores de pantalla. */
-function describir(n: NotaColocada): string {
-  if (n.descanso) return `Día ${n.numero}, ${fechaCorta(n.fecha)}: descanso.`;
-  return `Día ${n.numero}, ${fechaCorta(n.fecha)}: ${n.titulo}.${n.jefe ? ` Jefe: ${n.jefe}.` : ""} ${TEXTO_ESTADO[n.estado]}.`;
+function describir(n: NotaColocada, inicio?: string | null): string {
+  if (n.descanso) return `${nombreDia(n, inicio)}: descanso.`;
+  return `${nombreDia(n, inicio)}: ${n.titulo}.${n.jefe ? ` Jefe: ${n.jefe}.` : ""} ${TEXTO_ESTADO[n.estado]}.`;
 }
 
 /**
@@ -64,7 +71,7 @@ function describir(n: NotaColocada): string {
  * La geometría sale de `componerPartitura` (función pura en `src/lib/partitura.ts`):
  * el componente solo pinta.
  */
-export default function PartituraNoventaDias({ dias, hoy, hechos }: Props) {
+export default function PartituraNoventaDias({ dias, hoy, inicio, hechos }: Props) {
   const p = componerPartitura(dias, hoy, hechos ? new Set(hechos) : undefined);
   const activo = useSignal<number | null>(null);
   const figura = useRef<HTMLDivElement>(null);
@@ -257,7 +264,7 @@ export default function PartituraNoventaDias({ dias, hoy, hechos }: Props) {
       {detalle && (
         <div class="mt-3 flex flex-wrap items-baseline gap-x-5 gap-y-1 border-t border-borde pt-4">
           <p class="font-mono text-[0.6875rem] tracking-wide text-tenue uppercase tabular-nums">
-            Día {detalle.numero} · {fechaCorta(detalle.fecha)} ·{" "}
+            Día {detalle.numero}{inicio && ` · ${fechaCorta(fechaDelDia(inicio, detalle.numero))}`} ·{" "}
             <span class={detalle.estado === "hoy" ? "text-acento" : detalle.estado === "hecha" ? "text-exito" : detalle.jefe ? "text-peligro" : ""}>
               {detalle.descanso ? "descanso" : TEXTO_ESTADO[detalle.estado]}
             </span>
@@ -285,7 +292,7 @@ export default function PartituraNoventaDias({ dias, hoy, hechos }: Props) {
           </li>
         ))}
       </ul>
-      <p class="sr-only" aria-live="polite">{notaActiva ? describir(notaActiva) : ""}</p>
+      <p class="sr-only" aria-live="polite">{notaActiva ? describir(notaActiva, inicio) : ""}</p>
     </div>
   );
 }

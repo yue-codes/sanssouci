@@ -3,9 +3,10 @@
  * Página /calendario: los 90 días como una campaña en dos actos (sin flauta y
  * con flauta). Cada semana es una fila de casillas; tras la semana de cada jefe,
  * una puerta marca el paso a la zona siguiente.
- * Es de servidor (`prerender = false`) porque todo gira alrededor de «hoy» (la casilla
- * de hoy, los días que ya pasaron, la próxima misión): se calcula en cada visita, en
- * la zona horaria del plan. La imagen sale tal cual (ya optimizada a mano).
+ * Es de servidor (`prerender = false`) porque todo gira alrededor de TU día 1 y de «hoy»
+ * (tus fechas, la casilla de hoy, los días que ya pasaron, la próxima misión): se
+ * calcula en cada visita (`progresoDeVisita`). Sin sesión o sin día 1, el plan se ve
+ * por días («Día 1… Día 7»), sin fechas. La imagen sale tal cual (ya optimizada a mano).
  */
 import { ArrowRight, DoorOpen, Flag, Moon } from "lucide-preact";
 import FondoPortada from "@/components/ui/FondoPortada.astro";
@@ -13,25 +14,28 @@ import Base from "@/layouts/Base.astro";
 import SemanaCalendario from "@/components/calendario/SemanaCalendario.astro";
 import RecorridoPlan from "@/components/calendario/RecorridoPlan.astro";
 import { HITO } from "@/components/calendario/hitos";
+import AvisoProgreso from "@/components/ui/AvisoProgreso.astro";
 import { cargarContenido } from "@/lib/contenido";
 import { semanasDelPlan, primerDiaConFlauta, minutosDelDia, zonaDelDia, type Hito } from "@/lib/calendario";
-import { diaDelPlanHoy, fechaConAnio, fechaLarga } from "@/lib/fechas";
+import { diaSemanaCorto, fechaConAnio, fechaDelDia, fechaLarga } from "@/lib/fechas";
+import { DIAS_DEL_PLAN, DIAS_POR_SEMANA, semanaDelDia } from "@/lib/plan";
+import { progresoDeVisita } from "@/lib/progreso-usuario";
 import { IMAGENES } from "@/config/imagenes";
-import { SITIO } from "@/config/sitio";
 
 export const prerender = false;
 
 const c = await cargarContenido();
+const { hoy, inicio, sesion: conSesion, fallo } = await progresoDeVisita(Astro.locals);
+// Esta respuesta es de UNA persona: que ningún CDN ni navegador compartido la guarde.
+Astro.response.headers.set("Cache-Control", "private, no-store");
 const dias = [...c.dias].sort((a, b) => a.data.numero - b.data.numero);
 const semanas = semanasDelPlan(dias);
 const diaFlauta = primerDiaConFlauta(dias);
-const inicio = dias[0].data.fecha;
-const fin = dias[dias.length - 1].data.fecha;
-const hoy = diaDelPlanHoy(inicio, SITIO.zonaHoraria);
+const fin = inicio && fechaDelDia(inicio, DIAS_DEL_PLAN);
 const imagen = IMAGENES.cuartoGhibli;
 
 // La próxima sesión desde hoy (si hoy es descanso, la siguiente).
-const proxima = dias.find((d) => d.data.numero >= Math.max(1, hoy) && d.data.tipo !== "descanso");
+const proxima = dias.find((d) => d.data.numero >= Math.max(1, hoy ?? 1) && d.data.tipo !== "descanso");
 const sesiones = dias.filter((d) => d.data.tipo !== "descanso");
 const horas = Math.round(sesiones.reduce((s, d) => s + minutosDelDia(d), 0) / 60);
 
@@ -42,7 +46,7 @@ const estadisticas = [
 ];
 
 // Dos actos: hasta que llega la flauta y desde entonces.
-const semanaFlauta = dias.find((d) => d.data.numero === diaFlauta)!.data.semana;
+const semanaFlauta = semanaDelDia(diaFlauta);
 const actos = [
   {
     numero: "I",
@@ -67,21 +71,22 @@ function puertaTras(semana: (typeof semanas)[number]) {
   const siguiente = n < dias.length ? zonaDelDia(c, n + 1) : undefined;
   return { jefe, dia: n, siguiente };
 }
-const DIAS_SEMANA = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
+// Nombres de las columnas: tus días de la semana a partir de tu día 1, o «Día 1… Día 7».
+const columnas = Array.from({ length: DIAS_POR_SEMANA }, (_, k) => (inicio ? diaSemanaCorto(fechaDelDia(inicio, k + 1)) : `Día ${k + 1}`));
 ---
 
-<Base titulo="Calendario" descripcion={`Los 90 días del plan, del ${fechaConAnio(inicio, "larga")} al ${fechaConAnio(fin, "larga")}.`} ancho="completo">
+<Base titulo="Calendario" descripcion="Los 90 días del plan, día a día: empiezas cuando quieras." ancho="completo">
   <!-- ============ PORTADA ============ -->
   <section class="relative isolate overflow-hidden border-b border-borde" aria-labelledby="titulo-calendario">
     <FondoPortada imagen={imagen} />
 
     <div class="contenedor grid gap-10 py-14 sm:py-20 lg:grid-cols-[1.3fr_1fr] lg:items-end">
       <div data-revelar="hijos">
-        <p class="eyebrow">90 días · {fechaConAnio(inicio)} → {fechaConAnio(fin)}</p>
+        <p class="eyebrow">90 días · {inicio && fin ? `${fechaConAnio(inicio)} → ${fechaConAnio(fin)}` : "empiezas cuando quieras"}</p>
         <h1 id="titulo-calendario" class="mt-4 text-6xl leading-[0.92] sm:text-8xl">La campaña</h1>
         <p class="mt-5 max-w-[52ch] text-lg text-tenue">
-          Dos actos, tres jefes y 65 misiones. Práctica de 8 a 10 pm los lunes, martes, miércoles,
-          viernes y sábados; jueves y domingo, campamento.
+          Dos actos, tres jefes y 65 misiones. Práctica de 8 a 10 pm cinco días por semana; los días 4 y 7
+          de cada semana, campamento. Las semanas cuentan desde tu día 1.
         </p>
         <dl class="mt-8 flex flex-wrap gap-x-10 gap-y-4">
           {estadisticas.map((e) => (
@@ -95,6 +100,7 @@ const DIAS_SEMANA = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
           <a href="/arranque" class="enlace-flecha">Semana 0: tres sesiones de arranque antes del día 1 <span aria-hidden="true">→</span></a>
           <a href="/rutina" class="enlace-flecha">Después del día 90: tu rutina por zona <span aria-hidden="true">→</span></a>
         </p>
+        <AvisoProgreso sesion={conSesion} fallo={fallo} volver="/calendario" que="el calendario sin tus fechas" class="mt-8 max-w-md" />
       </div>
 
       {proxima && (
@@ -104,7 +110,7 @@ const DIAS_SEMANA = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
             <ArrowRight size={16} class="transition-transform group-hover:translate-x-1" aria-hidden="true" />
           </span>
           <span class="font-display text-3xl leading-tight">{proxima.data.titulo}</span>
-          <span class="text-sm text-tenue">{fechaLarga(proxima.data.fecha)} · {minutosDelDia(proxima)} min</span>
+          <span class="text-sm text-tenue">{inicio ? fechaLarga(fechaDelDia(inicio, proxima.data.numero)) : `Día ${proxima.data.numero}`} · {minutosDelDia(proxima)} min</span>
           <span class="text-sm">{proxima.data.objetivo}</span>
         </a>
       )}
@@ -113,7 +119,7 @@ const DIAS_SEMANA = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
 
   <div class="contenedor py-14 sm:py-20">
     <div class="max-w-4xl">
-      <RecorridoPlan dias={dias} actual={Math.min(Math.max(hoy, 1), dias.length)} primerConFlauta={diaFlauta} leyenda={false} />
+      <RecorridoPlan dias={dias} actual={Math.min(Math.max(hoy ?? 1, 1), dias.length)} primerConFlauta={diaFlauta} leyenda={false} />
     </div>
 
     <!-- Leyenda -->
@@ -141,7 +147,7 @@ const DIAS_SEMANA = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
         <div class="mb-2 hidden grid-cols-[7.5rem_1fr] gap-3 md:grid" aria-hidden="true">
           <span></span>
           <div class="grid grid-cols-7 gap-2 text-center font-mono text-[0.625rem] tracking-[0.08em] text-tenue uppercase">
-            {DIAS_SEMANA.map((d) => <span>{d}</span>)}
+            {columnas.map((d) => <span>{d}</span>)}
           </div>
         </div>
 
@@ -150,7 +156,7 @@ const DIAS_SEMANA = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
             const puerta = puertaTras(s);
             return (
               <>
-                <SemanaCalendario semana={s} diaFlauta={diaFlauta} hoy={hoy} c={c} />
+                <SemanaCalendario semana={s} diaFlauta={diaFlauta} hoy={hoy ?? 0} inicio={inicio} c={c} />
                 {puerta && (
                   <a href={`/jefes/${puerta.jefe.id}`} class="group my-3 flex items-center gap-4 rounded-md border border-dashed border-peligro/50 bg-peligro/5 px-4 py-3 transition-colors hover:border-peligro md:ml-[8.25rem]">
                     <span class="grid size-10 shrink-0 place-items-center rounded-full border border-peligro/60 text-peligro" aria-hidden="true">

@@ -27,8 +27,8 @@ interface Props {
   lejano: boolean;
   /** Densidad de la niebla si es lejano (0 a 1). */
   densidad?: number;
-  /** Número de día de hoy, para la cuenta atrás. */
-  hoy: number;
+  /** Número de día de hoy, para la cuenta atrás; `null` sin día 1 (sin cuenta atrás). */
+  hoy: number | null;
 }
 const { jefe: jz, zona, lado, lejano, densidad = 0.5, hoy } = Astro.props;
 const { jefe, cancion, vencido, llaves, abierto, dia } = jz;
@@ -37,7 +37,7 @@ const imagen = imagenDeJefe(jefe.id);
 const estado = vencido ? "derrotado" : abierto ? "abierta" : "cerrada";
 const conseguidas = llaves.filter((l) => l.estado === "conseguido").length;
 const tramo: TipoTramo = vencido ? "andado" : lejano ? "niebla" : "pendiente";
-const faltan = dia !== undefined && !vencido && hoy <= dia ? dia - Math.max(hoy, 0) : undefined;
+const faltan = dia !== undefined && !vencido && hoy !== null && hoy <= dia ? dia - Math.max(hoy, 0) : undefined;
 
 const TEXTO_ESTADO = { cerrada: "puerta cerrada", abierta: "puerta abierta", derrotado: "derrotado" }[estado];
 ---

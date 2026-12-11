@@ -6,7 +6,7 @@
  * estimado del plan o zona). Va en el panel; el detalle completo está en /repertorio.
  *
  * @example
- * <ProximasCanciones c={c} obtenidos={progreso.obtenidos} hoy={hoy} />
+ * <ProximasCanciones c={c} obtenidos={progreso.obtenidos} hoy={hoy} inicio={inicio} />
  */
 import { LockKeyhole, Music } from "lucide-preact";
 import ChipRuta from "@/components/canciones/ChipRuta";
@@ -18,14 +18,16 @@ interface Props {
   c: Contenido;
   /** Ids de tus logros. */
   obtenidos: ReadonlySet<string>;
-  /** Número del día de hoy en el plan (puede ser ≤ 0 o > 90). */
+  /** Número del día de hoy en el plan (puede ser ≤ 0 o > 90; 0 si aún no hay día 1). */
   hoy: number;
+  /** Tu día 1, para la fecha estimada de cada canción. */
+  inicio?: string | null;
   /** Cuántas canciones próximas enseñar. */
   cuantas?: number;
   /** Clases extra. */
   class?: string;
 }
-const { c, obtenidos, hoy, cuantas = 4, class: clase = "" } = Astro.props;
+const { c, obtenidos, hoy, inicio, cuantas = 4, class: clase = "" } = Astro.props;
 
 const alcances = alcanceDeCanciones(c, obtenidos, diasEstimadosDeLogros(c));
 const abiertas = alcances.filter((a) => a.abierta).length;
@@ -64,7 +66,7 @@ const MAX_LOGROS = 2;
                 </span>
               </span>
               <span class="flex flex-col items-end gap-1.5">
-                <span class="font-mono text-[0.6875rem] text-resalte">{cuandoSeAbre(a, c, hoy)}</span>
+                <span class="font-mono text-[0.6875rem] text-resalte">{cuandoSeAbre(a, hoy, inicio)}</span>
                 <ChipRuta nombre={nombreCortoRuta(ruta)} color={ruta.data.color} />
               </span>
             </a>

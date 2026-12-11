@@ -16,6 +16,7 @@ import EncabezadoSeccion from "@/components/ui/EncabezadoSeccion.astro";
 import ResumenSesion from "@/components/sesion/ResumenSesion.astro";
 import AvisoArranque from "@/components/sesion/AvisoArranque.astro";
 import AvisoRutina from "@/components/sesion/AvisoRutina.astro";
+import ControlPlan from "@/components/cuenta/ControlPlan.astro";
 import PartituraNoventaDias from "@/components/calendario/PartituraNoventaDias";
 import MiniMapa from "@/components/mapa/MiniMapa.astro";
 import BarraMisiones from "@/components/logros/BarraMisiones.astro";
@@ -25,9 +26,10 @@ import ProximasCanciones from "@/components/canciones/ProximasCanciones.astro";
 import type { Contenido } from "@/lib/contenido";
 import type { Progreso } from "@/lib/progreso";
 import type { DiaCompletado } from "@/lib/progreso-usuario";
-import { racha } from "@/lib/progreso";
-import { arranqueDeHoy, diasParaPartitura, minutosDelDia, sesionDeReferencia, titularDelDia } from "@/lib/calendario";
-import { fechaLarga } from "@/lib/fechas";
+import { racha, sesionAtrasada } from "@/lib/progreso";
+import { diasParaPartitura, minutosDelDia, sesionDeReferencia, titularDelDia } from "@/lib/calendario";
+import { fechaDelDia, fechaLarga } from "@/lib/fechas";
+import { DIAS_DEL_PLAN } from "@/lib/plan";
 import { construirSendero, siguientePaso } from "@/lib/mapa";
 import { diaDelJefe } from "@/lib/jefes";
 import { rangoTalentos } from "@/lib/arbol";
@@ -41,8 +43,12 @@ interface Props {
   progreso: Progreso;
   /** Días completados, por id (solo se usan los minutos anotados). */
   diasCompletados: ReadonlyMap<string, Pick<DiaCompletado, "minutos">>;
-  /** Número del día de hoy en TU plan (puede ser < 1 o > 90). */
-  hoy: number;
+  /** Número del día de hoy en TU plan (puede ser < 1 o > 90); `null` si aún no tienes día 1. */
+  hoy: number | null;
+  /** Tu día 1 («AAAA-MM-DD»), o `null` si aún no pulsaste «Empezar». */
+  inicio: string | null;
+  /** Mensaje si «Empezar» o «Retomar» fallaron. */
+  errorPlan?: string;
   /** Fecha de hoy (ISO, `AAAA-MM-DD`). */
   fechaHoy: string;
   /** Cómo saludar. */
@@ -50,14 +56,13 @@ interface Props {
   /** Correo de la sesión (para el pie «sesión iniciada como…»). */
   email?: string;
 }
-const { c, progreso, diasCompletados, hoy, fechaHoy, nombre, email } = Astro.props;
+const { c, progreso, diasCompletados, hoy, inicio, errorPlan, fechaHoy, nombre, email } = Astro.props;
 const imagen = IMAGENES.siluetaVentana;
 
 // ---- El día de hoy -----------------------------------------------------------
 const titular = titularDelDia(hoy);
 const { dia: sesion, motivo } = sesionDeReferencia(c.dias, hoy);
-// Antes del día 1: la sesión de la semana 0 que toca (o la próxima).
-const arranque = hoy < 1 ? arranqueDeHoy(c.arranque, fechaHoy) : undefined;
+const antesDelDia1 = hoy === null || hoy < 1;
 
 // ---- Cifras ------------------------------------------------------------------
 const practica = c.dias.filter((d) => d.data.tipo !== "descanso");
@@ -65,7 +70,9 @@ const hechos = c.dias.filter((d) => diasCompletados.has(d.id));
 const numerosHechos = new Set(hechos.map((d) => d.data.numero));
 // Minutos: los que anotaste; si no anotaste, los que tenía previstos la sesión.
 const minutos = hechos.reduce((s, d) => s + (diasCompletados.get(d.id)?.minutos ?? minutosDelDia(d)), 0);
-const rachaActual = racha(practica.map((d) => d.data.numero), numerosHechos, hoy);
+const rachaActual = hoy === null ? 0 : racha(practica.map((d) => d.data.numero), numerosHechos, hoy);
+// Sesiones que se quedaron atrás: el panel ofrece «Retomar» (solo dentro de los 90 días).
+const atrasada = hoy !== null && hoy <= DIAS_DEL_PLAN ? sesionAtrasada(practica.map((d) => d.data.numero), numerosHechos, hoy) : undefined;
 const rango = rangoTalentos(progreso.obtenidos.size, c.logros.length);
 
 const cifras = [
@@ -82,9 +89,8 @@ const paso = siguientePaso(actual);
 const proximoJefe = paradas.flatMap((p) => p.jefes.map((j) => ({ ...j, zona: p.nivel.data.orden }))).find((j) => !j.vencido);
 const diaJefe = proximoJefe && diaDelJefe(c, proximoJefe.jefe.id)?.data.numero;
 // Después del día 90: la sesión de la semana tipo de tu zona.
-const ultimoDia = Math.max(...c.dias.map((d) => d.data.numero));
-const dia90 = c.dias.find((d) => d.data.numero === ultimoDia)!.data.fecha;
-const rutina = hoy > ultimoDia ? sesionDeRutina(semanaDeZona(c.semanas, c.niveles, actual.nivel.data.orden), fechaHoy, dia90) : undefined;
+const rutina =
+  hoy !== null && inicio && hoy > DIAS_DEL_PLAN ? sesionDeRutina(semanaDeZona(c.semanas, c.niveles, actual.nivel.data.orden), hoy, inicio) : undefined;
 ---
 
 <!-- ============ PORTADA: tu personaje ============ -->
@@ -140,13 +146,16 @@ const rutina = hoy > ultimoDia ? sesionDeRutina(semanaDeZona(c.semanas, c.nivele
     </div>
 
     <div data-revelar>
-      {arranque && <AvisoArranque arranque={arranque} class="mb-4 bg-fondo/85 backdrop-blur-md" />}
+      {hoy === null && <ControlPlan modo="empezar" error={errorPlan} class="mb-4 backdrop-blur-md" />}
+      {atrasada !== undefined && hoy !== null && <ControlPlan modo="retomar" desde={atrasada} hoy={hoy} error={errorPlan} class="mb-4 backdrop-blur-md" />}
+      {antesDelDia1 && <AvisoArranque arranque={c.arranque} class="mb-4 bg-fondo/85 backdrop-blur-md" />}
       {rutina && <AvisoRutina sesion={rutina} class="mb-4 bg-fondo/85 backdrop-blur-md" />}
       <ResumenSesion
         dia={sesion}
+        fecha={inicio ? fechaDelDia(inicio, sesion.data.numero) : undefined}
         hecha={diasCompletados.has(sesion.id)}
         class="bg-fondo/85 backdrop-blur-md"
-        etiqueta={{ hoy: "Hoy toca", proxima: hoy < 1 ? "Tu primera sesión" : "Hoy descansas · próxima sesión", terminado: "Última sesión del plan" }[motivo]}
+        etiqueta={{ hoy: "Hoy toca", proxima: antesDelDia1 ? "Tu primera sesión" : "Hoy descansas · próxima sesión", terminado: "Última sesión del plan" }[motivo]}
       />
     </div>
   </div>
@@ -176,7 +185,7 @@ const rutina = hoy > ultimoDia ? sesionDeRutina(semanaDeZona(c.semanas, c.nivele
   <!-- ============ 90 DÍAS ============ -->
   <section aria-labelledby="titulo-partitura">
     <EncabezadoSeccion id="titulo-partitura" eyebrow="Tus 90 días" titulo="Tu partitura" descripcion="Cada nota llena es una sesión hecha." enlace={{ href: "/calendario", texto: "Calendario completo" }} />
-    <PartituraNoventaDias client:load dias={diasParaPartitura(c)} hoy={hoy} hechos={[...numerosHechos]} />
+    <PartituraNoventaDias client:load dias={diasParaPartitura(c)} hoy={hoy ?? 0} inicio={inicio} hechos={[...numerosHechos]} />
   </section>
 
   <!-- ============ PRÓXIMAS CANCIONES ============ -->
@@ -188,7 +197,7 @@ const rutina = hoy > ultimoDia ? sesionDeRutina(semanaDeZona(c.semanas, c.nivele
       descripcion="Las que tienes más cerca: lo que te falta y cuándo se abren según el plan."
       enlace={{ href: "/repertorio", texto: "Todo tu repertorio" }}
     />
-    <ProximasCanciones c={c} obtenidos={progreso.obtenidos} hoy={hoy} />
+    <ProximasCanciones c={c} obtenidos={progreso.obtenidos} hoy={hoy ?? 0} inicio={inicio} />
   </section>
 
   <!-- ============ MISIONES + PRÓXIMO JEFE ============ -->
@@ -215,7 +224,7 @@ const rutina = hoy > ultimoDia ? sesionDeRutina(semanaDeZona(c.semanas, c.nivele
           cancion={proximoJefe.cancion}
           zona={proximoJefe.zona}
           diaDelPlan={diaJefe}
-          diasRestantes={diaJefe !== undefined && hoy <= diaJefe ? diaJefe - Math.max(hoy, 0) : undefined}
+          diasRestantes={diaJefe !== undefined && hoy !== null && hoy <= diaJefe ? diaJefe - Math.max(hoy, 0) : undefined}
         />
       </section>
     )}

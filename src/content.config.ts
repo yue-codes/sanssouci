@@ -153,11 +153,10 @@ const dias = defineCollection({
   loader: file("src/data/dias.json"),
   schema: z.object({
     numero: z.number().int().min(1).max(90),
-    fecha: z.iso.date(),
-    diaSemana: z.string(),
-    semana: z.number().int().min(1),
+    // Sin fecha a propósito: cada persona elige su día 1 (`perfiles.fecha_inicio`).
+    // La semana y si es descanso salen del número (`@/lib/plan`).
     fase: z.enum(["sin-flauta", "con-flauta"]),
-    tipo: z.enum(["practica", "descanso", "festivo-opcional"]),
+    tipo: z.enum(["practica", "descanso"]),
     sesion: z.number().int().min(1).optional(),
     titulo: z.string(),
     objetivo: z.string(),
@@ -169,15 +168,13 @@ const dias = defineCollection({
 });
 
 /**
- * Semana 0: sesiones cortas de arranque ANTES del día 1. Van aparte de `dias` a
+ * Semana 0: sesiones cortas de arranque ANTES del día 1 (en orden, sin fecha). Van aparte de `dias` a
  * propósito: no cuentan para los 90 días, ni para la racha, ni se guardan en el progreso.
  */
 const arranque = defineCollection({
   loader: file("src/data/arranque.json"),
   schema: z.object({
     numero: z.number().int().min(1),
-    fecha: z.iso.date(),
-    diaSemana: z.string(),
     titulo: z.string(),
     objetivo: z.string(),
     bloques: z.array(bloque).min(1),
@@ -194,15 +191,16 @@ const sesion = z.object({
 
 /**
  * Semana tipo de cada zona: la rutina DESPUÉS del día 90, cuando ya no hay
- * calendario. Cinco sesiones (lunes, martes, miércoles, viernes y sábado) y una
- * revisión que sustituye al sábado cada 4 semanas.
+ * calendario. Cinco sesiones, en el orden de los días de práctica de cada semana
+ * del plan (posiciones 1, 2, 3, 5 y 6), y una revisión que sustituye a la quinta
+ * cada 4 semanas.
  */
 const semanas = defineCollection({
   loader: file("src/data/semanas.json"),
   schema: z.object({
     nivel: reference("niveles"),
     foco: z.string(),
-    sesiones: z.array(sesion.extend({ diaSemana: z.enum(["lunes", "martes", "miércoles", "viernes", "sábado"]) })).length(5),
+    sesiones: z.array(sesion).length(5),
     revision: sesion,
   }),
 });

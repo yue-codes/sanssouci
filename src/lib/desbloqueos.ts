@@ -11,7 +11,7 @@
  * Es una estimación: con progreso real, lo que manda es lo que te falta de verdad.
  */
 import type { Cancion, Contenido, Logro, Nivel } from "@/lib/contenido";
-import { fechaCorta } from "@/lib/fechas";
+import { fechaCorta, fechaDelDia } from "@/lib/fechas";
 
 /**
  * Día estimado del plan en que cada logro está a tu alcance (ver el `@file`).
@@ -126,16 +126,15 @@ export function cancionesQueSeAbren(
  * Cuándo se abre una canción, en texto corto para mostrar.
  *
  * @param a Su alcance (ver `alcanceDeCanciones`).
- * @param c Contenido (para la fecha del día estimado).
- * @param hoy Número de día de hoy en el plan (puede ser ≤ 0 o > 90).
- * @example cuandoSeAbre(alcanceDeBellaCiao, c, 3)  // → "≈ día 41 · 19 dic"
- * @example cuandoSeAbre(alcanceDeCzardas, c, 3)    // → "Zona 7 · ≈ 3–4+ años (estimación)"
+ * @param hoy Número de día de hoy en el plan (puede ser ≤ 0 o > 90; 0 si aún no hay día 1).
+ * @param inicio Tu día 1 («AAAA-MM-DD»), para añadir la fecha estimada. Sin él, solo el día.
+ * @example cuandoSeAbre(alcanceDeBellaCiao, 3, "2026-12-11") // → "≈ día 41 · 20 ene"
+ * @example cuandoSeAbre(alcanceDeCzardas, 3)                // → "Zona 7 · ≈ 3–4+ años (estimación)"
  */
-export function cuandoSeAbre(a: AlcanceCancion, c: Contenido, hoy: number): string {
+export function cuandoSeAbre(a: AlcanceCancion, hoy: number, inicio?: string | null): string {
   if (a.abierta) return "Ya puedes tocarla";
   if (a.dia === undefined) return `Zona ${a.zona.data.orden} · ${a.zona.data.estimacion}`;
   // Si el plan ya pasó ese día y aún te falta algo, la fecha no dice nada: depende de ti.
   if (a.dia < hoy) return "En cuanto consigas lo que falta";
-  const fecha = c.dias.find((d) => d.data.numero === a.dia)?.data.fecha;
-  return `≈ día ${a.dia}${fecha ? ` · ${fechaCorta(fecha)}` : ""}`;
+  return `≈ día ${a.dia}${inicio ? ` · ${fechaCorta(fechaDelDia(inicio, a.dia))}` : ""}`;
 }

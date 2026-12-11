@@ -48,8 +48,7 @@ const vecino = (x?: (typeof jefes)[number]) =>
     nivel={nivel}
     cancion={cancion}
     ruta={ruta}
-    dia={dia && { numero: dia.data.numero, fecha: dia.data.fecha }}
-    inicio={c.dias[0].data.fecha}
+    dia={dia?.data.numero}
   />
 
   <div class="contenedor py-14 sm:py-20">

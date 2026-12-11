@@ -22,7 +22,7 @@ import RecorridoPlan from "@/components/calendario/RecorridoPlan.astro";
 import { HITO } from "@/components/calendario/hitos";
 import { cargarContenido } from "@/lib/contenido";
 import { hitosDelDia, minutosDelDia, primerDiaConFlauta, zonaDelDia } from "@/lib/calendario";
-import { fechaLarga, fechaCorta } from "@/lib/fechas";
+import { DIAS_DEL_PLAN, posicionEnSemana, semanaDelDia } from "@/lib/plan";
 import { IMAGEN_ZONA, IMAGENES, imagenDeJefe } from "@/config/imagenes";
 
 export async function getStaticPaths() {
@@ -47,7 +47,7 @@ const siguientePractica = dias.slice(i + 1).find((x) => x.data.tipo !== "descans
 const imagen = jefe ? imagenDeJefe(jefe.id) : descanso ? IMAGENES.siluetaVentana : (IMAGEN_ZONA[zona.id] ?? IMAGENES.animeCian);
 
 const vecino = (x?: (typeof dias)[number]) =>
-  x && { href: `/dias/${x.data.numero}`, etiqueta: `Día ${x.data.numero} · ${fechaCorta(x.data.fecha)}`, titulo: x.data.titulo };
+  x && { href: `/dias/${x.data.numero}`, etiqueta: `Día ${x.data.numero}`, titulo: x.data.titulo };
 ---
 
 <Base titulo={`Día ${d.numero}: ${d.titulo}`} descripcion={d.objetivo} ancho="completo">
@@ -60,11 +60,11 @@ const vecino = (x?: (typeof dias)[number]) =>
 
       <div class="mt-8 max-w-3xl" data-revelar="hijos">
         <p class="eyebrow">
-          {descanso ? "Día de descanso" : d.sesion ? `Misión ${d.sesion} de 65` : "Día opcional"} · Semana {d.semana} · {d.fase === "sin-flauta" ? "sin flauta" : "con flauta"}
+          {descanso ? "Día de descanso" : d.sesion ? `Misión ${d.sesion} de 65` : "Día opcional"} · Semana {semanaDelDia(d.numero)} · {d.fase === "sin-flauta" ? "sin flauta" : "con flauta"}
         </p>
         <h1 id="titulo-dia" class="mt-4 text-5xl leading-[0.95] sm:text-7xl">{d.titulo}</h1>
         <p class="mt-4 text-tenue">
-          <span class="inline-block text-texto first-letter:uppercase">{fechaLarga(d.fecha)}</span>{" · "}<a href={`/niveles/${zona.id}`} class="hover:text-acento-claro">Zona {zona.data.orden} · {zona.data.nombre}</a>
+          <span class="text-texto">Día {d.numero} de {DIAS_DEL_PLAN}</span> · día {posicionEnSemana(d.numero)} de su semana{" · "}<a href={`/niveles/${zona.id}`} class="hover:text-acento-claro">Zona {zona.data.orden} · {zona.data.nombre}</a>
         </p>
 
         <p class="mt-6 flex max-w-[60ch] gap-3 text-lg leading-relaxed">

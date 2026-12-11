@@ -8,7 +8,8 @@
  * Datos: `alcanceDeCanciones` y `cuandoSeAbre` (src/lib/desbloqueos.ts).
  *
  * Es de servidor (`prerender = false`): depende de TU progreso (lo que te falta) y de
- * «hoy» (qué días ya pasaron). Sin sesión, como si empezaras.
+ * «hoy» desde TU día 1 (qué días ya pasaron, y la fecha de cada hito). Sin sesión o
+ * sin día 1, como si empezaras y sin fechas.
  */
 import { Check, ChevronDown, LockKeyhole, Music } from "lucide-preact";
 import Base from "@/layouts/Base.astro";
@@ -17,19 +18,16 @@ import AvisoProgreso from "@/components/ui/AvisoProgreso.astro";
 import ChipRuta from "@/components/canciones/ChipRuta";
 import { cargarContenido, nombreCortoRuta } from "@/lib/contenido";
 import { alcanceDeCanciones, diasEstimadosDeLogros, type AlcanceCancion } from "@/lib/desbloqueos";
-import { diaDelPlanHoy, fechaCorta } from "@/lib/fechas";
+import { fechaCorta, fechaDelDia } from "@/lib/fechas";
 import { progresoDeVisita } from "@/lib/progreso-usuario";
-import { SITIO } from "@/config/sitio";
 
 export const prerender = false;
 
 const c = await cargarContenido();
-const { progreso, sesion, fallo } = await progresoDeVisita(Astro.locals);
+const { progreso, hoy, inicio, sesion, fallo } = await progresoDeVisita(Astro.locals);
 // Esta respuesta es de UNA persona: que ningún CDN ni navegador compartido la guarde.
 Astro.response.headers.set("Cache-Control", "private, no-store");
 
-const dias = [...c.dias].sort((a, b) => a.data.numero - b.data.numero);
-const hoy = diaDelPlanHoy(dias[0].data.fecha, SITIO.zonaHoraria);
 const alcances = alcanceDeCanciones(c, progreso.obtenidos, diasEstimadosDeLogros(c));
 const porDificultad = (a: AlcanceCancion, b: AlcanceCancion) => a.cancion.data.dificultad - b.cancion.data.dificultad;
 
@@ -42,8 +40,8 @@ const hitos = [...new Set(enElPlan.map((a) => a.dia!))]
   .sort((a, b) => a - b)
   .map((n) => ({
     dia: n,
-    fecha: dias.find((d) => d.data.numero === n)?.data.fecha,
-    pasado: n < hoy,
+    fecha: inicio ? fechaDelDia(inicio, n) : undefined,
+    pasado: hoy !== null && n < hoy,
     canciones: enElPlan.filter((a) => a.dia === n).sort(porDificultad),
   }));
 

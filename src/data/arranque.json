@@ -2,8 +2,6 @@
   {
     "id": "arranque-1",
     "numero": 1,
-    "fecha": "2026-11-04",
-    "diaSemana": "miércoles",
     "titulo": "Preparar el campamento",
     "objetivo": "Tener listas tus herramientas y empezar el hábito sin presión.",
     "bloques": [
@@ -17,8 +15,6 @@
   {
     "id": "arranque-2",
     "numero": 2,
-    "fecha": "2026-11-06",
-    "diaSemana": "viernes",
     "titulo": "Pulso y aire",
     "objetivo": "Sentir el pulso con el metrónomo y medir tu aire de partida.",
     "bloques": [
@@ -31,14 +27,12 @@
   {
     "id": "arranque-3",
     "numero": 3,
-    "fecha": "2026-11-07",
-    "diaSemana": "sábado",
     "titulo": "Conocer el mapa",
     "objetivo": "Saber cómo funciona el juego y dejar todo listo para el lunes.",
     "bloques": [
       { "tipo": "revision", "minutos": 15, "actividad": "Recorre la web: el mapa, el árbol de talentos y la primera semana del calendario. En /perfil, comprueba que tu día 1 es el lunes 9 de noviembre." },
       { "tipo": "oido", "minutos": 15, "actividad": "En la guitarra, busca de oído las primeras notas de una melodía que sepas cantar (por ejemplo, «Las mañanitas» o «Cumpleaños feliz»). Prueba nota a nota: canta, busca en el mástil, compara." },
-      { "tipo": "respiracion", "minutos": 10, "actividad": "Repite la respiración del miércoles y el «sss» del viernes. Apunta si te cuesta menos." },
+      { "tipo": "respiracion", "minutos": 10, "actividad": "Repite la respiración de la sesión 1 y el «sss» de la sesión 2. Apunta si te cuesta menos." },
       { "tipo": "teoria", "minutos": 5, "actividad": "Lee qué son un tono y un semitono.", "recurso": "musictheory.net (Lessons → Steps and Accidentals)" }
     ],
     "notas": "El lunes empieza el día 1 con el test inicial de lectura. Descansa el domingo."

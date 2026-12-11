@@ -2,6 +2,8 @@
 // Uso: pnpm generar-docs  →  docs/mapa.md, docs/catalogo.md, docs/plan-90-dias.md
 // No edites esos tres archivos a mano: se sobrescriben cada vez que ejecutas el script.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+// Node entiende TypeScript sencillo: el ritmo del plan vive en un solo sitio.
+import { semanaDelDia } from "../src/lib/plan.ts";
 
 const raiz = new URL("../", import.meta.url);
 const leer = (n) => JSON.parse(readFileSync(new URL(`src/data/${n}.json`, raiz), "utf8"));
@@ -19,8 +21,6 @@ const esc = (s) => String(s ?? "").replaceAll("|", "\\|");
 const tabla = (cabecera, filas) =>
   [`| ${cabecera.join(" | ")} |`, `|${cabecera.map(() => "---").join("|")}|`, ...filas.map((f) => `| ${f.map(esc).join(" | ")} |`)].join("\n");
 const duracion = (s) => (s ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}` : "?");
-const fechaLarga = (iso) =>
-  new Date(`${iso}T12:00:00`).toLocaleDateString("es-MX", { day: "numeric", month: "short", year: "numeric" });
 // Reto de oído = ninguna versión trae partitura y al menos una es "de oído". Se calcula, no se guarda.
 const esRetoDeOido = (c) => !c.versiones.some((v) => v.usos.includes("partitura")) && c.versiones.some((v) => v.usos.includes("de-oido"));
 
@@ -97,17 +97,19 @@ const escribir = (nombre, contenido) => {
 // --- plan-90-dias.md ----------------------------------------------------------
 {
   let md = `# Plan de 90 días\n\n`;
-  md += `Del **${fechaLarga(dias[0].fecha)}** al **${fechaLarga(dias.at(-1).fecha)}**. Práctica de lunes, martes, miércoles, viernes y sábado (20:00–22:00, de 45 a 60 min). Descanso jueves y domingo.\n\n`;
-  md += `> Si la flauta llega más tarde de lo previsto (≈ ${fechaLarga(dias.find((d) => d.fase === "con-flauta").fecha)}), recorre la fase con flauta **por número de sesión**, no por fecha.\n`;
-  const semanas = [...new Set(dias.map((d) => d.semana))];
+  md += `Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el panel). Práctica 5 días por semana (20:00–22:00, de 45 a 60 min); los días 4 y 7 de cada semana, descanso.\n\n`;
+  md += `> Si faltas, no saltes sesiones: retoma por **número de día** (en la web, «Retomar» en el panel).\n`;
+  const semanas = [...new Set(dias.map((d) => semanaDelDia(d.numero)))].sort((a, b) => a - b);
   for (const s of semanas) {
-    const ds = dias.filter((d) => d.semana === s);
-    md += `\n## Semana ${s} · ${fechaLarga(ds[0].fecha)} – ${fechaLarga(ds.at(-1).fecha)} · ${ds[0].fase === "sin-flauta" ? "sin flauta" : "con flauta"}\n`;
+    const ds = dias.filter((d) => semanaDelDia(d.numero) === s).sort((a, b) => a.numero - b.numero);
+    const fases = new Set(ds.map((d) => d.fase));
+    const fase = fases.size > 1 ? "llega la flauta" : ds[0].fase === "sin-flauta" ? "sin flauta" : "con flauta";
+    md += `\n## Semana ${s} · días ${ds[0].numero}–${ds.at(-1).numero} · ${fase}\n`;
     for (const d of ds) {
-      if (d.tipo === "descanso") { md += `\n**Día ${d.numero} · ${d.diaSemana} ${fechaLarga(d.fecha)}**: descanso.\n`; continue; }
+      if (d.tipo === "descanso") { md += `\n**Día ${d.numero}**: descanso.\n`; continue; }
       const min = d.bloques.reduce((t, b) => t + b.minutos, 0);
-      md += `\n### Día ${d.numero} · ${d.diaSemana} ${fechaLarga(d.fecha)} · ${d.jefe ? "⚔️ " : ""}${d.titulo}\n\n`;
-      md += `*Sesión ${d.sesion} · ${min} min${d.tipo === "festivo-opcional" ? " · festivo, opcional" : ""}* — ${d.objetivo}\n\n`;
+      md += `\n### Día ${d.numero} · ${d.jefe ? "⚔️ " : ""}${d.titulo}\n\n`;
+      md += `*Sesión ${d.sesion} · ${min} min* — ${d.objetivo}\n\n`;
       md += d.bloques.map((b) => `- [ ] **${b.tipo}** (${b.minutos} min): ${b.actividad}${b.recurso ? ` *(${b.recurso})*` : ""}`).join("\n") + "\n";
       if (d.logrosPosibles.length) md += `\n🏅 Logros posibles: ${nombreLogros(d.logrosPosibles)}\n`;
       if (d.jefe) md += `\n⚔️ **${J.get(d.jefe).nombre}**: condiciones de victoria en [mapa.md](mapa.md).\n`;

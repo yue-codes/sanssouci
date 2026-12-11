@@ -4,7 +4,12 @@
  * privada: el middleware manda a /entrar a quien llegue sin sesión.
  *
  * Es de servidor (`prerender = false`): «hoy» se calcula en cada visita, en la zona
- * horaria del plan, y el día del plan sale de TU `fecha_inicio` (perfil), no del build.
+ * horaria del plan, y el día del plan sale de TU `fecha_inicio` (perfil). Sin día 1
+ * (aún no pulsaste «Empezar»), `hoy` es `null`.
+ *
+ * También recibe los formularios de «Empezar» y «Retomar» (acciones `empezarPlan` y
+ * `retomarPlan`): si salen bien, redirige al panel (POST → redirección → GET), así
+ * recargar no repite la acción; si fallan, el mensaje sale en la tarjeta.
  *
  * Esta página solo carga los datos; lo que se ve está en `PantallaPanel`.
  */
@@ -12,20 +17,26 @@ import Base from "@/layouts/Base.astro";
 import PantallaPanel from "@/components/cuenta/PantallaPanel.astro";
 import { SITIO } from "@/config/sitio";
 import { cargarContenido } from "@/lib/contenido";
-import { cargarProgresoUsuario } from "@/lib/progreso-usuario";
-import { diaDelPlan, hoyIso, parsearFecha } from "@/lib/fechas";
+import { actions } from "astro:actions";
+import { cargarProgresoUsuario, hoyDelPlan } from "@/lib/progreso-usuario";
+import { hoyIso } from "@/lib/fechas";
 
 export const prerender = false;
 
 const { supabase, usuario } = Astro.locals;
+
+const resultado = Astro.getActionResult(actions.empezarPlan) ?? Astro.getActionResult(actions.retomarPlan);
+if (resultado && !resultado.error) return Astro.redirect("/panel", 303);
+const errorPlan = resultado?.error?.message;
+
 const c = await cargarContenido();
 const { perfil, progreso, diasCompletados } = await cargarProgresoUsuario(supabase);
 
 const fechaHoy = hoyIso(SITIO.zonaHoraria);
-const hoy = diaDelPlan(parsearFecha(fechaHoy), perfil.fecha_inicio);
+const hoy = hoyDelPlan(perfil.fecha_inicio);
 const nombre = perfil.nombre ?? usuario?.email?.split("@")[0] ?? "flautista";
 ---
 
 <Base titulo="Panel" descripcion="Tu sesión de hoy, tu racha y dónde vas en el camino." ancho="completo">
-  <PantallaPanel c={c} progreso={progreso} diasCompletados={diasCompletados} hoy={hoy} fechaHoy={fechaHoy} nombre={nombre} email={usuario?.email ?? undefined} />
+  <PantallaPanel c={c} progreso={progreso} diasCompletados={diasCompletados} hoy={hoy} inicio={perfil.fecha_inicio} fechaHoy={fechaHoy} errorPlan={errorPlan} nombre={nombre} email={usuario?.email ?? undefined} />
 </Base>

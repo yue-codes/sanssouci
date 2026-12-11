@@ -29,6 +29,7 @@ export type Database = {
           notas: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completado_en?: string
           dia_id: string
@@ -52,6 +53,7 @@ export type Database = {
           estado: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           actualizado_en?: string
           cancion_id: string
@@ -73,6 +75,7 @@ export type Database = {
           obtenido_en: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           evidencia_url?: string | null
           logro_id: string
@@ -91,15 +94,16 @@ export type Database = {
         Row: {
           actualizado_en: string
           creado_en: string
-          fecha_inicio: string
+          fecha_inicio: string | null
           fecha_llegada_flauta: string | null
           id: string
           nombre: string | null
         }
+        ComputedFields: never
         Insert: {
           actualizado_en?: string
           creado_en?: string
-          fecha_inicio?: string
+          fecha_inicio?: string | null
           fecha_llegada_flauta?: string | null
           id: string
           nombre?: string | null
@@ -107,7 +111,7 @@ export type Database = {
         Update: {
           actualizado_en?: string
           creado_en?: string
-          fecha_inicio?: string
+          fecha_inicio?: string | null
           fecha_llegada_flauta?: string | null
           id?: string
           nombre?: string | null
@@ -122,6 +126,7 @@ export type Database = {
           vencido_en: string
           video_url: string
         }
+        ComputedFields: never
         Insert: {
           jefe_id: string
           tempo_logrado?: number | null
