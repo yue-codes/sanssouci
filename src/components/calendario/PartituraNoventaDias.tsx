@@ -117,7 +117,7 @@ export default function PartituraNoventaDias({ dias, hoy, hechos }: Props) {
       <div
         ref={desplazable}
         class="-mx-4 overflow-x-auto px-4 pb-2 [scrollbar-width:thin] sm:mx-0 sm:px-0"
-        data-lenis-prevent-wheel=""
+        data-lenis-prevent-horizontal=""
       >
         <div
           class="relative min-w-[46rem] cursor-pointer outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-acento"

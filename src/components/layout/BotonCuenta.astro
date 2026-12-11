@@ -1,0 +1,53 @@
+---
+/**
+ * @component BotonCuenta (Server Island: se usa con `server:defer`)
+ *
+ * El botón de cuenta de la cabecera. Sin sesión, «Entrar» relleno de cian (que
+ * vuelve a la página actual después de entrar); con sesión, «Tu perfil», discreto.
+ *
+ * Es Server Island porque la cabecera también sale en páginas estáticas, que no
+ * saben quién visita. Mientras llega, la cabecera pinta un hueco del mismo tamaño
+ * (nunca «Entrar» por defecto), para que quien ya entró no vea un parpadeo.
+ *
+ * Dentro de una isla, `Astro.url` es la dirección de la isla, no la de la página:
+ * por eso la ruta a la que volver llega por props.
+ *
+ * @example
+ * <BotonCuenta server:defer volver="/mapa"><span slot="fallback">…</span></BotonCuenta>
+ */
+import { LogIn, UserRound } from "lucide-preact";
+
+interface Props {
+  /** Ruta de la página actual, para volver a ella después de entrar. */
+  volver: string;
+}
+const { volver } = Astro.props;
+const { usuario } = Astro.locals;
+// La respuesta depende de la sesión de UNA persona: que nadie la guarde en caché.
+Astro.response.headers.set("Cache-Control", "private, no-store");
+
+const enPerfil = volver.startsWith("/perfil");
+// Desde /entrar no tiene sentido «volver a /entrar»: vuelve al panel.
+const siguiente = volver.startsWith("/entrar") ? "/panel" : volver;
+---
+
+{usuario ? (
+  <a
+    href="/perfil"
+    aria-current={enPerfil ? "page" : undefined}
+    class="inline-flex h-9 items-center gap-1.5 rounded-[3px] border border-borde-fuerte px-3 text-sm font-semibold text-texto transition-colors duration-300
+           hover:border-tenue hover:bg-superficie-2 aria-[current=page]:border-acento aria-[current=page]:text-acento"
+  >
+    <UserRound size={16} aria-hidden="true" />
+    Tu perfil
+  </a>
+) : (
+  <a
+    href={`/entrar?siguiente=${encodeURIComponent(siguiente)}`}
+    class="inline-flex h-9 items-center gap-1.5 rounded-[3px] bg-acento px-3.5 text-sm font-semibold text-fondo transition duration-300 ease-suave
+           hover:-translate-y-0.5 hover:bg-acento-claro"
+  >
+    <LogIn size={16} aria-hidden="true" />
+    Entrar
+  </a>
+)}

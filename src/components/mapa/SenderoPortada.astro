@@ -27,7 +27,7 @@ const { paradas } = Astro.props;
   class="-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-5 overflow-x-auto px-4 pt-1 pb-6 [scrollbar-width:thin] sm:-mx-8 sm:scroll-px-8 sm:px-8"
   aria-label="Zonas del camino, de la primera a la cumbre"
   data-revelar="hijos"
-  data-lenis-prevent-wheel
+  data-lenis-prevent-horizontal
 >
   {paradas.map((p, i) => {
     const n = p.nivel.data;

@@ -184,7 +184,7 @@ Instalado: **motion** (animaciones; su versión para el DOM funciona con Preact)
 | `data-crecer` | Los hijos crecen de izquierda a derecha (barras) |
 | `data-paralaje` (+ `data-marco` en su contenedor) | La imagen se mueve más lento que la página |
 | `data-cabecera` | Recibe `data-desplazado` al bajar (la cabecera gana fondo) |
-| `data-lenis-prevent-wheel` | Zonas con desplazamiento horizontal propio |
+| `data-lenis-prevent-horizontal` | Zonas con desplazamiento horizontal propio: Lenis deja el gesto horizontal (trackpad, Mayús + rueda) al navegador y sigue moviendo la página con la rueda vertical. No uses `data-lenis-prevent-wheel`: le quita toda la rueda a Lenis y, con el `overscroll-behavior: contain` que le pone su CSS, la página deja de bajar con el cursor encima. |
 
 - **Nunca queda contenido oculto:** el estado inicial (opacidad 0) solo se aplica si `<html>` tiene la clase `movimiento`, que pone un script en `<head>` cuando el sistema no pide menos movimiento. Si `movimiento.ts` no carga en 2,5 s, la clase se quita.
 - Las islas que animan (`PartituraNoventaDias`, `IndiceRutas`) comprueban esa misma clase antes de animar.

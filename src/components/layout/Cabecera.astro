@@ -7,12 +7,17 @@
  *
  * Marca el enlace de la página actual con `aria-current="page"`, que sirve
  * a la vez para los lectores de pantalla y para el estilo (`aria-[current=page]:`).
- * En móvil, los enlaces pasan a una segunda fila que se desplaza en horizontal.
+ * En móvil, los enlaces pasan a una segunda fila que se desplaza en horizontal;
+ * el botón de cuenta (`BotonCuenta`) se queda en la primera, junto al logo, para
+ * que siempre se vea.
  */
 import Logo from "./Logo.astro";
+import BotonCuenta from "./BotonCuenta.astro";
 import { NAVEGACION, SITIO } from "@/config/sitio";
 
 const rutaActual = Astro.url.pathname;
+// Con `build.format: "file"` la ruta de una página estática puede acabar en `.html`.
+const volver = rutaActual.replace(/\.html$/, "") || "/";
 ---
 
 <header
@@ -40,5 +45,11 @@ const rutaActual = Astro.url.pathname;
         </li>
       ))}
     </ul>
+    <div class="ml-auto md:ml-0">
+      <BotonCuenta server:defer volver={volver}>
+        <!-- Hueco del tamaño del botón mientras llega: nunca «Entrar» por defecto. -->
+        <span slot="fallback" class="block h-9 w-24 animate-pulse rounded-[3px] bg-superficie-2/60 motion-reduce:animate-none" aria-hidden="true"></span>
+      </BotonCuenta>
+    </div>
   </nav>
 </header>
