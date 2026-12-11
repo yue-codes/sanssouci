@@ -8,9 +8,9 @@ Rutas (ramas que se cruzan): **Ruta Clásica** · **Ruta Ghibli** · **Ruta Vide
 
 | # | Zona | Jefe | Estimación |
 |---|---|---|---|
-| 0 | Pradera del Silencio — Antes de la flauta | El Eco de Hallownest (Enter Hallownest) | Días 1–28 (9 nov – 6 dic 2026) |
-| 1 | Valle del Primer Aliento — Primer sonido | El Ballenero (Wellerman) | Días 29–62 (≈ 7 dic 2026 – 9 ene 2027) |
-| 2 | Aldea de las Melodías — Primeras canciones | Siempre Conmigo (Always With Me (Itsumo Nando Demo)) | Días 64–90 (11 ene – 6 feb 2027) |
+| 0 | Pradera del Silencio — Primeros pasos | El Eco de Hallownest (Enter Hallownest) | Días 1–27 del plan (≈ 4 semanas) |
+| 1 | Valle del Primer Aliento — Primer sonido | El Ballenero (Wellerman) | Días 29–62 del plan (≈ 5 semanas) |
+| 2 | Aldea de las Melodías — Primeras canciones | Siempre Conmigo (Always With Me (Itsumo Nando Demo)) | Días 64–90 del plan (≈ 4 semanas) |
 | 3 | Bosque de las Escalas — Dos octavas | El Castillo Ambulante (Merry-Go-Round of Life) | ≈ 4–9 meses desde el inicio (estimación; depende de tu avance) |
 | 4 | Ciudad del Ritmo — Velocidad y tercera octava | El Capitán (He's a Pirate) | ≈ 9–15 meses (estimación) |
 | 5 | Torre del Canto — Expresión | El Tango (Por una Cabeza) | ≈ 1.5–2.5 años (estimación) |
@@ -20,18 +20,18 @@ Rutas (ramas que se cruzan): **Ruta Clásica** · **Ruta Ghibli** · **Ruta Vide
 
 ## 0. Pradera del Silencio
 
-Aprender a leer, contar y escuchar antes de soplar. Lo que construyas aquí acelera todo lo demás.
+Aprender a leer, contar y escuchar mientras das tus primeros soplidos. Lo que construyas aquí acelera todo lo demás.
 
-*Días 1–28 (9 nov – 6 dic 2026)*
+*Días 1–27 del plan (≈ 4 semanas)*
 
 ### Temario
 
 - **Lectura:** Clave de sol, líneas adicionales hasta Do7, lectura con metrónomo.
 - **Teoria:** Figuras y compases, puntillos, tonos y semitonos, escalas mayores, armaduras, intervalos.
 - **Respiracion:** Respiración diafragmática y soplido sostenido.
-- **Sonido:** Aún sin flauta: escucha activa de Galway, Pahud y Rampal.
+- **Sonido:** Desde el día 5 (llega la flauta): cabeza sola y Si-La-Sol en bloques cortos. Escucha activa de Galway, Pahud y Rampal.
 - **Escalas:** Construcción teórica; tocarlas en guitarra.
-- **Estudios:** Tabla de digitaciones 'al aire'.
+- **Estudios:** Tabla de digitaciones en la flauta, sin soplar.
 - **Repertorio:** Transcribir de oído con la guitarra.
 
 ### Para pasar de zona
@@ -42,7 +42,7 @@ Aprender a leer, contar y escuchar antes de soplar. Lo que construyas aquí acel
 - [ ] **Círculo de quintas**: Identificar 10 armaduras al azar (hasta 4 alteraciones) sin errores.
 - [ ] **Aire largo**: 20 s de soplido parejo (sin ahogarte ni marearte).
 - [ ] **Primera transcripción**: 4–8 compases transcritos en pentagrama y tocados en guitarra.
-- [ ] **Mapa de dedos**: Digitar al aire 15 notas al azar sin consultar.
+- [ ] **Mapa de dedos**: Digitar 15 notas al azar sin consultar la tabla.
 
 ### Jefe: El Eco de Hallownest
 
@@ -60,9 +60,9 @@ Jefe de oído: aún no hay flauta, así que la batalla es transcribir y tocar en
 
 ## 1. Valle del Primer Aliento
 
-La flauta llega. Embocadura, primeras notas y registro grave, sin forzar los labios.
+La flauta ya es protagonista. Embocadura, primeras notas y registro grave, sin forzar los labios.
 
-*Días 29–62 (≈ 7 dic 2026 – 9 ene 2027)*
+*Días 29–62 del plan (≈ 5 semanas)*
 
 ### Temario
 
@@ -100,7 +100,7 @@ Tu primera pieza completa en la flauta, en el registro grave.
 
 Segunda octava, primeras escalas completas y tus primeras canciones de la lista.
 
-*Días 64–90 (11 ene – 6 feb 2027)*
+*Días 64–90 del plan (≈ 4 semanas)*
 
 ### Temario
 
@@ -435,7 +435,7 @@ Jefe final. Tema y variaciones de Paganini, en la versión de Jasmine Choi.
 
 | Logro | Criterio | Zona sugerida | Requiere |
 |---|---|---|---|
-| Mapa de dedos | Digitar al aire 15 notas al azar sin consultar. | Pradera del Silencio | Clave de sol |
+| Mapa de dedos | Digitar 15 notas al azar sin consultar la tabla. | Pradera del Silencio | Clave de sol |
 | Lengua: 'tu' | Corcheas picadas en escala de Sol mayor a 80 bpm, claras. | Aldea de las Melodías | Registro grave |
 | Ligado | 8 notas ligadas por escala sin cortes. | Aldea de las Melodías | Registro grave |
 | Staccato | Staccato en semicorcheas a 80 bpm en 2 octavas. | Bosque de las Escalas | Lengua: 'tu' |

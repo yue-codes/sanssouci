@@ -30,7 +30,7 @@ Límites conocidos: la página de cada día (`/dias/[n]`) es estática y no ense
 
 ## 0b. Fase 6 (3 nov 2026): hecha, falta el visto bueno del usuario
 
-Diseño y decisiones en `docs/diseno-fase-6.md`. Lo hecho:
+Diseño y decisiones en `docs/diseno-fase-6.md`. **Ojo:** las fechas y los pasos de «día 1 = 9 nov» de esta sección quedaron sustituidos por la fase 7 (§0a); se dejan como registro. Lo hecho:
 
 - **6.0 Arranque:** plan movido a **día 1 = lunes 9 nov 2026** (`pnpm reprogramar`), semana 0 en `arranque.json` + `/arranque`, aviso en la portada y en el panel, `/perfil` avisa si la fecha no coincide, `verificar` sin fechas fijas, `/calendario` calcula sus fechas.
 - **6.1 + 6.2 Sin maestro y mejoras:** protocolo de autoevaluación, estudios por defecto, señales para parar (`docs/plan.md`); 18 logros nuevos (postura, afinación, repertorio vivo, oído por zona, Gariboldi, Moyse, Köhler, Andersen, terceras, arpegios, resistencia); criterios sin «el maestro lo aprueba»; afinador en el calentamiento y oído en la fase con flauta (`dias.json`).

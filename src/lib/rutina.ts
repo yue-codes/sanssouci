@@ -17,7 +17,7 @@ export const SEMANAS_POR_REVISION = 4;
 const SESION_DE_LA_POSICION = new Map([[1, 0], [2, 1], [3, 2], [5, 3], [6, 4]]);
 
 /**
- * La semana tipo de una zona. Si esa zona no tiene (la 0, la de antes de la flauta),
+ * La semana tipo de una zona. Si esa zona no tiene (la 0, la de los primeros pasos),
  * la de la siguiente zona que sí tenga; si ninguna, la última.
  *
  * @param semanas Todas las semanas tipo.

@@ -297,8 +297,8 @@
     "requiere": [
       "logro-clave-sol"
     ],
-    "descripcion": "Conocer la digitación de Re4 a Re6 sin mirar la tabla (sin flauta).",
-    "criterio": "Digitar al aire 15 notas al azar sin consultar."
+    "descripcion": "Conocer la digitación de Re4 a Re6 sin mirar la tabla (con la flauta en las manos, sin soplar).",
+    "criterio": "Digitar 15 notas al azar sin consultar la tabla."
   },
   {
     "id": "logro-picado-simple",

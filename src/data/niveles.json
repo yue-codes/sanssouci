@@ -3,16 +3,16 @@
     "id": "nivel-0",
     "orden": 0,
     "nombre": "Pradera del Silencio",
-    "zona": "Antes de la flauta",
-    "resumen": "Aprender a leer, contar y escuchar antes de soplar. Lo que construyas aquí acelera todo lo demás.",
-    "estimacion": "Días 1–28 (9 nov – 6 dic 2026)",
+    "zona": "Primeros pasos",
+    "resumen": "Aprender a leer, contar y escuchar mientras das tus primeros soplidos. Lo que construyas aquí acelera todo lo demás.",
+    "estimacion": "Días 1–27 del plan (≈ 4 semanas)",
     "temario": {
       "lectura": "Clave de sol, líneas adicionales hasta Do7, lectura con metrónomo.",
       "teoria": "Figuras y compases, puntillos, tonos y semitonos, escalas mayores, armaduras, intervalos.",
       "respiracion": "Respiración diafragmática y soplido sostenido.",
-      "sonido": "Aún sin flauta: escucha activa de Galway, Pahud y Rampal.",
+      "sonido": "Desde el día 5 (llega la flauta): cabeza sola y Si-La-Sol en bloques cortos. Escucha activa de Galway, Pahud y Rampal.",
       "escalas": "Construcción teórica; tocarlas en guitarra.",
-      "estudios": "Tabla de digitaciones 'al aire'.",
+      "estudios": "Tabla de digitaciones en la flauta, sin soplar.",
       "repertorio": "Transcribir de oído con la guitarra."
     },
     "requisitosParaPasar": [
@@ -31,8 +31,8 @@
     "orden": 1,
     "nombre": "Valle del Primer Aliento",
     "zona": "Primer sonido",
-    "resumen": "La flauta llega. Embocadura, primeras notas y registro grave, sin forzar los labios.",
-    "estimacion": "Días 29–62 (≈ 7 dic 2026 – 9 ene 2027)",
+    "resumen": "La flauta ya es protagonista. Embocadura, primeras notas y registro grave, sin forzar los labios.",
+    "estimacion": "Días 29–62 del plan (≈ 5 semanas)",
     "temario": {
       "lectura": "Leer las piezas que tocas; nombre de nota y digitación juntos.",
       "teoria": "Repaso aplicado: tonalidad de cada pieza.",
@@ -58,7 +58,7 @@
     "nombre": "Aldea de las Melodías",
     "zona": "Primeras canciones",
     "resumen": "Segunda octava, primeras escalas completas y tus primeras canciones de la lista.",
-    "estimacion": "Días 64–90 (11 ene – 6 feb 2027)",
+    "estimacion": "Días 64–90 del plan (≈ 4 semanas)",
     "temario": {
       "lectura": "Partituras sencillas a primera vista.",
       "teoria": "Tonalidades de Sol y Re mayor en la práctica.",
