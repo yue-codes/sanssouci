@@ -12,7 +12,7 @@ import { HERRAMIENTAS_LISTAS, type TipoHerramienta } from "@/lib/herramientas";
 /** Cada tarjeta: qué hace, su icono, su página (si es una herramienta suelta) y su paso. */
 const TARJETAS: { titulo: string; texto: string; Icono: typeof Timer; tipo?: TipoHerramienta; href?: string; paso: string }[] = [
   { titulo: "Metrónomo", texto: "Tempo, compás con el primer tiempo marcado, subdivisiones y tap.", Icono: Timer, tipo: "metronomo", href: "/herramientas/metronomo", paso: "9a" },
-  { titulo: "Trozos en bucle", texto: "Dentro de cada partitura: elige compases, repítelos lentos y sube con la regla de 3.", Icono: Repeat, paso: "9b" },
+  { titulo: "Trozos en bucle y transportar", texto: "Dentro de cada partitura: elige compases, repítelos con la regla de 3 y cambia la tonalidad.", Icono: Repeat, href: "/partituras", paso: "9b" },
   { titulo: "Afinador", texto: "Con el micrófono: libre, a ciegas y prueba de notas largas.", Icono: Activity, tipo: "afinador", paso: "9c" },
   { titulo: "Grabadora", texto: "La toma del día, en audio o video, guardada solo en tu navegador.", Icono: Mic, tipo: "grabadora", paso: "9d" },
   { titulo: "Lectura y primera vista", texto: "Notas contra reloj y melodías nuevas con las notas que ya sabes.", Icono: BookOpen, tipo: "lectura", paso: "9e" },
@@ -20,7 +20,8 @@ const TARJETAS: { titulo: string; texto: string; Icono: typeof Timer; tipo?: Tip
   { titulo: "Digitaciones", texto: "Toca una nota de la partitura y mira qué llaves se pulsan.", Icono: Hand, paso: "9g" },
   { titulo: "Editor de transcripción", texto: "Escribe lo que oyes y escúchalo al momento.", Icono: PenLine, paso: "9h" },
 ];
-const lista = (t: (typeof TARJETAS)[number]) => !!t.href && !!t.tipo && HERRAMIENTAS_LISTAS.includes(t.tipo);
+// Lista = tiene página y, si es una herramienta de bloque, ya está construida.
+const lista = (t: (typeof TARJETAS)[number]) => !!t.href && (!t.tipo || HERRAMIENTAS_LISTAS.includes(t.tipo));
 ---
 
 <Base titulo="Herramientas" descripcion="Metrónomo y demás herramientas de práctica, dentro de la web.">

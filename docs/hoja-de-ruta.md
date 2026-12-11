@@ -14,7 +14,7 @@
 
 ## 0--. Fase 9 (10 dic 2026): caja de herramientas
 
-Diseño en `docs/diseno-fase-9.md`, **aprobado** el 10 dic 2026. **9a ✅ hecho** (metrónomo en `/herramientas/metronomo` y dentro de la misión, campo `herramienta` en 26 bloques de los días 1–34 y la semana 0). **8c ✅ hecho** (ver fase 8). Siguiente: **9b** (trozos en bucle, regla de 3 y transportar dentro de `Partitura`). Orden: 9a (metrónomo) → 8c → 9b → 9c → 9d → 9e → 9f → 8d → 9g → 9h.
+Diseño en `docs/diseno-fase-9.md`, **aprobado** el 10 dic 2026. **9a ✅ hecho** (metrónomo en `/herramientas/metronomo` y dentro de la misión, campo `herramienta` en 26 bloques de los días 1–34 y la semana 0). **8c ✅ hecho** (ver fase 8). **9b ✅ hecho** (trozos en bucle eligiendo compases con un toque o con números, regla de 3 con memoria del tempo en el navegador, transportar con tonalidad, rango y día en que cabe; `src/lib/abc.ts` y las primeras pruebas automáticas, `pnpm probar`; probado en el navegador con la Canción de cuna, que tiene anacrusa). **Pendiente del visto bueno del usuario.** Siguiente: **9c** (afinador). Orden: 9a (metrónomo) → 8c → 9b → 9c → 9d → 9e → 9f → 8d → 9g → 9h.
 
 ## 0-. Fase 8 (10 dic 2026): plan más activo (8a, 8b y 8c hechos)
 

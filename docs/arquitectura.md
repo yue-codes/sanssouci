@@ -209,6 +209,12 @@ Instalado el 10 dic 2026 (fase 8): **abcjs**, que dibuja una partitura escrita e
 - **Accesibilidad:** `ariaLabel` en el SVG, detalles en texto, controles con etiqueta y estado en `aria-live`. El texto ABC va en un `<details>` para copiarlo.
 - **Ojo en `pnpm dev`:** Astro registra las colecciones al arrancar. Si se añade una colección nueva a `content.config.ts`, el servidor no la ve (la página sale vacía, sin errores) hasta que se reinicia; añadir entradas a una colección que ya existe sí se recarga solo.
 - **Tus partituras** (`src/data/partituras.json`, página `/partituras`): las que comparte el usuario (de una imagen o un MusicXML), pasadas a ABC a mano. Una entrada por versión (original y transportada). No son del plan: la página calcula con `diaEnQueCabe` desde qué día conoce todas sus notas, o cuáles no enseña el plan. Las notas se nombran con bemoles si la armadura los lleva (Lab4, no Sol#4).
+- **Trozos, regla de 3 y transportar (fase 9, paso 9b):**
+  - Los compases se cuentan como texto con `compasesDeAbc` (`@/lib/abc`), sobre el ABC **sin** las líneas `T:`/`C:` (el mismo texto que se dibuja), para que las posiciones coincidan con las de abcjs. Si hay anacrusa (`tune.getPickupLength() > 0`), es el compás 0, igual que las clases `abcjs-mm{n}` de abcjs.
+  - Un trozo suena desde una **copia invisible** con solo sus compases (`extraerCompases`), dibujada en un `div` fuera de la pantalla: abcjs necesita dibujarla para medir sus tiempos. La nota que suena se ilumina en la partitura completa traduciendo su posición con `trozo.original(pos)` y `tune.getElementFromChar`.
+  - **El transporte visual (`visualTranspose`) no cambia el sonido** (comprobado): el sintetizador necesita además `midiTranspose`.
+  - abcjs pinta de rojo la nota pulsada: `selectionColor: "currentColor"` la deja del color de su compás.
+  - El tempo al que llegas en cada trozo se guarda en `localStorage` (`sanssouci:trozo:<id>:<desde>-<hasta>`).
 - **`pnpm verificar`** comprueba que cada pieza use solo notas que ya se tocan en su `desdeDia` (`notasQueFaltan`) y que cada partitura se pueda leer (tonalidad en `ARMADURAS`; si llega una nueva, añádela allí y en `NOMBRE_TONALIDAD`). Para revisar una partitura a mano en Node: `abcjs.parseOnly(abc)[0].warnings`.
 
 ## Documentación del código

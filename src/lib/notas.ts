@@ -197,13 +197,15 @@ function conBemoles(abc: string): boolean {
  * Nota más grave y más aguda de una partitura ABC.
  *
  * @param abc Partitura en ABC.
+ * @param transporte Semitonos que se transporta (negativo = abajo). Por defecto, 0.
+ * @param bemoles ¿Nombrar las notas con bemoles? Por defecto, según la armadura (sin transportar).
  * @returns Los nombres en español, o `null` si no tiene notas.
  * @example rangoDeAbc("X:1\nK:G\nD G d") // → { grave: "Re4", aguda: "Re5" }
  */
-export function rangoDeAbc(abc: string): { grave: string; aguda: string } | null {
-  const notas = notasDeAbc(abc);
+export function rangoDeAbc(abc: string, transporte = 0, bemoles = transporte === 0 && conBemoles(abc)): { grave: string; aguda: string } | null {
+  const notas = notasDeAbc(abc).map((n) => n + transporte);
   if (notas.length === 0) return null;
-  const b = conBemoles(abc);
+  const b = bemoles;
   return { grave: nombreDeNota(Math.min(...notas), b), aguda: nombreDeNota(Math.max(...notas), b) };
 }
 
@@ -225,14 +227,16 @@ export function notasQueFaltan(abc: string, dia: number): string[] {
  * Desde qué día del plan se conocen todas las notas de una partitura.
  *
  * @param abc Partitura en ABC.
+ * @param transporte Semitonos que se transporta (negativo = abajo). Por defecto, 0.
+ * @param bemoles ¿Nombrar las notas con bemoles? Por defecto, según la armadura (sin transportar).
  * @returns `dia`: el primer día en que cabe (o `null` si pide notas que el plan no enseña);
  *   `fuera`: esas notas, de grave a agudo.
  * @example diaEnQueCabe("X:1\nK:G\nG A B c") // → { dia: 12, fuera: [] }
  */
-export function diaEnQueCabe(abc: string): { dia: number | null; fuera: string[] } {
+export function diaEnQueCabe(abc: string, transporte = 0, bemoles = transporte === 0 && conBemoles(abc)): { dia: number | null; fuera: string[] } {
   const diaDe = new Map(CALENDARIO_NOTAS.map((n) => [midiDeNota(n.nota), n.dia]));
-  const notas = [...new Set(notasDeAbc(abc))].sort((a, b) => a - b);
-  const fuera = notas.filter((n) => !diaDe.has(n)).map((n) => nombreDeNota(n, conBemoles(abc)));
+  const notas = [...new Set(notasDeAbc(abc).map((n) => n + transporte))].sort((a, b) => a - b);
+  const fuera = notas.filter((n) => !diaDe.has(n)).map((n) => nombreDeNota(n, bemoles));
   const dia = fuera.length ? null : Math.max(0, ...notas.map((n) => diaDe.get(n)!));
   return { dia, fuera };
 }
