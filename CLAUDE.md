@@ -85,7 +85,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ### 3.1 Plan y catálogo (hecho)
 - `docs/plan.md`: reglas del juego, cuidado del cuerpo, guía de la FL-430 con las preguntas para la primera clase, y libros.
 - `docs/mapa.md`, `docs/plan-90-dias.md` y `docs/catalogo.md`: generados desde `src/data`.
-- Catálogo: 145 obras a partir de los 213 videos de `canciones.txt` (cifras al 3 nov 2026, con las 21 clásicas «de regla» añadidas; crecen al añadir canciones) (metadatos sacados con `yt-dlp`). Lo que no es pieza para flauta traversa va en `extras.json`. Canciones nuevas: seguir `docs/clasificar-cancion.md`.
+- Catálogo: 171 obras a partir de los 248 videos de `canciones.txt` (cifras al 10 dic 2026, con las 21 clásicas «de regla» y la lista «Flaute para aprender» añadidas; crecen al añadir canciones) (metadatos sacados con `yt-dlp`). Lo que no es pieza para flauta traversa va en `extras.json`. Canciones nuevas: seguir `docs/clasificar-cancion.md`.
 
 ### 3.2 La web (fases 3–5)
 - Decidido con el usuario: **Supabase** (login con **correo y contraseña**, registro abierto con confirmación por correo; el 3 nov 2026 sustituyó al enlace mágico y se descartó Google; Postgres con RLS), **Cloudflare Workers** (`@astrojs/cloudflare`, Astro en modo servidor) y **varios usuarios** (cada uno con su propio progreso).

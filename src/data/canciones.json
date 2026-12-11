@@ -289,6 +289,18 @@
           "referencia"
         ],
         "instrumentacion": "flauta y pista"
+      },
+      {
+        "youtubeId": "Xgke6YAgMm0",
+        "tituloVideo": "【フルート】君の知らない物語 / supercell『化物語』【歌詞･楽譜付き】",
+        "canal": "ふえちゃん",
+        "duracionSeg": 340,
+        "usos": [
+          "partitura",
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "Con letra y partitura en pantalla."
       }
     ],
     "compositor": "supercell"
@@ -2524,6 +2536,16 @@
         ],
         "instrumentacion": "flauta y pista",
         "nota": "Partitura en kokomu."
+      },
+      {
+        "youtubeId": "qUk4vedaOIM",
+        "tituloVideo": "【フルート】すずめ feat.十明  /RADWIMPS 　映画「すずめの戸締り」主題歌",
+        "canal": "上松 俊介 Flute & Sax チャンネル",
+        "duracionSeg": 236,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista"
       }
     ],
     "compositor": "RADWIMPS feat. Toaka"
@@ -3675,6 +3697,17 @@
         ],
         "instrumentacion": "flauta y pista",
         "nota": "Con letra y partitura en pantalla."
+      },
+      {
+        "youtubeId": "p0nWtAsO4oI",
+        "tituloVideo": "商演長笛 フルートで『 米津玄師 - Lemon 』を吹いてみた (Live Version)｜Lily Flute Cover ＆ Sheet Music",
+        "canal": "Lily Flute",
+        "duracionSeg": 255,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "En vivo; la partitura se vende aparte."
       }
     ],
     "compositor": "Kenshi Yonezu"
@@ -5286,5 +5319,889 @@
     ],
     "compositor": "Jacques Ibert",
     "notas": "Nivel de concierto: uno de los más exigentes del siglo XX."
+  },
+  {
+    "id": "fatima",
+    "titulo": "Fatima",
+    "obra": "Steins;Gate 0 (OP)",
+    "categoria": "anime",
+    "ruta": "anime",
+    "dificultad": 5,
+    "nivel": "nivel-5",
+    "tecnicas": [
+      "logro-tercera-octava-sol",
+      "logro-dinamicas"
+    ],
+    "requiere": [
+      "logro-tercera-octava-sol",
+      "logro-escala-cromatica",
+      "logro-sincopa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "YtNovUdv2VM",
+        "tituloVideo": "Fatima- Steins;Gate 0 OP [Kiwi Flute]",
+        "canal": "Kiwi Flute",
+        "duracionSeg": 104,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista"
+      }
+    ],
+    "compositor": "Kanako Itou"
+  },
+  {
+    "id": "lost-ones-weeping",
+    "titulo": "Lost One's Weeping",
+    "obra": "Kagamine Rin (Vocaloid)",
+    "categoria": "vocaloid",
+    "ruta": "anime",
+    "dificultad": 7,
+    "nivel": "nivel-7",
+    "tecnicas": [
+      "logro-doble-picado",
+      "logro-tercera-octava-completa"
+    ],
+    "requiere": [
+      "logro-doble-picado",
+      "logro-tercera-octava-completa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "q6XE5JLUn3I",
+        "tituloVideo": "Lost One's Weeping [Kiwi Flute]",
+        "canal": "Kiwi Flute",
+        "duracionSeg": 218,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "La intérprete avisa: el estribillo pide doble picado y Si agudo."
+      }
+    ],
+    "compositor": "Neru"
+  },
+  {
+    "id": "idol",
+    "titulo": "Idol",
+    "obra": "Oshi no Ko (OP)",
+    "categoria": "anime",
+    "ruta": "anime",
+    "dificultad": 7,
+    "nivel": "nivel-7",
+    "tecnicas": [
+      "logro-doble-picado",
+      "logro-tercera-octava-completa"
+    ],
+    "requiere": [
+      "logro-doble-picado",
+      "logro-tercera-octava-completa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "P3IWmkzUh64",
+        "tituloVideo": "Idol- Oshi no Ko OP [Kiwi Flute]",
+        "canal": "Kiwi Flute",
+        "duracionSeg": 82,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista"
+      }
+    ],
+    "compositor": "YOASOBI",
+    "notas": "Muy rápida y con mucho texto: a tempo pide doble picado."
+  },
+  {
+    "id": "daddy-daddy-do",
+    "titulo": "Daddy! Daddy! Do!",
+    "obra": "Kaguya-sama: Love Is War (OP2)",
+    "categoria": "anime",
+    "ruta": "anime",
+    "dificultad": 6,
+    "nivel": "nivel-6",
+    "tecnicas": [
+      "logro-vibrato",
+      "logro-tercera-octava-si"
+    ],
+    "requiere": [
+      "logro-tercera-octava-si",
+      "logro-vibrato"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "BxTZ3rNuGB0",
+        "tituloVideo": "Daddy! Daddy! Do!- Love is War OP2 [Kiwi Flute]",
+        "canal": "Kiwi Flute",
+        "duracionSeg": 96,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista"
+      }
+    ],
+    "compositor": "Masayuki Suzuki"
+  },
+  {
+    "id": "hana-ni-natte",
+    "titulo": "Hana ni Natte",
+    "obra": "Los diarios de la boticaria (OP)",
+    "categoria": "anime",
+    "ruta": "anime",
+    "dificultad": 6,
+    "nivel": "nivel-6",
+    "tecnicas": [
+      "logro-vibrato",
+      "logro-tercera-octava-si"
+    ],
+    "requiere": [
+      "logro-tercera-octava-si",
+      "logro-vibrato"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "W2H5OzsgatU",
+        "tituloVideo": "Hana ni Natte- Apothecary Diaries OP [Kiwi Flute]",
+        "canal": "Kiwi Flute",
+        "duracionSeg": 92,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista"
+      }
+    ],
+    "compositor": "Ryokuoushoku Shakai"
+  },
+  {
+    "id": "dango-daikazoku",
+    "titulo": "Dango Daikazoku",
+    "obra": "Clannad (ED)",
+    "categoria": "anime",
+    "ruta": "anime",
+    "dificultad": 2,
+    "nivel": "nivel-2",
+    "tecnicas": [
+      "logro-legato",
+      "logro-picado-simple"
+    ],
+    "requiere": [
+      "logro-registro-grave"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "BNtnXeCpK4E",
+        "tituloVideo": "Dango Daikazoku- Clannad ED [Kiwi Flute]",
+        "canal": "Kiwi Flute",
+        "duracionSeg": 124,
+        "usos": [
+          "partitura",
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "Partitura que se desplaza en pantalla para tocar encima."
+      }
+    ],
+    "compositor": "Chata",
+    "notas": "Melodía sencilla y lenta: buena candidata para las primeras piezas."
+  },
+  {
+    "id": "rush-e",
+    "titulo": "Rush E",
+    "obra": "Meme de internet (Sheet Music Boss)",
+    "categoria": "pop",
+    "ruta": "folk-mundo",
+    "dificultad": 10,
+    "nivel": "nivel-8",
+    "tecnicas": [
+      "logro-doble-picado-rapido",
+      "logro-triple-picado"
+    ],
+    "requiere": [
+      "logro-doble-picado-rapido",
+      "logro-triple-picado"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "f4vHLwLXeaU",
+        "tituloVideo": "Pro flutist attempts RUSH E! 😮‍💨🔥 #shorts #rushe",
+        "canal": "Ariana Flute",
+        "duracionSeg": 60,
+        "usos": [
+          "referencia",
+          "clip"
+        ],
+        "instrumentacion": "flauta sola"
+      }
+    ],
+    "compositor": "Sheet Music Boss",
+    "notas": "Es una broma: el original de piano está escrito para ser casi imposible. Tómala como reto final por diversión, no como meta del plan."
+  },
+  {
+    "id": "courage-sao",
+    "titulo": "Courage",
+    "obra": "Sword Art Online II (OP2)",
+    "categoria": "anime",
+    "ruta": "anime",
+    "dificultad": 5,
+    "nivel": "nivel-5",
+    "tecnicas": [
+      "logro-tercera-octava-sol",
+      "logro-dinamicas"
+    ],
+    "requiere": [
+      "logro-tercera-octava-sol",
+      "logro-escala-cromatica",
+      "logro-sincopa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "wK6ZekWo5Ec",
+        "tituloVideo": "Courage【Sword_Art_Online_2_Opening_2】(Flute)",
+        "canal": "Mizaru Haku Music",
+        "duracionSeg": 89,
+        "usos": [
+          "partitura",
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "La partitura del arreglo está enlazada en la descripción."
+      }
+    ],
+    "compositor": "Haruka Tomatsu"
+  },
+  {
+    "id": "hedwigs-theme",
+    "titulo": "Hedwig's Theme",
+    "obra": "Harry Potter",
+    "categoria": "cine-tv",
+    "ruta": "folk-mundo",
+    "dificultad": 5,
+    "nivel": "nivel-5",
+    "tecnicas": [
+      "logro-tercera-octava-sol",
+      "logro-dinamicas"
+    ],
+    "requiere": [
+      "logro-tercera-octava-sol",
+      "logro-escala-cromatica",
+      "logro-sincopa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "gL5GSEmPoaw",
+        "tituloVideo": "Harry Potter - Hedwig’s Theme, 1st Violin orchestral score but with flute",
+        "canal": "Francesca Bruno",
+        "duracionSeg": 41,
+        "usos": [
+          "partitura",
+          "clip"
+        ],
+        "instrumentacion": "flauta sola",
+        "nota": "Fragmento con la partitura de primer violín de la orquesta."
+      }
+    ],
+    "compositor": "John Williams",
+    "notas": "Muy cromática: la escala cromática limpia es la llave."
+  },
+  {
+    "id": "rias-gremory-theme",
+    "titulo": "Rias Gremory's Theme",
+    "obra": "High School DxD (OST)",
+    "categoria": "anime",
+    "ruta": "anime",
+    "dificultad": 4,
+    "nivel": "nivel-4",
+    "tecnicas": [
+      "logro-staccato",
+      "logro-sincopa"
+    ],
+    "requiere": [
+      "logro-dos-octavas",
+      "logro-escalas-3-alteraciones"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "iAfWrS_pfLk",
+        "tituloVideo": "High School DxD OST - Rias Gremory's Theme (Flute)",
+        "canal": "Christofu Music Zone",
+        "duracionSeg": 123,
+        "usos": [
+          "partitura",
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "La partitura está en MuseScore (enlace en la descripción)."
+      }
+    ]
+  },
+  {
+    "id": "rabbit-hole",
+    "titulo": "Rabbit Hole",
+    "obra": "DECO*27 (Hatsune Miku)",
+    "categoria": "vocaloid",
+    "ruta": "anime",
+    "dificultad": 7,
+    "nivel": "nivel-7",
+    "tecnicas": [
+      "logro-doble-picado",
+      "logro-tercera-octava-completa"
+    ],
+    "requiere": [
+      "logro-doble-picado",
+      "logro-tercera-octava-completa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "eGaLD28aoPw",
+        "tituloVideo": "【フルート flute】ラビットホール│Rabbit Hole🐰演奏してみた(歌詞付き)超難関曲！タンギングやばい【full Cover by myon】",
+        "canal": "myon---Flute&Music---",
+        "duracionSeg": 167,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "Con letra en pantalla. La intérprete la llama «dificilísima» por el picado."
+      }
+    ],
+    "compositor": "DECO*27"
+  },
+  {
+    "id": "yoake-to-hotaru",
+    "titulo": "Yoake to Hotaru",
+    "obra": "n-buna (Hatsune Miku)",
+    "categoria": "vocaloid",
+    "ruta": "anime",
+    "dificultad": 4,
+    "nivel": "nivel-4",
+    "tecnicas": [
+      "logro-staccato",
+      "logro-sincopa"
+    ],
+    "requiere": [
+      "logro-dos-octavas",
+      "logro-escalas-3-alteraciones"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "HPc_AxthuOI",
+        "tituloVideo": "【フルート】夜明けと蛍 / n-buna【楽譜】Dawn and fireflies / n-buna",
+        "canal": "ふえちゃん",
+        "duracionSeg": 309,
+        "usos": [
+          "partitura",
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista"
+      }
+    ],
+    "compositor": "n-buna"
+  },
+  {
+    "id": "sparkle",
+    "titulo": "Sparkle",
+    "obra": "Your Name (película)",
+    "categoria": "anime",
+    "ruta": "anime",
+    "dificultad": 5,
+    "nivel": "nivel-5",
+    "tecnicas": [
+      "logro-tercera-octava-sol",
+      "logro-dinamicas"
+    ],
+    "requiere": [
+      "logro-tercera-octava-sol",
+      "logro-escala-cromatica",
+      "logro-sincopa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "zyEB1i4Hy5w",
+        "tituloVideo": "【楽譜】スパークル / RADWIMPS『君の名は。』【フルート】",
+        "canal": "ふえちゃん",
+        "duracionSeg": 409,
+        "usos": [
+          "partitura",
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "Sacada de oído por la intérprete; partitura en pantalla. Larga (casi 7 min)."
+      }
+    ],
+    "compositor": "RADWIMPS"
+  },
+  {
+    "id": "snowman",
+    "titulo": "Snowman",
+    "obra": "Everyday Is Christmas (Sia)",
+    "categoria": "pop",
+    "ruta": "folk-mundo",
+    "dificultad": 3,
+    "nivel": "nivel-3",
+    "tecnicas": [
+      "logro-dos-octavas",
+      "logro-legato"
+    ],
+    "requiere": [
+      "logro-segunda-octava",
+      "logro-escala-sol-mayor",
+      "logro-ritmo-puntillo"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "zj9YI6RHLkM",
+        "tituloVideo": "How to play Snowman on Flute | Flutorials",
+        "canal": "Flutorials",
+        "duracionSeg": 199,
+        "usos": [
+          "partitura",
+          "tutorial",
+          "acompanamiento"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "Tutorial fácil con partitura, digitaciones y pista."
+      },
+      {
+        "youtubeId": "PFK02EZOi4w",
+        "tituloVideo": "Snowman - Sia 스노우맨 시아 Flute Cover by Stella Han",
+        "canal": "Stella Han",
+        "duracionSeg": 162,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista"
+      },
+      {
+        "youtubeId": "aXNsG9bS2VI",
+        "tituloVideo": "The truth is out now…",
+        "canal": "Monica Park",
+        "duracionSeg": 51,
+        "usos": [
+          "referencia",
+          "clip"
+        ],
+        "instrumentacion": "flauta y pista"
+      }
+    ],
+    "compositor": "Sia"
+  },
+  {
+    "id": "rains-of-castamere",
+    "titulo": "The Rains of Castamere",
+    "obra": "Game of Thrones",
+    "categoria": "cine-tv",
+    "ruta": "folk-mundo",
+    "dificultad": 2,
+    "nivel": "nivel-2",
+    "tecnicas": [
+      "logro-legato",
+      "logro-picado-simple"
+    ],
+    "requiere": [
+      "logro-registro-grave"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "HYJ0-ueeORs",
+        "tituloVideo": "Game of Thrones - Rains of Castamere (Flute instrumental cover)",
+        "canal": "Sofia Taro",
+        "duracionSeg": 173,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista"
+      }
+    ],
+    "compositor": "Ramin Djawadi",
+    "notas": "Lenta y en menor: buena para trabajar sonido y notas largas."
+  },
+  {
+    "id": "que-nadie-sepa-mi-sufrir",
+    "titulo": "Que nadie sepa mi sufrir (La Foule)",
+    "obra": "Vals peruano",
+    "categoria": "latino",
+    "ruta": "folk-mundo",
+    "dificultad": 3,
+    "nivel": "nivel-3",
+    "tecnicas": [
+      "logro-dos-octavas",
+      "logro-legato"
+    ],
+    "requiere": [
+      "logro-segunda-octava",
+      "logro-escala-sol-mayor",
+      "logro-ritmo-puntillo"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "o8TUSln9Y8o",
+        "tituloVideo": "LA FOULE - Que nadie sepa mi sufrir by Edith Piaf",
+        "canal": "Marco Elguera",
+        "duracionSeg": 185,
+        "usos": [
+          "partitura",
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "La partitura está en MuseScore (enlace en la descripción)."
+      },
+      {
+        "youtubeId": "TvZLz0YD9vs",
+        "tituloVideo": "Que Nadie Sepa Mi Sufrir para Flauta o Violín (Instrumentos en Do) Versión Julio Jaramillo",
+        "canal": "Comunidad del Intérprete",
+        "duracionSeg": 69,
+        "usos": [
+          "referencia",
+          "clip"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "Avance de un minuto (versión de Julio Jaramillo); lo completo está en Patreon."
+      }
+    ],
+    "compositor": "Ángel Cabral"
+  },
+  {
+    "id": "daughter-of-evil",
+    "titulo": "Daughter of Evil",
+    "obra": "Kagamine Rin (Vocaloid)",
+    "categoria": "vocaloid",
+    "ruta": "anime",
+    "dificultad": 5,
+    "nivel": "nivel-5",
+    "tecnicas": [
+      "logro-tercera-octava-sol",
+      "logro-dinamicas"
+    ],
+    "requiere": [
+      "logro-tercera-octava-sol",
+      "logro-escala-cromatica",
+      "logro-sincopa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "pTASLByz8mY",
+        "tituloVideo": "How to play Daughter of Evil by Kagamine Rin on Flute (Tutorial)",
+        "canal": "EasyMusicLesson",
+        "duracionSeg": 819,
+        "usos": [
+          "partitura",
+          "tutorial"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "Tutorial largo con partitura en pantalla."
+      }
+    ],
+    "compositor": "mothy",
+    "notas": "Pareja de Servant of Evil."
+  },
+  {
+    "id": "last-carnival",
+    "titulo": "Last Carnival",
+    "obra": "Acoustic Café",
+    "categoria": "pop",
+    "ruta": "folk-mundo",
+    "dificultad": 7,
+    "nivel": "nivel-7",
+    "tecnicas": [
+      "logro-doble-picado",
+      "logro-tercera-octava-completa"
+    ],
+    "requiere": [
+      "logro-doble-picado",
+      "logro-tercera-octava-completa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "I4Q94APoMuc",
+        "tituloVideo": "라스트 카니발 Last Carnival [참플]",
+        "canal": "참플 CharmFl",
+        "duracionSeg": 217,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y piano"
+      }
+    ],
+    "compositor": "Acoustic Café",
+    "notas": "Escrita para violín, muy rápida. Dudé entre 6 y 7; elegí 7 por la velocidad."
+  },
+  {
+    "id": "vals-2-shostakovich",
+    "titulo": "Vals n.º 2",
+    "obra": "Suite para orquesta de variedades",
+    "categoria": "clasica",
+    "ruta": "clasica",
+    "dificultad": 4,
+    "nivel": "nivel-4",
+    "tecnicas": [
+      "logro-staccato",
+      "logro-sincopa",
+      "logro-vibrato"
+    ],
+    "requiere": [
+      "logro-dos-octavas",
+      "logro-escalas-3-alteraciones"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "DrWa6U7ilVM",
+        "tituloVideo": "D. Shostakovich \"Waltz No.2\" for Flute & Piano",
+        "canal": "Flute Graffiti",
+        "duracionSeg": 413,
+        "usos": [
+          "referencia",
+          "acompanamiento"
+        ],
+        "instrumentacion": "flauta y piano",
+        "nota": "Desde el 3:22, solo el piano para tocar encima."
+      }
+    ],
+    "compositor": "Dmitri Shostakóvich"
+  },
+  {
+    "id": "greensleeves",
+    "titulo": "Greensleeves",
+    "obra": "Tradicional inglesa",
+    "categoria": "folk",
+    "ruta": "folk-mundo",
+    "dificultad": 3,
+    "nivel": "nivel-3",
+    "tecnicas": [
+      "logro-dos-octavas",
+      "logro-legato"
+    ],
+    "requiere": [
+      "logro-segunda-octava",
+      "logro-escala-sol-mayor",
+      "logro-ritmo-puntillo"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "E4vVHsguR60",
+        "tituloVideo": "Greensleeves Flute and Tenor Recorder Cover at Wing's Castle in NY",
+        "canal": "ViktoriousFlutes",
+        "duracionSeg": 189,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y flauta dulce tenor"
+      }
+    ]
+  },
+  {
+    "id": "alices-theme",
+    "titulo": "Alice's Theme",
+    "obra": "Alicia en el país de las maravillas (2010)",
+    "categoria": "cine-tv",
+    "ruta": "folk-mundo",
+    "dificultad": 5,
+    "nivel": "nivel-5",
+    "tecnicas": [
+      "logro-tercera-octava-sol",
+      "logro-dinamicas"
+    ],
+    "requiere": [
+      "logro-tercera-octava-sol",
+      "logro-escala-cromatica",
+      "logro-sincopa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "xpkuCuam_r8",
+        "tituloVideo": "Alice in Wonderland - Alice's Theme (Flute Cover) + Sheet Music",
+        "canal": "ViktoriousFlutes",
+        "duracionSeg": 301,
+        "usos": [
+          "partitura",
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "La partitura está enlazada en la descripción (de pago, Musicnotes)."
+      }
+    ],
+    "compositor": "Danny Elfman"
+  },
+  {
+    "id": "hogwarts-march",
+    "titulo": "Hogwarts' March",
+    "obra": "Harry Potter y el cáliz de fuego",
+    "categoria": "cine-tv",
+    "ruta": "folk-mundo",
+    "dificultad": 4,
+    "nivel": "nivel-4",
+    "tecnicas": [
+      "logro-staccato",
+      "logro-sincopa"
+    ],
+    "requiere": [
+      "logro-dos-octavas",
+      "logro-escalas-3-alteraciones"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "_3YOlBkfw5M",
+        "tituloVideo": "Hogwarts' March - From Harry Potter and the 🏆 Goblet of Fire 🔥// FLUTE COVER //",
+        "canal": "grizzlyflute",
+        "duracionSeg": 159,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista"
+      },
+      {
+        "youtubeId": "uB3kKZxabjA",
+        "tituloVideo": "Hogwarts' March - \"Harry Potter and the Globet of Fire\" - Flute Ensemble",
+        "canal": "Scorify Arrangements",
+        "duracionSeg": 170,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "ensamble de flautas",
+        "nota": "Arreglo para ensamble; la partitura está en Patreon."
+      }
+    ],
+    "compositor": "Patrick Doyle"
+  },
+  {
+    "id": "romeo-and-cinderella",
+    "titulo": "Romeo and Cinderella",
+    "obra": "doriko (Hatsune Miku)",
+    "categoria": "vocaloid",
+    "ruta": "anime",
+    "dificultad": 5,
+    "nivel": "nivel-5",
+    "tecnicas": [
+      "logro-tercera-octava-sol",
+      "logro-dinamicas"
+    ],
+    "requiere": [
+      "logro-tercera-octava-sol",
+      "logro-escala-cromatica",
+      "logro-sincopa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "rEPyJ9zYod0",
+        "tituloVideo": "【ロミオとシンデレラ】フルートで演奏してみた",
+        "canal": "フルーティストYumiko",
+        "duracionSeg": 278,
+        "usos": [
+          "referencia"
+        ],
+        "instrumentacion": "flauta y pista"
+      }
+    ],
+    "compositor": "doriko"
+  },
+  {
+    "id": "detective-conan",
+    "titulo": "Tema principal",
+    "obra": "Detective Conan",
+    "categoria": "anime",
+    "ruta": "anime",
+    "dificultad": 5,
+    "nivel": "nivel-5",
+    "tecnicas": [
+      "logro-tercera-octava-sol",
+      "logro-dinamicas"
+    ],
+    "requiere": [
+      "logro-tercera-octava-sol",
+      "logro-escala-cromatica",
+      "logro-sincopa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "xqco3pqakvc",
+        "tituloVideo": "How to play Detective Conan Main Theme by Katsuo Ono on Flute (Tutorial)",
+        "canal": "EasyMusicLesson",
+        "duracionSeg": 478,
+        "usos": [
+          "partitura",
+          "tutorial"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "Tutorial con partitura en pantalla."
+      }
+    ],
+    "compositor": "Katsuo Ono"
+  },
+  {
+    "id": "i-will-survive",
+    "titulo": "I Will Survive",
+    "obra": "Gloria Gaynor",
+    "categoria": "pop",
+    "ruta": "folk-mundo",
+    "dificultad": 3,
+    "nivel": "nivel-3",
+    "tecnicas": [
+      "logro-dos-octavas",
+      "logro-legato"
+    ],
+    "requiere": [
+      "logro-segunda-octava",
+      "logro-escala-sol-mayor",
+      "logro-ritmo-puntillo"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "OG7sTMVKi20",
+        "tituloVideo": "How to play I Will Survive on Flute | Flutorials",
+        "canal": "Flutorials",
+        "duracionSeg": 187,
+        "usos": [
+          "partitura",
+          "tutorial",
+          "acompanamiento"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "Tutorial fácil con partitura, digitaciones y pista."
+      },
+      {
+        "youtubeId": "Zt5XLYVLCBc",
+        "tituloVideo": "Flute - I Will Survive - Gloria Gaynor - Sheet Music, Chords, & Vocals",
+        "canal": "Chromatik",
+        "duracionSeg": 213,
+        "usos": [
+          "partitura",
+          "acompanamiento"
+        ],
+        "instrumentacion": "flauta y pista",
+        "nota": "Partitura, acordes y voz."
+      }
+    ],
+    "compositor": "Freddie Perren y Dino Fekaris"
+  },
+  {
+    "id": "trepak",
+    "titulo": "Danza rusa (Trepak)",
+    "obra": "El cascanueces, suite op. 71a",
+    "categoria": "clasica",
+    "ruta": "clasica",
+    "dificultad": 7,
+    "nivel": "nivel-7",
+    "tecnicas": [
+      "logro-doble-picado",
+      "logro-tercera-octava-completa"
+    ],
+    "requiere": [
+      "logro-doble-picado",
+      "logro-tercera-octava-completa"
+    ],
+    "versiones": [
+      {
+        "youtubeId": "rfQ83sfbkFY",
+        "tituloVideo": "The results #flute",
+        "canal": "Monica Park",
+        "duracionSeg": 68,
+        "usos": [
+          "referencia",
+          "clip"
+        ],
+        "instrumentacion": "flauta sola"
+      }
+    ],
+    "compositor": "P. I. Chaikovski",
+    "notas": "Muy rápida: a tempo pide doble picado."
   }
 ]
