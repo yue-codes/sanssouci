@@ -1,0 +1,18 @@
+---
+/**
+ * Página /herramientas/dictado: el dictado suelto, con el rango de notas que eliges. Desde la misión usa solo las notas que ya tocas ese día. Estática: cada dictado se genera en el navegador.
+ */
+import Base from "@/layouts/Base.astro";
+import MigasDePan from "@/components/ui/MigasDePan.astro";
+import Dictado from "@/components/herramientas/Dictado";
+---
+
+<Base titulo="Dictado" descripcion="Dictado melódico: escucha una melodía corta y escríbela nota a nota.">
+  <div class="py-10 sm:py-14">
+    <MigasDePan items={[{ texto: "Herramientas", href: "/herramientas" }, { texto: "Dictado" }]} />
+    <h1 class="mt-6 text-5xl sm:text-6xl">Dictado</h1>
+    <div class="mt-8 max-w-xl rounded-md border border-borde bg-superficie p-5 sm:p-8">
+      <Dictado client:load />
+    </div>
+  </div>
+</Base>

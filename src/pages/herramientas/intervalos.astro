@@ -1,0 +1,18 @@
+---
+/**
+ * Página /herramientas/intervalos: el test de intervalos suelto: eliges qué intervalos y cómo suenan. Los tests del plan (con su meta y su talento) se abren desde su día. Estática: el historial vive en el navegador.
+ */
+import Base from "@/layouts/Base.astro";
+import MigasDePan from "@/components/ui/MigasDePan.astro";
+import Intervalos from "@/components/herramientas/Intervalos";
+---
+
+<Base titulo="Intervalos" descripcion="Test de oído de intervalos con sonido de flauta: subiendo, bajando o a la vez.">
+  <div class="py-10 sm:py-14">
+    <MigasDePan items={[{ texto: "Herramientas", href: "/herramientas" }, { texto: "Intervalos" }]} />
+    <h1 class="mt-6 text-5xl sm:text-6xl">Intervalos</h1>
+    <div class="mt-8 max-w-xl rounded-md border border-borde bg-superficie p-5 sm:p-8">
+      <Intervalos client:load />
+    </div>
+  </div>
+</Base>

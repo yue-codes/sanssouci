@@ -1,8 +1,8 @@
 import { useComputed, useSignal } from "@preact/signals";
 import { Shuffle } from "lucide-preact";
 import Partitura from "@/components/melodias/Partitura";
-import { NOTAS_DO_MAYOR, azar, melodiaPrimeraVista } from "@/lib/ejercicios";
-import { detallesDeAbc, midiDeNota, notasHastaDia } from "@/lib/notas";
+import { NOTAS_DO_MAYOR, RANGOS_PRACTICA, azar, melodiaPrimeraVista } from "@/lib/ejercicios";
+import { detallesDeAbc, notasHastaDia } from "@/lib/notas";
 
 interface Props {
   /** Compases de la melodía (2 a 8). Por defecto, 4. */
@@ -20,20 +20,10 @@ interface Props {
   nivelTitulo?: 2 | 3;
 }
 
-/** Notas para elegir en la página suelta (todas las del rango: la tonalidad las filtra). */
-const RANGOS = [
-  { nombre: "Do4–Do5 (para cantar)", notas: NOTAS_DO_MAYOR },
-  { nombre: "Re4–Re5", desde: "Re4", hasta: "Re5" },
-  { nombre: "Re4–La5", desde: "Re4", hasta: "La5" },
-] as const;
-
 /** Día desde el que las melodías llevan corcheas (ya hay soltura con negras y blancas). */
 const DIA_CORCHEAS = 40;
 /** Mínimo de notas del día para usarlas; con menos, Do mayor de Do4 a Do5. */
 const MINIMO_NOTAS = 5;
-
-const notasDeRango = (r: (typeof RANGOS)[number]): readonly number[] =>
-  "notas" in r ? r.notas : Array.from({ length: midiDeNota(r.hasta) - midiDeNota(r.desde) + 1 }, (_, i) => midiDeNota(r.desde) + i);
 
 /** Clases de un botón de opción según esté elegido o no (igual que en el metrónomo). */
 const claseOpcion = (activa: boolean) =>
@@ -65,7 +55,7 @@ export default function PrimeraVista({ compases: compasesIniciales = 4, tempo = 
 
   const delDia = dia !== undefined ? [...notasHastaDia(dia)] : [];
   const usaDelDia = delDia.length >= MINIMO_NOTAS;
-  const notas = useComputed(() => (usaDelDia ? delDia : dia !== undefined ? NOTAS_DO_MAYOR : notasDeRango(RANGOS[rango.value])));
+  const notas = useComputed(() => (usaDelDia ? delDia : dia !== undefined ? NOTAS_DO_MAYOR : RANGOS_PRACTICA[rango.value].notas));
 
   const melodia = useComputed(() =>
     semilla.value === null
@@ -116,7 +106,7 @@ export default function PrimeraVista({ compases: compasesIniciales = 4, tempo = 
         <fieldset>
           <legend class="mb-1 text-sm text-tenue">Notas</legend>
           <div class="flex flex-wrap gap-2">
-            {RANGOS.map((r, i) => (
+            {RANGOS_PRACTICA.map((r, i) => (
               <button type="button" aria-pressed={rango.value === i} onClick={() => (rango.value = i)} class={claseOpcion(rango.value === i)}>
                 {r.nombre}
               </button>

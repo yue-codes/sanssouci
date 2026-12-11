@@ -318,7 +318,17 @@
         "tipo": "oido",
         "minutos": 10,
         "actividad": "Intervalos de 2ª y 3ª al oído.",
-        "recurso": "teoria.com (ejercicios en español)"
+        "recurso": "teoria.com (ejercicios en español)",
+        "herramienta": {
+          "tipo": "intervalos",
+          "intervalos": [
+            "2m",
+            "2M",
+            "3m",
+            "3M"
+          ],
+          "direccion": "sube"
+        }
       }
     ],
     "logrosPosibles": [
@@ -557,7 +567,17 @@
         "tipo": "oido",
         "minutos": 10,
         "actividad": "Intervalos de 4ª y 5ª.",
-        "recurso": "teoria.com (ejercicios en español)"
+        "recurso": "teoria.com (ejercicios en español)",
+        "herramienta": {
+          "tipo": "intervalos",
+          "intervalos": [
+            "3m",
+            "3M",
+            "4J",
+            "5J"
+          ],
+          "direccion": "sube"
+        }
       },
       {
         "tipo": "lectura",

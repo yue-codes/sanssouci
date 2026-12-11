@@ -11,7 +11,7 @@ import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { compasesDeAbc, extraerCompases, tonalidadTranspuesta } from "../src/lib/abc.ts";
 import { diaEnQueCabe, notasDeAbc, notasHastaDia, rangoDeAbc } from "../src/lib/notas.ts";
-import { azar, letraAbc, melodiaPrimeraVista, notasNaturales, serieDeNotas } from "../src/lib/ejercicios.ts";
+import { SEMITONOS_INTERVALO, abcDeNegras, azar, intervaloAleatorio, letraAbc, melodiaPrimeraVista, notaAbcExplicita, notasNaturales, serieDeNotas } from "../src/lib/ejercicios.ts";
 import { cuandoSeGrabo, extensionDeTipo, formatoDeGrabacion, nombreDeArchivo, tamanoLegible, tomaDelDia, tomasSinEscuchar } from "../src/lib/tomas.ts";
 import { SIN_NOTA_LARGA, detectarAltura, frecuenciaDeNota, juicioDeCents, notaDeFrecuencia, segundosSostenidos, seguirNotaLarga } from "../src/lib/afinacion.ts";
 
@@ -266,5 +266,38 @@ test("las melodías se dibujan con abcjs sin avisos", () => {
   const m = melodiaPrimeraVista(azar(3), { notas: [...notasHastaDia(44)], compases: 8, compas: "4/4", tempo: 60, corcheas: true });
   const [t] = abcjs.parseOnly(m.abc);
   assert.equal(t.warnings?.length ?? 0, 0, t.warnings?.join("\n"));
+});
+
+// ─── Intervalos y dictado (9f) ──────────────────────────────────────────────────────
+
+test("notaAbcExplicita escribe la alteración", () => {
+  assert.deepEqual([60, 61, 63, 66, 70, 82].map(notaAbcExplicita), ["C", "^C", "^D", "^F", "_B", "_b"]);
+});
+
+test("cada intervalo suena con la distancia pedida y en un registro cómodo", () => {
+  const r = azar(9);
+  for (const direccion of ["sube", "baja", "junto"]) {
+    for (let i = 0; i < 300; i++) {
+      const it = intervaloAleatorio(r, Object.keys(SEMITONOS_INTERVALO), direccion);
+      assert.equal(it.aguda - it.grave, SEMITONOS_INTERVALO[it.intervalo]);
+      assert.ok(it.grave >= 57 && it.aguda <= 81, `${it.grave}–${it.aguda}`);
+      // Lo que va a sonar (las alturas que abcjs manda al sintetizador) son esas dos notas, en
+      // ese orden: así se pilla una alteración que se arrastra por el compás («^c c»).
+      const notas = abcjs.parseOnly(it.abc)[0].setUpAudio({}).tracks.flat().filter((e) => e.cmd === "note").map((e) => e.pitch);
+      assert.deepEqual(direccion === "junto" ? [...notas].sort((a, b) => a - b) : notas, direccion === "baja" ? [it.aguda, it.grave] : [it.grave, it.aguda]);
+      assert.equal(abcjs.parseOnly(it.abc)[0].warnings?.length ?? 0, 0);
+    }
+  }
+});
+
+test("el dictado va todo en negras y lo escrito se lee con la misma armadura", () => {
+  for (let semilla = 0; semilla < 30; semilla++) {
+    const m = melodiaPrimeraVista(azar(semilla), { notas: [...notasHastaDia(51)], compases: 3, compas: "4/4", tempo: 70, corcheas: false, soloNegras: true });
+    const notas = m.compases.flat();
+    assert.equal(notas.length, 12);
+    assert.ok(notas.every((n) => n.corcheas === 2));
+    assert.ok(notas.every((n) => m.escala.includes(n.midi)), "cada nota tiene su botón");
+    assert.deepEqual(notasDeAbc(abcDeNegras(notas.map((n) => n.midi), m.armadura)), notas.map((n) => n.midi));
+  }
 });
 

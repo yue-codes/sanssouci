@@ -137,6 +137,19 @@ const TONALIDADES = [
 /** Notas de Do4 a Do5 en Do mayor: las de la melodía cuando aún se tocan pocas notas. */
 export const NOTAS_DO_MAYOR = [60, 62, 64, 65, 67, 69, 71, 72];
 
+/** Todas las alturas entre dos notas MIDI, ambas incluidas. */
+const entre = (desde: number, hasta: number) => Array.from({ length: hasta - desde + 1 }, (_, i) => desde + i);
+
+/**
+ * Rangos que se eligen en las páginas sueltas (primera vista y dictado), fuera del plan.
+ * Llevan todas las alturas: la tonalidad elegida se queda con las suyas.
+ */
+export const RANGOS_PRACTICA: readonly { nombre: string; notas: readonly number[] }[] = [
+  { nombre: "Do4–Do5 (para cantar)", notas: NOTAS_DO_MAYOR },
+  { nombre: "Re4–Re5", notas: entre(62, 74) },
+  { nombre: "Re4–La5", notas: entre(62, 81) },
+];
+
 /** Mínimo de notas para que una melodía no sea monótona. */
 const MINIMO_NOTAS = 5;
 
@@ -151,6 +164,8 @@ export interface OpcionesMelodia {
   tempo: number;
   /** ¿Puede llevar corcheas? Al principio, solo negras y blancas. */
   corcheas: boolean;
+  /** Todo en negras, también la última (para el dictado: primero solo alturas). */
+  soloNegras?: boolean;
 }
 
 /** Una melodía generada. */
@@ -159,6 +174,10 @@ export interface Melodia {
   abc: string;
   /** Nombre de la tonalidad («Sol mayor»). */
   tonalidad: string;
+  /** Armadura en ABC («G»), para escribir otras notas en la misma tonalidad. */
+  armadura: string;
+  /** Notas de la tonalidad que podía usar, de grave a aguda (las opciones del dictado). */
+  escala: number[];
   /** Las notas, compás a compás: altura y duración en corcheas. */
   compases: { midi: number; corcheas: number }[][];
 }
@@ -224,7 +243,7 @@ export function melodiaPrimeraVista(r: Azar, o: OpcionesMelodia): Melodia {
   let primera = true;
   for (let c = 0; c < o.compases; c++) {
     const final = c === o.compases - 1;
-    const figuras = ritmoDeCompas(r, total, o.corcheas, final);
+    const figuras = o.soloNegras ? Array.from({ length: total / 2 }, () => [2]) : ritmoDeCompas(r, total, o.corcheas, final);
     const notas: Melodia["compases"][number] = [];
     figuras.forEach((figura, k) => {
       for (const corcheas of figura) {
@@ -271,6 +290,105 @@ export function melodiaPrimeraVista(r: Azar, o: OpcionesMelodia): Melodia {
   return {
     abc: `X:1\nM:${o.compas}\nL:1/8\nQ:1/4=${o.tempo}\nK:${t.abc}\n${cuerpo}`,
     tonalidad: t.nombre,
+    armadura: t.abc,
+    escala: usa,
     compases,
   };
+}
+
+/**
+ * Notas sueltas en negras, en ABC, con la armadura dada (para dibujar lo que alguien escribe
+ * en el dictado). Cada 4 notas, una barra de compás (4/4).
+ *
+ * @param notas Alturas, de la tonalidad.
+ * @param armadura Armadura ABC («G»).
+ * @example abcDeNegras([67, 69], "G") // → "X:1\nM:4/4\nL:1/4\nK:G\nG A"
+ */
+export function abcDeNegras(notas: readonly number[], armadura: string): string {
+  const cuerpo = notas.map((n, i) => letraAbc(n) + ((i + 1) % 4 === 0 && i < notas.length - 1 ? " |" : "")).join(" ");
+  return `X:1\nM:4/4\nL:1/4\nK:${armadura}\n${cuerpo || "x"}${notas.length && notas.length % 4 === 0 ? " |]" : ""}`;
+}
+
+// ─── Intervalos ──────────────────────────────────────────────────────────────────────
+
+/** Semitonos de cada intervalo (m menor, M mayor, J justa, A aumentada). */
+export const SEMITONOS_INTERVALO: Record<string, number> = {
+  "2m": 1, "2M": 2, "3m": 3, "3M": 4, "4J": 5, "4A": 6, "5J": 7, "6m": 8, "6M": 9, "7m": 10, "7M": 11, "8J": 12,
+};
+
+/** Nombre de cada intervalo en palabras. */
+export const NOMBRE_INTERVALO: Record<string, string> = {
+  "2m": "2ª menor", "2M": "2ª mayor", "3m": "3ª menor", "3M": "3ª mayor", "4J": "4ª justa", "4A": "4ª aumentada",
+  "5J": "5ª justa", "6m": "6ª menor", "6M": "6ª mayor", "7m": "7ª menor", "7M": "7ª mayor", "8J": "8ª justa",
+};
+
+/**
+ * Canciones que empiezan subiendo ese intervalo: una ayuda clásica para reconocerlo.
+ * Solo las que se citan siempre y no tienen discusión.
+ */
+export const CANCION_INTERVALO: Record<string, string> = {
+  "2m": "Tiburón (la película)",
+  "2M": "Cumpleaños feliz («fe-liz»)",
+  "3m": "Smoke on the Water (el riff)",
+  "3M": "When the Saints Go Marching In",
+  "4J": "La marcha nupcial",
+  "4A": "Los Simpson",
+  "5J": "Star Wars",
+  "6M": "My Bonnie",
+  "8J": "Somewhere Over the Rainbow",
+};
+
+/**
+ * Una nota en ABC con su alteración escrita (sin armadura, `K:C`): Fa#4 = `^F`, Sib4 = `_B`.
+ *
+ * @example notaAbcExplicita(70) // → "_B"
+ */
+export function notaAbcExplicita(midi: number): string {
+  const pc = midi % 12;
+  if (SEMITONO_NATURAL.includes(pc)) return letraAbc(midi);
+  return (pc === 10 ? "_" : "^") + letraAbc(midi);
+}
+
+/** Un intervalo para reconocer de oído. */
+export interface Intervalo {
+  /** Clave del intervalo («5J»). */
+  intervalo: string;
+  /** Nota grave y aguda (MIDI). */
+  grave: number;
+  aguda: number;
+  /** Para sonar: las dos notas seguidas (en la dirección pedida) o a la vez. */
+  abc: string;
+}
+
+/**
+ * Intervalo al azar entre los pedidos. La nota de partida es natural y cae en un registro
+ * cómodo para oír (entre La3 y La5).
+ *
+ * @param r Azar.
+ * @param intervalos Claves posibles (`"2M"`, `"5J"`…).
+ * @param direccion Subiendo, bajando o las dos a la vez.
+ */
+export function intervaloAleatorio(r: Azar, intervalos: readonly string[], direccion: "sube" | "baja" | "junto"): Intervalo {
+  const intervalo = elegir(r, intervalos);
+  const semis = SEMITONOS_INTERVALO[intervalo];
+  const grave = elegir(r, notasNaturales(57, 81 - semis));
+  return { intervalo, grave, aguda: grave + semis, abc: abcDeIntervalo(grave, semis, direccion) };
+}
+
+/**
+ * Un intervalo en ABC (blancas), para hacerlo sonar.
+ *
+ * @param grave Nota grave (MIDI).
+ * @param semitonos Distancia.
+ * @param direccion Subiendo, bajando o a la vez.
+ * @example abcDeIntervalo(60, 7, "sube") // → "X:1\nM:none\nL:1/2\nK:C\nC G|]"
+ */
+export function abcDeIntervalo(grave: number, semitonos: number, direccion: "sube" | "baja" | "junto"): string {
+  let [a, b] = [notaAbcExplicita(grave), notaAbcExplicita(grave + semitonos)];
+  // En ABC una alteración vale para todo el compás: en «^c c» la segunda también sería Do#.
+  // Si las dos notas comparten letra y octava, la natural lleva becuadro (=).
+  const letra = (n: string) => n.replace(/^[_^=]+/, "");
+  if (letra(a) === letra(b)) [a, b] = [a.startsWith("^") || a.startsWith("_") ? a : `=${a}`, b.startsWith("^") || b.startsWith("_") ? b : `=${b}`];
+  const notas = direccion === "junto" ? `[${a}${b}]2` : direccion === "baja" ? `${b} ${a}` : `${a} ${b}`;
+  return `X:1\nM:none\nL:1/2\nK:C\n${notas}|]`;
 }

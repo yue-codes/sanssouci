@@ -88,9 +88,9 @@ export type TipoHerramienta = Herramienta["tipo"];
 
 /**
  * Herramientas ya construidas: solo de estas enseña botón la misión. Crece con cada paso
- * de la fase 9 (9a: metrónomo; 9c: afinador; 9d: grabadora; 9e: lectura y primera vista).
+ * de la fase 9 (9a: metrónomo; 9c: afinador; 9d: grabadora; 9e: lectura y primera vista; 9f: intervalos y dictado).
  */
-export const HERRAMIENTAS_LISTAS: readonly TipoHerramienta[] = ["metronomo", "afinador", "grabadora", "lectura", "primera-vista"];
+export const HERRAMIENTAS_LISTAS: readonly TipoHerramienta[] = ["metronomo", "afinador", "grabadora", "lectura", "primera-vista", "intervalos", "dictado"];
 
 /** Nombre de cada herramienta, para botones y títulos. */
 export const NOMBRE_HERRAMIENTA: Record<TipoHerramienta, string> = {
@@ -124,6 +124,10 @@ export function detalleHerramienta(h: Herramienta): string {
         .join(" · ");
     case "lectura":
       return [`${h.cantidad} notas, ${h.desde}–${h.hasta}`, h.segundos ? `< ${h.segundos} s` : undefined].filter(Boolean).join(" · ");
+    case "intervalos":
+      return [h.intervalos.join(" "), { sube: "subiendo", baja: "bajando", junto: "a la vez" }[h.direccion ?? "sube"]].join(" · ");
+    case "dictado":
+      return `${h.compases} ${h.compases === 1 ? "compás" : "compases"}`;
     case "primera-vista":
       return [`${h.compases} compases`, h.compas, h.tempo ? `♩ = ${h.tempo}` : undefined].filter(Boolean).join(" · ");
     case "afinador":

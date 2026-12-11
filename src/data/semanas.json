@@ -544,7 +544,11 @@
           {
             "tipo": "oido",
             "minutos": 15,
-            "actividad": "Dictado de 4 compases (dos escuchas) e intervalos, incluidas 6as y 7as."
+            "actividad": "Dictado de 4 compases (dos escuchas) e intervalos, incluidas 6as y 7as.",
+            "herramienta": {
+              "tipo": "dictado",
+              "compases": 4
+            }
           },
           {
             "tipo": "repertorio",
