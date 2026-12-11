@@ -3,7 +3,8 @@
  * Página /jefes/[id]: un jefe como pantalla de combate.
  * Arriba, el enemigo (`CabeceraJefe`, con su barra de vida). Debajo, la arena:
  * el video de referencia y las condiciones de victoria como golpes (`CombateJefe`);
- * después, las llaves de su puerta y las demás versiones de la canción.
+ * después, las llaves de su puerta, la versión del plan y la revancha (`VersionesJefe`)
+ * y las demás versiones de la canción.
  * La página es estática (la portada con su imagen se optimiza al compilar). La arena
  * y las llaves son una Server Island (`ArenaConProgreso`, `server:defer`) con tu
  * progreso, que lo comparte con las islas de la portada (`jefes/combate.ts`).
@@ -15,6 +16,7 @@ import NavegacionVecinos from "@/components/ui/NavegacionVecinos.astro";
 import CabeceraJefe from "@/components/jefes/CabeceraJefe.astro";
 import ArenaConProgreso from "@/components/jefes/ArenaConProgreso.astro";
 import ListaVersiones from "@/components/canciones/ListaVersiones.astro";
+import VersionesJefe from "@/components/jefes/VersionesJefe.astro";
 import { cargarContenido } from "@/lib/contenido";
 import { diaDelJefe, jefesEnOrden } from "@/lib/jefes";
 
@@ -61,6 +63,9 @@ const vecino = (x?: (typeof jefes)[number]) =>
         <div class="h-80 animate-pulse rounded-md border border-peligro/30 bg-superficie" aria-hidden="true"></div>
       </div>
     </ArenaConProgreso>
+
+    <!-- ============ VERSIÓN DEL PLAN Y REVANCHA ============ -->
+    <VersionesJefe jefe={jefe} c={c} />
 
     <!-- ============ OTRAS VERSIONES ============ -->
     {otrasVersiones.length > 0 && (

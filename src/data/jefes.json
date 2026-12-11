@@ -31,8 +31,9 @@
     "condicionVictoria": {
       "tempo": "♩ = 72 con metrónomo",
       "criterios": [
-        "Estrofa y estribillo completos.",
+        "Versión del plan: Mi menor, compases 1–17 (estrofa y estribillo).",
         "Sonido sin cortes y respiraciones en los sitios marcados.",
+        "Picado claro en las notas repetidas.",
         "2 tomas seguidas sin errores graves."
       ],
       "grabacion": true
@@ -40,7 +41,42 @@
     "requiere": [
       "logro-registro-grave",
       "logro-primeras-notas"
-    ]
+    ],
+    "arreglo": {
+      "tonalidad": "Mi menor",
+      "transporte": -8,
+      "compases": "1–17 (estrofa y estribillo)",
+      "rango": {
+        "desde": "Re4",
+        "hasta": "Mi5"
+      },
+      "notas": [
+        "Re4",
+        "Mi4",
+        "Fa#4",
+        "Sol4",
+        "La4",
+        "Si4",
+        "Do5",
+        "Re5",
+        "Mi5"
+      ],
+      "nota": "Lo transportas tú en MuseScore el día 34 (8 semitonos abajo, de Do menor a Mi menor). Las notas son las de Mi menor natural; si tu partitura tiene alguna alteración más (por ejemplo Re#), apréndela aparte esa semana."
+    },
+    "revancha": {
+      "descripcion": "La versión original de The Longest Johns en Do menor, completa y a su tempo.",
+      "tempo": "♩ = 96 con metrónomo",
+      "criterios": [
+        "Partitura original en Do menor, completa.",
+        "Mi♭6 limpio y afinado.",
+        "2 tomas seguidas sin errores graves, en video."
+      ],
+      "requiere": [
+        "logro-tercera-octava-sol",
+        "logro-picado-simple"
+      ],
+      "zona": "nivel-4"
+    }
   },
   {
     "id": "jefe-2",
@@ -52,8 +88,8 @@
     "condicionVictoria": {
       "tempo": "♩ = 66 con metrónomo (o con la pista, si llegas a su tempo)",
       "criterios": [
-        "Pieza completa, de principio a fin.",
-        "Sonido limpio en las dos octavas que usa.",
+        "Versión del plan: Do mayor, compases 1–33, sin trinos (se toca la nota escrita).",
+        "Sonido cantado y limpio de Sol4 a La5.",
         "Respiraciones planeadas, sin quedarte sin aire.",
         "2 tomas seguidas sin errores graves."
       ],
@@ -63,7 +99,43 @@
       "logro-segunda-octava",
       "logro-escala-sol-mayor",
       "logro-legato"
-    ]
+    ],
+    "arreglo": {
+      "tonalidad": "Do mayor",
+      "transporte": 7,
+      "compases": "1–33 (la melodía completa, en su octava grave)",
+      "rango": {
+        "desde": "Sol4",
+        "hasta": "La5"
+      },
+      "notas": [
+        "Sol4",
+        "La4",
+        "Si4",
+        "Do5",
+        "Re5",
+        "Mi5",
+        "Fa5",
+        "Sol5",
+        "La5"
+      ],
+      "nota": "Lo transportas tú en MuseScore el día 64 (una quinta arriba, de Fa a Do mayor). Los trinos se quitan: se toca la nota escrita. Si aparece una alteración que no está en la lista, apréndela aparte primero."
+    },
+    "revancha": {
+      "descripcion": "La versión original de Joe Hisaishi en Fa mayor, completa (las dos octavas) y con trinos.",
+      "tempo": "♩ = 66 o con la pista",
+      "criterios": [
+        "Partitura original en Fa mayor, completa.",
+        "Do4 grave y Do6–Re6 agudos con sonido.",
+        "Trinos parejos donde están escritos.",
+        "2 tomas seguidas sin errores graves, en video."
+      ],
+      "requiere": [
+        "logro-trinos",
+        "logro-tercera-octava-sol"
+      ],
+      "zona": "nivel-4"
+    }
   },
   {
     "id": "jefe-3",

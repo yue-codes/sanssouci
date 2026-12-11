@@ -140,3 +140,142 @@ Q:1/4=80
 K:G
 D3/4 D/4 | E D G | F2 D3/4 D/4 | E D A | G2 D3/4 D/4 | d B G | F E c3/4 c/4 | B G A | G2 |]
 ```
+
+<a id="estrellita"></a>
+
+## Estrellita (Ah, vous dirai-je, maman)
+
+*Francia, s. XVIII (Mozart le escribió 12 variaciones)* · desde el día 38 · Sol mayor, 4/4 · Sol4–Mi5
+
+Tu primer Mi5: el salto Re5–Mi5 del compás 2 se hace con la misma posición de labios; si el Mi5 sale grave, más velocidad de aire, no más fuerza. Rango Sol4–Mi5.
+
+```abc
+X:1
+T:Estrellita
+M:4/4
+L:1/4
+Q:1/4=72
+K:G
+G G d d | e e d2 | c c B B | A A G2 |
+d d c c | B B A2 | d d c c | B B A2 |
+G G d d | e e d2 | c c B B | A A G2 |]
+```
+
+<a id="drunken-sailor"></a>
+
+## Drunken Sailor
+
+*Canción marinera tradicional (s. XIX)* · desde el día 43 · Mi dórico, 4/4 · Re4–Mi5
+
+El ensayo de Wellerman: canción marinera, Mi menor (modo dórico, con Do#) y casi las mismas notas (Re4–Mi5). Las notas repetidas son para el picado: «tu-tu-tu» con la lengua suelta y el aire sin cortarse.
+
+```abc
+X:1
+T:Drunken Sailor
+M:4/4
+L:1/8
+Q:1/4=96
+K:Edor
+B2 BB B2 BB | B2 E2 G2 B2 | A2 AA A2 AA | A2 D2 F2 A2 |
+B2 BB B2 BB | B2 c2 d2 e2 | d2 B2 A2 F2 | E4 E4 |
+B4 B4 | B2 E2 G2 B2 | A4 A4 | A2 D2 F2 A2 |
+B4 B4 | B2 c2 d2 e2 | d2 B2 A2 F2 | E4 E4 |]
+```
+
+<a id="la-manana"></a>
+
+## La mañana (Peer Gynt)
+
+*Edvard Grieg, 1875 (en la orquesta, un solo de flauta)* · desde el día 43 · Sol mayor, 6/8 · Sol4–Mi5
+
+Arreglo simplificado del tema, transportado a Sol mayor (Sol4–Mi5). Es música de amanecer: sonido redondo y sin prisa, cada frase en un solo aire. En 6/8 se cuentan dos pulsos por compás.
+
+```abc
+X:1
+T:La mañana
+M:6/8
+L:1/8
+Q:3/8=48
+K:G
+d2B A2G | A2B d2B | A2G ABA | B2A B3 |
+d2B A2G | A2B d2B | d2B e2B | e2d B2A | G6 |]
+```
+
+<a id="cancion-de-cuna-brahms"></a>
+
+## Canción de cuna (Wiegenlied)
+
+*Johannes Brahms, 1868* · desde el día 50 · Sol mayor, 3/4 · Sol4–Sol5
+
+Tu primera pieza con Fa#5 y Sol5, y con saltos de octava (Sol4–Sol5 en la segunda mitad): el ejercicio de esta semana hecho canción. Muy ligada y suave.
+
+```abc
+X:1
+T:Canción de cuna
+M:3/4
+L:1/8
+Q:1/4=60
+K:G
+BB | d4 BB | d4 Bd | g2 f3 e | e2 d2 AB | c2 A2 AB | c4 Ac | fe d2 f2 | g4 GG |
+g4 ec | d4 BG | c2 d2 e2 | d4 GG | g4 ec | d4 BG | c2 B2 A2 | G4 |]
+```
+
+<a id="canon-pachelbel"></a>
+
+## Canon (tema)
+
+*Johann Pachelbel, hacia 1690* · desde el día 64 · Re mayor, 4/4 · Re4–Fa#5
+
+Arreglo del tema y de la primera variación en negras, en Re mayor (Re4–Fa#5). Las blancas son para el sonido; las negras, para ligar sin que se note el cambio de dedos.
+
+```abc
+X:1
+T:Canon
+M:4/4
+L:1/4
+Q:1/4=60
+K:D
+f2 e2 | d2 c2 | B2 A2 | B2 c2 |
+d2 c2 | B2 A2 | G2 F2 | G2 E2 |
+D F A G | F D F E | D B G A | G B A G |
+F D E c | d4 |]
+```
+
+<a id="gymnopedie-1"></a>
+
+## Gymnopédie nº 1 (melodía)
+
+*Erik Satie, 1888* · desde el día 71 · Re mayor, 3/4 · Fa#4–La5
+
+Melodía simplificada, en Re mayor (Fa#4–La5). Lenta y en 3/4, como Always With Me: el ensayo de las notas largas que cruzan el compás sin perder sonido.
+
+```abc
+X:1
+T:Gymnopédie nº 1
+M:3/4
+L:1/4
+Q:1/4=66
+K:D
+z f a | g f c | B c d | A3 | F3- | F3 |
+z f a | g f c | B c d | A3 | c3- | c3 | e3- | e3 | d3- | d3 |]
+```
+
+<a id="sakura"></a>
+
+## Sakura Sakura
+
+*Japón, canción tradicional (periodo Edo)* · desde el día 78 · Re menor, 4/4 · Mi4–Fa5
+
+Escala japonesa (Re, Mi, Fa, La, Si♭): suena distinta aunque son notas que ya tienes. Transportada a Re (Mi4–Fa5). Toca muy ligado y deja que cada nota larga se apague sola al final de la frase.
+
+```abc
+X:1
+T:Sakura Sakura
+M:4/4
+L:1/4
+Q:1/4=60
+K:Dm
+d d e2 | d d e2 | d e f e | d e/d/ B2 |
+A F A B | A A/F/ E2 | d e f e | d e/d/ B2 |
+A F A B | A A/F/ E2 | d d e2 | d d e2 | A B e/d/ B | A4 |]
+```

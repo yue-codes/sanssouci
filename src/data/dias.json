@@ -1231,28 +1231,52 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 26,
-    "titulo": "Do, Fa y Mi",
-    "objetivo": "Ampliar las notas.",
+    "titulo": "Wellerman, primera frase",
+    "objetivo": "Empezar tu jefe en Mi menor con lo que ya tienes: Re4–Re5.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas Si-La-Sol."
+        "minutos": 8,
+        "actividad": "CRESCENDO Y DIMINUENDO en Sol4, La4 y Si4: de piano a mezzoforte y de vuelta, 6 s por nota, con el afinador a la vista para que la nota no suba al crecer.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
-        "tipo": "sonido",
-        "minutos": 15,
-        "actividad": "Notas nuevas: Do5, Fa4 y Mi4. 4 s cada una."
-      },
-      {
-        "tipo": "estudios",
-        "minutos": 12,
-        "actividad": "Escalitas Sol-Fa-Mi y Do-Si-La-Sol."
+        "tipo": "tecnica",
+        "minutos": 8,
+        "actividad": "Picado «tu» en Mi menor natural de Mi4 a Re5 (el Mi5 llega el día 38), negras a 60, luego corcheas a 50. La lengua suelta, el aire no se corta.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4",
+          "subdivision": 2
+        }
       },
       {
         "tipo": "repertorio",
+        "minutos": 14,
+        "actividad": "Wellerman (Mi menor), compases 1–4. Método: CANTAR ANTES DE TOCAR (con el nombre de las notas) → DEDOS SIN AIRE → TROZOS de 2 compases a ♩ = 50. Meta: los 4 compases seguidos, 3 veces limpias.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 10,
+        "actividad": "Teoría de tu jefe: Mi menor es la relativa de Sol mayor (misma armadura, 1 sostenido). Escribe en el cuaderno la escala de Mi menor natural y señala los intervalos entre nota y nota (tono o semitono)."
+      },
+      {
+        "tipo": "oido",
         "minutos": 8,
-        "actividad": "Wellerman: digita la frase 1 al aire y luego tócala despacio."
+        "actividad": "Dictado de 2 compases: canta lo que oigas y escríbelo; sin flauta.",
+        "herramienta": {
+          "tipo": "dictado",
+          "compases": 2
+        }
       }
     ],
     "logrosPosibles": [],
@@ -1264,28 +1288,51 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 27,
-    "titulo": "Re grave",
-    "objetivo": "Bajar hasta Re4 sin forzar.",
+    "titulo": "Crecer sin desafinar",
+    "objetivo": "Notas largas que crecen sin subir de afinación y Wellerman compás a compás.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas descendiendo de Si4 a Mi4."
+        "minutos": 8,
+        "actividad": "NOTAS LARGAS DESCENDENTES (Trevor Wye): de Si4 bajando por semitonos hasta Re4, 4 s cada una, buscando el mismo color en todas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "sonido",
-        "minutos": 15,
-        "actividad": "Re4: labios relajados, aire más lento y dirigido un poco más abajo."
+        "minutos": 7,
+        "actividad": "Crescendo y diminuendo en Re4, Mi4 y Fa#4: el grave se cae de afinación al hacerlo piano; compénsalo con el aire, no con el labio.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
         "minutos": 15,
-        "actividad": "Wellerman, frase 1 a ♩ = 50."
+        "actividad": "Wellerman (Mi menor), compases 5–8 y unir con 1–4. Método: REGLA DE 3 desde ♩ = 50 (3 tomas limpias seguidas → +4; un error → −4). Anota a qué tempo llegaste.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "lectura",
+        "minutos": 10,
+        "actividad": "LECTURA TOCANDO: 4 compases nuevos a primera vista en la flauta con Re4–Re5, sin pararte aunque falles.",
+        "herramienta": {
+          "tipo": "primera-vista",
+          "compases": 4,
+          "tempo": 50
+        }
+      },
+      {
+        "tipo": "repaso",
         "minutos": 5,
-        "actividad": "Lectura de la frase 2."
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": [],
@@ -1297,28 +1344,57 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 28,
-    "titulo": "Fa sostenido",
-    "objetivo": "Completar el registro grave útil.",
+    "titulo": "Mi5: el primer salto de octava",
+    "objetivo": "Tu primera nota de la segunda octava, con la misma digitación que Mi4.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas de Re4 a Si4."
+        "minutos": 5,
+        "actividad": "CRESCENDO Y DIMINUENDO en Sol4, La4 y Si4: de piano a mezzoforte y de vuelta, 6 s por nota, con el afinador a la vista para que la nota no suba al crecer.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "sonido",
         "minutos": 10,
-        "actividad": "Fa#4 y escala de Sol mayor grave (Sol4–Do5) lenta."
+        "actividad": "MI5: digita Mi4, tócalo y, sin cambiar los dedos, sube a Mi5 con más velocidad de aire y el labio un poco más adelante. 5 intentos de 4 s. Si sale Mi4 otra vez, no soples más fuerte: haz la abertura de los labios más pequeña.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Wellerman, frases 1 y 2 a 50."
+        "minutos": 9,
+        "actividad": "Estrellita (pieza de la semana). Método: CANTAR ANTES DE TOCAR → TROZOS de 2 compases a ♩ = 60. El Mi5 del compás 2 llega desde Re5: piensa la nota antes de tocarla.",
+        "melodia": "estrellita",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 6,
+        "actividad": "Wellerman (Mi menor), compases 1–8 a la velocidad de ayer. Si un compás falla dos veces, aíslalo (TROZOS) y vuelve.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 54,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "repaso",
         "minutos": 5,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
+      },
+      {
+        "tipo": "guitarra",
+        "minutos": 12,
+        "actividad": "TRANSCRIPCIÓN EN CURSO: elige del catálogo la melodía que vas a sacar de oído este mes y transcribe sus primeros 4 compases con la guitarra."
       }
     ],
     "logrosPosibles": [],
@@ -1340,23 +1416,68 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 29,
-    "titulo": "Trevor Wye descendente",
-    "objetivo": "Calidad de sonido en el grave.",
+    "titulo": "Estrellita y el estribillo",
+    "objetivo": "Afianzar el Mi5 y leer el estribillo de tu jefe.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 15,
-        "actividad": "Trevor Wye (Tono): notas largas descendiendo por semitonos desde Si4 hasta Re4."
+        "minutos": 8,
+        "actividad": "NOTAS LARGAS DESCENDENTES (Trevor Wye): de Si4 bajando por semitonos hasta Re4, 4 s cada una, buscando el mismo color en todas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
+      },
+      {
+        "tipo": "escalas",
+        "minutos": 6,
+        "actividad": "Sol mayor de Sol4 a Mi5 (todavía sin Fa#5) en negras con «tu» a 60, subiendo y bajando.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Wellerman, frase 2 y unir con la 1."
+        "minutos": 8,
+        "actividad": "Estrellita. Método: REGLA DE 3 desde ♩ = 60. Meta: entera a ♩ = 72.",
+        "melodia": "estrellita",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
-        "tipo": "lectura",
-        "minutos": 10,
-        "actividad": "Lee el estribillo de Wellerman."
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "DEDOS SIN AIRE: lee el estribillo de Wellerman (Mi menor) (compases 9–17) cantando con el nombre de las notas mientras lo digitas, sin soplar."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Wellerman (Mi menor), estribillo: tócalo a ♩ = 50, trozo a trozo.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 12,
+        "actividad": "Teoría de la pieza: Estrellita está en Sol mayor. Busca en ella una 5ª justa (Sol–Re) y una 6ª mayor (Sol–Mi) y cántalas antes de tocarlas; luego entrena 5ª y 6ª en el test de intervalos.",
+        "herramienta": {
+          "tipo": "intervalos",
+          "intervalos": [
+            "3M",
+            "4J",
+            "5J",
+            "6M"
+          ],
+          "direccion": "sube"
+        }
       }
     ],
     "logrosPosibles": [],
@@ -1368,23 +1489,74 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 30,
-    "titulo": "Repaso: registro grave",
-    "objetivo": "Re4 a Do5 limpio.",
+    "titulo": "Repaso: tu primera semana con Mi5",
+    "objetivo": "Medir la semana: notas graves, Estrellita y la estrofa de Wellerman.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 5,
+        "actividad": "CRESCENDO Y DIMINUENDO en Sol4, La4 y Si4: de piano a mezzoforte y de vuelta, 6 s por nota, con el afinador a la vista para que la nota no suba al crecer.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "sonido",
-        "minutos": 10,
-        "actividad": "Prueba del logro: notas largas de 6 s de Re4 a Do5."
+        "minutos": 8,
+        "actividad": "Prueba del logro «Registro grave» (si no lo tienes): notas largas de 6 s de Re4 a Do5 sin que el sonido se rompa. Y «Afinado»: Sol4, La4 y Si4 dentro de ±20 cents.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "notas-largas",
+          "segundos": 6,
+          "tolerancia": 20,
+          "logro": "logro-registro-grave"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 25,
-        "actividad": "Wellerman, estrofa completa a 60."
+        "minutos": 6,
+        "actividad": "Estrellita entera a tu mejor tempo, sin pararte.",
+        "melodia": "estrellita",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 6,
+        "actividad": "Wellerman (Mi menor), compases 1–8 a ♩ = 60 con picado limpio en las notas repetidas.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "grabacion",
+        "minutos": 5,
+        "actividad": "TOMA DEL DÍA: graba 1 min (la estrofa de Wellerman). Escúchala mañana antes de tocar.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Toma: Wellerman, estrofa"
+        }
+      },
+      {
+        "tipo": "oido",
+        "minutos": 7,
+        "actividad": "Dictado de 2 compases.",
+        "herramienta": {
+          "tipo": "dictado",
+          "compases": 2
+        }
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 8,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": [
@@ -1409,33 +1581,52 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 31,
-    "titulo": "Re medio y Re mayor",
-    "objetivo": "Re5 y la escala de Re mayor grave.",
+    "titulo": "Fa#5 y una canción marinera",
+    "objetivo": "Fa#5 con la digitación de Fa#4 y tu ensayo de Wellerman.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas de Re4 a Do5."
+        "minutos": 8,
+        "actividad": "AFINADOR CIEGO: Sol4, La4, Si4, Re5 y Mi5, 4 s cada una sin mirar; di «alto», «bajo» o «bien» y luego compruébalo. Anota en qué notas te equivocas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "ciego"
+        }
       },
       {
-        "tipo": "escalas",
-        "minutos": 12,
-        "actividad": "Do#5 y Re5; escala de Re mayor (Re4–Re5) muy lenta."
+        "tipo": "sonido",
+        "minutos": 8,
+        "actividad": "FA#5: digita Fa#4 y sube la octava como el Mi5. Alterna Mi5–Fa#5 lento (4 negras por nota) hasta que los dos salgan sin cambiar el labio.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 15,
-        "actividad": "Wellerman: estribillo."
+        "minutos": 10,
+        "actividad": "Drunken Sailor (pieza de la semana). Método: CANTAR ANTES DE TOCAR → TROZOS. Las notas repetidas, con «tu» suelto. Meta: estrofa a ♩ = 80.",
+        "melodia": "drunken-sailor",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 80,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 9,
+        "actividad": "Wellerman (Mi menor), estribillo, compases 9–12. TROZOS de 2 compases a ♩ = 50; el Mi5 lo preparas cantándolo antes.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "oido",
-        "minutos": 5,
-        "actividad": "De oído en la flauta: busca, sin partitura, la frase inicial de una melodía que sepas cantar (por ejemplo, «Las mañanitas»)."
-      },
-      {
-        "tipo": "repaso",
-        "minutos": 3,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "minutos": 10,
+        "actividad": "Escucha Drunken Sailor y Wellerman (versiones del catálogo): ¿en qué se parecen el ritmo y el modo? Canta el principio de cada una y búscalo en la flauta sin partitura."
       }
     ],
     "logrosPosibles": [],
@@ -1447,28 +1638,64 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 32,
-    "titulo": "Wellerman completa",
-    "objetivo": "Tocarla entera, despacio.",
+    "titulo": "Sol5 y la estrofa a tempo",
+    "objetivo": "Completar la octava de Sol mayor y llevar la estrofa de Wellerman hacia ♩ = 66.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "NOTAS LARGAS DESCENDENTES (Trevor Wye): de Si4 bajando por semitonos hasta Re4, 4 s cada una, buscando el mismo color en todas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
+      },
+      {
+        "tipo": "sonido",
+        "minutos": 8,
+        "actividad": "SOL5: desde Sol4, igual que el Mi5 y el Fa#5. Luego Mi5–Fa#5–Sol5 y de vuelta, ligado, en blancas a 60.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
+      },
+      {
+        "tipo": "escalas",
+        "minutos": 7,
+        "actividad": "Sol mayor de Sol4 a Sol5, en blancas ligadas a 60. Es tu primera escala de una octava entera en la segunda octava.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 25,
-        "actividad": "Wellerman completa a 60."
+        "minutos": 12,
+        "actividad": "Wellerman (Mi menor), compases 1–8. Método: REGLA DE 3 desde ♩ = 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "lectura",
         "minutos": 10,
-        "actividad": "Sadness and Sorrow: lee la partitura."
+        "actividad": "LECTURA TOCANDO: 4 compases nuevos con Re4–Sol5, sin pararte.",
+        "herramienta": {
+          "tipo": "primera-vista",
+          "compases": 4,
+          "tempo": 56
+        }
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
-    "logrosPosibles": [
-      "logro-primera-pieza"
-    ]
+    "logrosPosibles": []
   },
   {
     "id": "dia-45",
@@ -1476,23 +1703,48 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 33,
-    "titulo": "La lengua: 'tu'",
-    "objetivo": "Picado simple.",
+    "titulo": "La mañana de Grieg",
+    "objetivo": "Una melodía de amanecer para el sonido y el estribillo de tu jefe entero.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
-      },
-      {
-        "tipo": "tecnica",
-        "minutos": 15,
-        "actividad": "Picado simple 'tu' en notas largas y negras a 60."
+        "minutos": 8,
+        "actividad": "AFINADOR CIEGO: Sol4, La4, Si4, Re5 y Mi5, 4 s cada una sin mirar; di «alto», «bajo» o «bien» y luego compruébalo. Anota en qué notas te equivocas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "ciego"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Wellerman con picado limpio."
+        "minutos": 12,
+        "actividad": "La mañana (Peer Gynt). Método: CANTAR ANTES DE TOCAR y DESDE EL FINAL (primero los compases 7–9, luego 5–9…). En 6/8 piensa dos pulsos por compás.",
+        "melodia": "la-manana",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 48,
+          "compas": "2/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 12,
+        "actividad": "Wellerman (Mi menor), estribillo completo (compases 9–17) a ♩ = 50, trozo a trozo y luego seguido.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 10,
+        "actividad": "Teoría de la pieza: el 6/8. Palmea La mañana contando «1-2-3, 4-5-6» y compárala con el 3/4 de Cumpleaños feliz: los dos tienen 6 corcheas por compás, pero se agrupan distinto."
+      },
+      {
+        "tipo": "escucha",
+        "minutos": 6,
+        "actividad": "Escucha La mañana con orquesta: el tema lo empieza la flauta. Fíjate en cómo respira entre frases."
       }
     ],
     "logrosPosibles": []
@@ -1513,28 +1765,67 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 34,
-    "titulo": "Picado en la melodía",
-    "objetivo": "Llevar el picado simple a Wellerman sin perder el sonido.",
+    "titulo": "Wellerman entera, lenta",
+    "objetivo": "Unir estrofa y estribillo de tu jefe por primera vez.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "AFINAR CON EL AIRE: en La4 y Re5, baja y sube la afinación solo girando el ángulo del aire (más hacia dentro = más bajo), sin mover los dedos ni forzar el labio.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "tecnica",
-        "minutos": 15,
-        "actividad": "Picado simple 'tu' en Re-Mi-Fa#-Sol: 4 negras por nota a 60, luego corcheas a 50. La lengua toca detrás de los dientes; el aire no se corta."
+        "minutos": 7,
+        "actividad": "Picado «tu» en Re mayor, Re4–Re5, corcheas a 60. Si la lengua se atasca, vuelve a negras.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4",
+          "subdivision": 2
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Wellerman frase a frase con picado limpio, a 60. Si una frase se ensucia, tócala ligada y luego vuelve a picarla."
+        "minutos": 12,
+        "actividad": "Wellerman (Mi menor) completa (compases 1–17) a ♩ = 50, sin pararte aunque falles: es la primera pasada entera. Marca con lápiz los compases que se caen.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
       },
       {
-        "tipo": "repaso",
-        "minutos": 3,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Drunken Sailor: el estribillo. REGLA DE 3 desde ♩ = 80.",
+        "melodia": "drunken-sailor",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 80,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "oido",
+        "minutos": 10,
+        "actividad": "Test de intervalos: 2ªs, 3ªs, 5ªs y 8ªs. Si sacas 8 de 10, «Oído afinado» es tuyo.",
+        "herramienta": {
+          "tipo": "intervalos",
+          "intervalos": [
+            "2m",
+            "2M",
+            "3m",
+            "3M",
+            "5J",
+            "8J"
+          ],
+          "direccion": "sube",
+          "logro": "logro-oido-intervalos"
+        }
       }
     ],
     "logrosPosibles": []
@@ -1545,26 +1836,66 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 35,
-    "titulo": "Subir el tempo",
-    "objetivo": "Wellerman a 66.",
+    "titulo": "Repaso: primera pieza completa",
+    "objetivo": "Comprobar la semana y tocar Wellerman entera sin pararte.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas + picado."
+        "minutos": 8,
+        "actividad": "AFINADOR CIEGO: Sol4, La4, Si4, Re5 y Mi5, 4 s cada una sin mirar; di «alto», «bajo» o «bien» y luego compruébalo. Anota en qué notas te equivocas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "ciego"
+        }
+      },
+      {
+        "tipo": "escalas",
+        "minutos": 8,
+        "actividad": "Prueba del logro «Re mayor»: Re4–Re5 en negras a 60, subiendo y bajando, sonido limpio.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Wellerman a 66."
+        "minutos": 12,
+        "actividad": "Wellerman (Mi menor) completa a ♩ = 56. Si sale de principio a fin sin pararte, es tu logro «Primera pieza» (si aún no lo tienes).",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 56,
+          "compas": "4/4"
+        }
       },
       {
-        "tipo": "repertorio",
-        "minutos": 15,
-        "actividad": "Sadness and Sorrow, frase 1."
+        "tipo": "grabacion",
+        "minutos": 6,
+        "actividad": "TOMA DEL DÍA: graba Wellerman completa y compárala mañana con la toma del día 41.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Toma: Wellerman completa",
+          "compararCon": 41
+        }
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 6,
+        "actividad": "DEDOS SIN AIRE: canta La mañana digitándola, sin soplar; descansa el labio para mañana.",
+        "melodia": "la-manana"
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 6,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana. Si vas a tomar una clase suelta este mes, esta semana es buen momento: lleva el video de postura, la toma de hoy y 3 preguntas."
       }
     ],
-    "logrosPosibles": []
+    "logrosPosibles": [
+      "logro-escala-re-mayor",
+      "logro-primera-pieza",
+      "logro-oido-intervalos"
+    ]
   },
   {
     "id": "dia-49",
@@ -1582,23 +1913,48 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 36,
-    "titulo": "Escucharte",
-    "objetivo": "Grabar y escuchar con oído crítico.",
+    "titulo": "Octavas y canción de cuna",
+    "objetivo": "Saltos de octava limpios y una pieza que los usa.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
-      },
-      {
-        "tipo": "grabacion",
-        "minutos": 15,
-        "actividad": "Graba Wellerman en audio y escúchala: anota 3 cosas a mejorar."
+        "minutos": 8,
+        "actividad": "SALTOS DE OCTAVA: Re4→Re5, Mi4→Mi5 y Sol4→Sol5 con la misma digitación. Más velocidad de aire y labio un poco más adelante; nunca más fuerza.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Trabaja esas 3 cosas."
+        "minutos": 12,
+        "actividad": "Canción de cuna de Brahms (pieza de la semana). Método: CANTAR ANTES DE TOCAR → TROZOS. Los saltos Sol4–Sol5 de la segunda mitad, primero aislados.",
+        "melodia": "cancion-de-cuna-brahms",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 54,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 12,
+        "actividad": "Wellerman (Mi menor): solo los compases que marcaste el día 47. Lento → ♩ = 60 con REGLA DE 3.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 56,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 8,
+        "actividad": "Teoría de la pieza: la canción de cuna está en 3/4 y empieza en anacrusa (antes del primer compás completo). Busca otra anacrusa en tus piezas."
+      },
+      {
+        "tipo": "guitarra",
+        "minutos": 10,
+        "actividad": "TRANSCRIPCIÓN EN CURSO: los compases 5–8 de tu melodía del mes, con la guitarra. Escríbelos en el cuaderno."
       }
     ],
     "logrosPosibles": []
@@ -1609,23 +1965,56 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 37,
-    "titulo": "Saltos de octava",
-    "objetivo": "Pasar al registro medio.",
+    "titulo": "La5: la cima del plan",
+    "objetivo": "La nota más aguda de los 90 días, con la digitación de La4.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "SALTOS DE OCTAVA: Re4→Re5, Mi4→Mi5 y Sol4→Sol5 con la misma digitación. Más velocidad de aire y labio un poco más adelante; nunca más fuerza.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "sonido",
-        "minutos": 15,
-        "actividad": "Saltos de octava: Re4→Re5 y Mi4→Mi5 con la misma digitación; más velocidad de aire, no más fuerza."
+        "minutos": 8,
+        "actividad": "LA5: desde La4, con el mismo truco de la octava. 5 intentos de 4 s y descansa entre uno y otro. Si te mareas, para.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Wellerman a 66."
+        "minutos": 12,
+        "actividad": "Wellerman (Mi menor) completa a ♩ = 60. Meta: 2 pasadas seguidas sin pararte.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "lectura",
+        "minutos": 10,
+        "actividad": "Lectura de notas contra reloj: 20 notas de Re4 a La5 (todas las que ya tocas).",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Re4",
+          "hasta": "La5",
+          "cantidad": 20
+        }
+      },
+      {
+        "tipo": "oido",
+        "minutos": 8,
+        "actividad": "Dictado de 2 compases con tus notas.",
+        "herramienta": {
+          "tipo": "dictado",
+          "compases": 2
+        }
       }
     ],
     "logrosPosibles": []
@@ -1636,28 +2025,59 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 38,
-    "titulo": "Mi, Fa# y Sol medios",
-    "objetivo": "Notas de la segunda octava.",
+    "titulo": "Wellerman hacia ♩ = 66",
+    "objetivo": "Subir el tempo de tu jefe sin perder el picado.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Saltos de octava."
+        "minutos": 8,
+        "actividad": "AFINAR CON EL AIRE: en La4 y Re5, baja y sube la afinación solo girando el ángulo del aire (más hacia dentro = más bajo), sin mover los dedos ni forzar el labio.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
-        "tipo": "sonido",
-        "minutos": 12,
-        "actividad": "Mi5, Fa#5 y Sol5 en notas largas."
+        "tipo": "tecnica",
+        "minutos": 5,
+        "actividad": "Picado «tu» en las notas repetidas del estribillo de Wellerman, aisladas: 4 corcheas por nota a 60, luego a 66.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4",
+          "subdivision": 2
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Wellerman: meta ♩ = 72."
+        "minutos": 14,
+        "actividad": "Wellerman (Mi menor) completa. Método: REGLA DE 3 desde ♩ = 60. Meta de la semana: ♩ = 66.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Canción de cuna: REGLA DE 3 desde ♩ = 54.",
+        "melodia": "cancion-de-cuna-brahms",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 54,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "escucha",
+        "minutos": 7,
+        "actividad": "Escucha a un flautista tocando una pieza lenta (Galway, Pahud o Rampal) y anota qué hace al final de cada frase."
       },
       {
         "tipo": "repaso",
-        "minutos": 3,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -1679,27 +2099,51 @@
     "tipo": "practica",
     "sesion": 39,
     "titulo": "Afinación consciente",
-    "objetivo": "Escuchar hacia dónde se va cada nota y corregirla con el aire, no con los labios apretados.",
+    "objetivo": "Notar hacia dónde se van tus notas agudas y corregirlas con el aire.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "AFINADOR CIEGO: Sol4, La4, Si4, Re5 y Mi5, 4 s cada una sin mirar; di «alto», «bajo» o «bien» y luego compruébalo. Anota en qué notas te equivocas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "ciego"
+        }
       },
       {
         "tipo": "sonido",
-        "minutos": 15,
-        "actividad": "Mi5, Fa#5 y Sol5: toca cada nota 4 s sin mirar el afinador y luego compruébalo. Si sube, abre un poco el labio y dirige el aire más abajo; si baja, al revés."
+        "minutos": 8,
+        "actividad": "Mi5, Fa#5, Sol5 y La5: cada una 4 s sin mirar el afinador y luego compruébalo. Si sube, dirige el aire un poco más hacia dentro; si baja, más hacia fuera. Anota qué notas tienden a irse en tu flauta.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "ciego"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Wellerman a 66, atento a la afinación de las notas largas de cada frase."
+        "minutos": 11,
+        "actividad": "Wellerman (Mi menor) a ♩ = 63, atento a la afinación de las notas largas de cada frase.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 63,
+          "compas": "4/4"
+        }
       },
       {
-        "tipo": "repaso",
-        "minutos": 3,
-        "actividad": "Cuaderno (sin soplar): anota qué notas tienden a irse altas o bajas en tu flauta."
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Canción de cuna entera, muy ligada.",
+        "melodia": "cancion-de-cuna-brahms",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 58,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 10,
+        "actividad": "Teoría: las escalas menores. Escribe Mi menor natural, armónica (Re#) y melódica (Do# y Re# al subir). ¿Cuál usa Drunken Sailor?"
       }
     ],
     "logrosPosibles": []
@@ -1710,26 +2154,68 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 40,
-    "titulo": "Escala de Sol mayor",
-    "objetivo": "La primera escala completa.",
+    "titulo": "Repaso: Sol mayor y la segunda octava",
+    "objetivo": "Pruebas de la semana y la toma de Wellerman.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas y saltos de octava."
+        "minutos": 8,
+        "actividad": "SALTOS DE OCTAVA: Re4→Re5, Mi4→Mi5 y Sol4→Sol5 con la misma digitación. Más velocidad de aire y labio un poco más adelante; nunca más fuerza.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "escalas",
-        "minutos": 15,
-        "actividad": "Sol mayor, Sol4–Sol5, en negras a 50."
+        "minutos": 8,
+        "actividad": "Prueba del logro «Sol mayor»: Sol4–Sol5 en negras a 60, subiendo y bajando, sonido limpio. Y de «Salto de octava»: Re4→Re5… La4→La5 limpios y Re5–La5 claras.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Wellerman."
+        "minutos": 12,
+        "actividad": "Wellerman (Mi menor) a ♩ = 66: 2 tomas seguidas.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "grabacion",
+        "minutos": 7,
+        "actividad": "TOMA DEL DÍA: Wellerman a ♩ = 66. Compárala con la del día 48: ¿qué mejoró?",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Toma: Wellerman a 66",
+          "compararCon": 48
+        }
+      },
+      {
+        "tipo": "oido",
+        "minutos": 6,
+        "actividad": "Dictado de 2 compases.",
+        "herramienta": {
+          "tipo": "dictado",
+          "compases": 2
+        }
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 6,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
-    "logrosPosibles": []
+    "logrosPosibles": [
+      "logro-escala-sol-mayor",
+      "logro-segunda-octava"
+    ]
   },
   {
     "id": "dia-56",
@@ -1748,22 +2234,53 @@
     "tipo": "practica",
     "sesion": 41,
     "titulo": "Ensayo general de Wellerman",
-    "objetivo": "Prepararte para el jefe 1.",
+    "objetivo": "Tocar tu jefe a su tempo como si fuera el día del combate.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "NOTAS LARGAS DESCENDENTES (Trevor Wye): de Si4 bajando por semitonos hasta Re4, 4 s cada una, buscando el mismo color en todas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 25,
-        "actividad": "Wellerman a 72: 2 tomas seguidas."
+        "minutos": 15,
+        "actividad": "Wellerman (Mi menor) a ♩ = 72: 2 tomas seguidas. Si no llegas, a ♩ = 68 y sube con REGLA DE 3.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 72,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "escalas",
+        "minutos": 4,
+        "actividad": "Sol mayor y Mi menor (Mi4–Mi5) en corcheas ligadas a 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4",
+          "subdivision": 2
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Repertorio vivo: Drunken Sailor y Estrellita, enteras.",
+        "melodia": "drunken-sailor",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 80,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "teoria",
         "minutos": 10,
-        "actividad": "Sol mayor a 55."
+        "actividad": "Marca en tu partitura de Wellerman dónde respiras (con una coma) y dónde no puedes respirar. Cántala respirando solo en esos sitios."
       }
     ],
     "logrosPosibles": []
@@ -1774,23 +2291,47 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 42,
-    "titulo": "Pulir respiraciones",
-    "objetivo": "Wellerman sin quedarte sin aire.",
+    "titulo": "Respiraciones y video de prueba",
+    "objetivo": "Respetar las respiraciones marcadas y probar la grabación en video.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "CRESCENDO Y DIMINUENDO en Sol4, La4 y Si4: de piano a mezzoforte y de vuelta, 6 s por nota, con el afinador a la vista para que la nota no suba al crecer.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Marca las respiraciones en la partitura y respétalas."
+        "minutos": 15,
+        "actividad": "Wellerman (Mi menor) a ♩ = 72 respetando las respiraciones marcadas: si te quedas sin aire, mueve la marca y vuelve a probar.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 72,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "grabacion",
-        "minutos": 15,
-        "actividad": "Prueba de video: graba una toma corta y escúchala."
+        "minutos": 12,
+        "actividad": "PRUEBA DE VIDEO: graba una toma corta en video. Revisa que se te vean las manos y la cara y que el sonido no sature.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "video",
+          "etiqueta": "Prueba de video del jefe 1"
+        }
+      },
+      {
+        "tipo": "oido",
+        "minutos": 10,
+        "actividad": "De oído en la flauta: saca la frase inicial de una canción que sepas cantar, sin partitura."
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -1802,22 +2343,51 @@
     "tipo": "practica",
     "sesion": 43,
     "titulo": "Tomas de prueba",
-    "objetivo": "Simular el día del jefe.",
+    "objetivo": "Grabar como el día del jefe y elegir la mejor toma.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "AFINAR CON EL AIRE: en La4 y Re5, baja y sube la afinación solo girando el ángulo del aire (más hacia dentro = más bajo), sin mover los dedos ni forzar el labio.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 7,
+        "actividad": "Wellerman (Mi menor) a ♩ = 66 como calentamiento.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "grabacion",
-        "minutos": 25,
-        "actividad": "Graba 3 tomas de Wellerman y elige la mejor."
+        "minutos": 20,
+        "actividad": "Graba 3 tomas de Wellerman (Mi menor) a ♩ = 72 y elige la mejor. Escúchala con la partitura delante y apunta 3 cosas concretas que mejorar.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "video",
+          "etiqueta": "Ensayo del jefe 1"
+        }
       },
       {
-        "tipo": "oido",
+        "tipo": "lectura",
         "minutos": 10,
-        "actividad": "De oído en la flauta: saca el estribillo de una canción que sepas cantar. Después, lee la partitura de La Llorona."
+        "actividad": "LECTURA TOCANDO: 4 compases nuevos con Re4–La5, sin pararte.",
+        "herramienta": {
+          "tipo": "primera-vista",
+          "compases": 4,
+          "tempo": 60
+        }
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -1839,22 +2409,46 @@
     "tipo": "practica",
     "sesion": 44,
     "titulo": "Último ajuste",
-    "objetivo": "Arreglar los puntos débiles.",
+    "objetivo": "Trabajar solo lo que falla.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "NOTAS LARGAS DESCENDENTES (Trevor Wye): de Si4 bajando por semitonos hasta Re4, 4 s cada una, buscando el mismo color en todas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 25,
-        "actividad": "Trabaja solo los compases que fallan, lento y luego a tempo."
+        "minutos": 18,
+        "actividad": "Wellerman (Mi menor): solo los 3 puntos que apuntaste el día 59. Cada uno: lento → a tempo con REGLA DE 3. Termina con una pasada entera a ♩ = 72.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 64,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "escalas",
-        "minutos": 10,
-        "actividad": "Sol mayor a 60."
+        "minutos": 7,
+        "actividad": "Sol mayor a ♩ = 66 en negras con «tu».",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "escucha",
+        "minutos": 7,
+        "actividad": "Escucha la versión de referencia de Wellerman: canta encima de ella en Mi menor (una 6ª menor más grave que la original)."
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana. Prepara mañana: flauta limpia, teléfono cargado, partitura con las respiraciones marcadas."
       }
     ],
     "logrosPosibles": []
@@ -1866,25 +2460,46 @@
     "tipo": "practica",
     "sesion": 45,
     "titulo": "JEFE 1: El Ballenero",
-    "objetivo": "Vencer a Wellerman.",
+    "objetivo": "Vencer a tu primer jefe en su versión del plan: Mi menor, ♩ = 72, en video.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 12,
-        "actividad": "Notas largas y picado."
+        "minutos": 10,
+        "actividad": "Notas largas (Trevor Wye) y picado «tu» en Mi menor. Sin prisa: el combate empieza cuando estés caliente.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 10,
-        "actividad": "Wellerman a 66 como calentamiento."
+        "minutos": 8,
+        "actividad": "Wellerman (Mi menor) a ♩ = 66 como calentamiento.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "grabacion",
         "minutos": 25,
-        "actividad": "Graba Wellerman completa a ♩ = 72: 2 tomas seguidas sin errores graves."
+        "actividad": "COMBATE: graba Wellerman (Mi menor) completa (compases 1–17) a ♩ = 72 en video. Necesitas 2 tomas seguidas sin errores graves. Si no sale hoy, el jefe sigue ahí: vuelve a intentarlo en tu próxima sesión.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "video",
+          "etiqueta": "JEFE 1: El Ballenero"
+        }
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "Cuaderno: qué salió, qué no y cómo te sentiste. Si ganaste, márcalo en la página del jefe; descarga el video si quieres subirlo."
       }
     ],
-    "logrosPosibles": [],
+    "logrosPosibles": [
+      "logro-primer-video"
+    ],
     "jefe": "jefe-1",
     "notas": "Si el día no te viene bien, muévelo al lunes; las condiciones de victoria no cambian."
   },
@@ -1904,29 +2519,47 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 46,
-    "titulo": "Segunda octava",
-    "objetivo": "Re5 a La5 estables.",
+    "titulo": "Fa5 y el segundo jefe",
+    "objetivo": "Aprender Fa5 y transportar Always With Me.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 12,
-        "actividad": "Notas largas en dos octavas."
+        "minutos": 8,
+        "actividad": "SALTOS DE OCTAVA: Re4→Re5, Mi4→Mi5 y Sol4→Sol5 con la misma digitación. Más velocidad de aire y labio un poco más adelante; nunca más fuerza.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "sonido",
-        "minutos": 10,
-        "actividad": "Re5–La5 en notas largas."
+        "minutos": 8,
+        "actividad": "FA5: no es una octava de Fa4 con los mismos dedos de siempre; mira la digitación en tu tabla o en el libro. Alterna Mi5–Fa5 y Fa5–Sol5 lento.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 15,
+        "actividad": "TRANSPORTA ALWAYS WITH ME en MuseScore: Herramientas → Transportar → «A la tonalidad» Do mayor, dirección «Arriba» (una quinta, de Fa a Do). Comprueba que la nota más grave sea Sol4 y la más aguda La5, y quita los trinos (se toca la nota escrita)."
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Always With Me: lee y digita la frase 1, luego tócala lenta.",
-        "recurso": "Yayoi FLUTE"
+        "minutos": 10,
+        "actividad": "Canon de Pachelbel (pieza de la semana), las blancas del principio: solo sonido, cada nota con el mismo color.",
+        "melodia": "canon-pachelbel",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "repaso",
-        "minutos": 3,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana. Si venciste al jefe 1, anota qué funcionó."
       }
     ],
     "logrosPosibles": [],
@@ -1938,23 +2571,66 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 47,
-    "titulo": "Re mayor",
-    "objetivo": "Una octava de Re mayor.",
+    "titulo": "Ligado",
+    "objetivo": "Notas ligadas sin cortes y la primera frase de tu nuevo jefe.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "CRESCENDO Y DIMINUENDO en Sol4, La4 y Si4: de piano a mezzoforte y de vuelta, 6 s por nota, con el afinador a la vista para que la nota no suba al crecer.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "escalas",
-        "minutos": 15,
-        "actividad": "Re mayor, Re4–Re5, a 50 → 60; ligado."
+        "minutos": 8,
+        "actividad": "Prueba del logro «Ligado»: Sol mayor y Re mayor, 8 notas ligadas por escala sin cortes, a 60.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Always With Me, frase 1."
+        "minutos": 14,
+        "actividad": "Always With Me (Do mayor), compases 1–8. Método: CANTAR ANTES DE TOCAR → DEDOS SIN AIRE → TROZOS a ♩ = 50.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 5,
+        "actividad": "Canon: las negras (compases 9–14), muy ligadas.",
+        "melodia": "canon-pachelbel",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "oido",
+        "minutos": 10,
+        "actividad": "Test de intervalos hasta la 6ª.",
+        "herramienta": {
+          "tipo": "intervalos",
+          "intervalos": [
+            "2M",
+            "3m",
+            "3M",
+            "4J",
+            "5J",
+            "6m",
+            "6M"
+          ],
+          "direccion": "sube"
+        }
       }
     ],
     "logrosPosibles": [
@@ -1967,23 +2643,55 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 48,
-    "titulo": "Always With Me, frase 2",
-    "objetivo": "Avanzar en la pieza del jefe 2.",
+    "titulo": "La lengua a 80",
+    "objetivo": "Picado claro a 80 y la segunda frase de tu jefe.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "AFINAR CON EL AIRE: en La4 y Re5, baja y sube la afinación solo girando el ángulo del aire (más hacia dentro = más bajo), sin mover los dedos ni forzar el labio.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "tecnica",
         "minutos": 10,
-        "actividad": "Picado simple en Sol mayor a 70–80."
+        "actividad": "Prueba del logro «Lengua: 'tu'»: corcheas picadas en Sol mayor a 80, claras. Empieza a 66 y sube de 4 en 4.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 80,
+          "compas": "4/4",
+          "subdivision": 2
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 25,
-        "actividad": "Always With Me, frase 2."
+        "minutos": 14,
+        "actividad": "Always With Me (Do mayor), compases 9–16 y unir con 1–8. REGLA DE 3 desde ♩ = 50.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "lectura",
+        "minutos": 10,
+        "actividad": "Lectura de notas contra reloj, Re4–La5.",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Re4",
+          "hasta": "La5",
+          "cantidad": 20,
+          "segundos": 40
+        }
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 8,
+        "actividad": "Teoría de tu jefe: Do mayor no tiene alteraciones; la original (Fa mayor) tiene Si♭. ¿Qué intervalo separa la original de tu versión?"
       }
     ],
     "logrosPosibles": [
@@ -2006,24 +2714,50 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 49,
-    "titulo": "Promise of the World",
-    "objetivo": "Una segunda pieza para variar.",
+    "titulo": "Canon y tu transcripción",
+    "objetivo": "Pieza de la semana entera y avanzar la transcripción.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
-      },
-      {
-        "tipo": "escalas",
-        "minutos": 10,
-        "actividad": "Sol y Re mayor."
+        "minutos": 8,
+        "actividad": "MELODÍA LENTA DE SONIDO: El Canon (las blancas) a ♩ = 50, pendiente solo de que cada nota suene redonda.",
+        "melodia": "canon-pachelbel",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "4/4"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 25,
-        "actividad": "Promise of the World, frase 1 (arreglo para principiantes).",
-        "recurso": "Yayoi FLUTE / Satomin"
+        "minutos": 10,
+        "actividad": "Canon entero. Método: REGLA DE 3 desde ♩ = 60.",
+        "melodia": "canon-pachelbel",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 12,
+        "actividad": "Always With Me (Do mayor), compases 1–16 a ♩ = 54.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 54,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "guitarra",
+        "minutos": 12,
+        "actividad": "TRANSCRIPCIÓN EN CURSO: termina tu melodía del mes con la guitarra (8 compases) y tócala en la flauta. Si sale completa, es tu logro «Tocar de oído» (puedes probarlo el día 75)."
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -2034,29 +2768,65 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 50,
-    "titulo": "Repaso de la semana",
-    "objetivo": "Medir tu avance.",
+    "titulo": "Repaso: primera mitad de Always With Me",
+    "objetivo": "Toma de la semana y escalas.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "AFINADOR CIEGO: Sol4, La4, Si4, Re5 y Mi5, 4 s cada una sin mirar; di «alto», «bajo» o «bien» y luego compruébalo. Anota en qué notas te equivocas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "ciego"
+        }
       },
       {
         "tipo": "escalas",
-        "minutos": 10,
-        "actividad": "Prueba del logro: Sol mayor a 60."
+        "minutos": 7,
+        "actividad": "Sol y Re mayor, una octava, en corcheas ligadas a 66.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "4/4",
+          "subdivision": 2
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 12,
+        "actividad": "Always With Me (Do mayor), compases 1–16 a ♩ = 56.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 56,
+          "compas": "3/4"
+        }
       },
       {
         "tipo": "grabacion",
-        "minutos": 25,
-        "actividad": "Graba en audio Always With Me, frases 1 y 2."
+        "minutos": 8,
+        "actividad": "TOMA DEL DÍA: graba los compases 1–16 en audio.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Toma: Always With Me 1–16"
+        }
+      },
+      {
+        "tipo": "oido",
+        "minutos": 10,
+        "actividad": "Dictado de 2 compases.",
+        "herramienta": {
+          "tipo": "dictado",
+          "compases": 2
+        }
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
-    "logrosPosibles": [
-      "logro-escala-sol-mayor",
-      "logro-segunda-octava"
-    ]
+    "logrosPosibles": []
   },
   {
     "id": "dia-70",
@@ -2075,22 +2845,47 @@
     "tipo": "practica",
     "sesion": 51,
     "titulo": "Frases 3 y 4",
-    "objetivo": "Completar la lectura.",
+    "objetivo": "La segunda mitad de tu jefe y una pieza lenta en 3/4.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 12,
-        "actividad": "Notas largas (Trevor Wye)."
+        "minutos": 8,
+        "actividad": "NOTAS LARGAS DESCENDENTES (Trevor Wye): de Si4 bajando por semitonos hasta Re4, 4 s cada una, buscando el mismo color en todas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 30,
-        "actividad": "Always With Me, frases 3 y 4. Si aparece una nota nueva, apréndela aparte primero."
+        "minutos": 15,
+        "actividad": "Always With Me (Do mayor), compases 17–25. Si aparece una nota o alteración que no tienes, apréndela aparte primero. TROZOS a ♩ = 50.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 10,
+        "actividad": "Gymnopédie nº 1 (pieza de la semana). Método: CANTAR ANTES DE TOCAR. Las notas largas que cruzan el compás no se apagan: cuenta los 6 tiempos.",
+        "melodia": "gymnopedie-1",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 8,
+        "actividad": "Teoría de la pieza: la Gymnopédie y Always With Me están en 3/4 lento. Marca en las dos dónde están las notas largas y cuánto duran."
       },
       {
         "tipo": "repaso",
-        "minutos": 3,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -2102,22 +2897,52 @@
     "tipo": "practica",
     "sesion": 52,
     "titulo": "Always With Me entera",
-    "objetivo": "De principio a fin, lenta.",
+    "objetivo": "Primera pasada de principio a fin.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "CRESCENDO Y DIMINUENDO en Sol4, La4 y Si4: de piano a mezzoforte y de vuelta, 6 s por nota, con el afinador a la vista para que la nota no suba al crecer.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 30,
-        "actividad": "Always With Me completa a 50."
+        "minutos": 14,
+        "actividad": "Always With Me (Do mayor), compases 26–33 y luego entera (1–33) a ♩ = 50, sin pararte aunque falles. Marca lo que se cae.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 50,
+          "compas": "3/4"
+        }
       },
       {
-        "tipo": "escalas",
-        "minutos": 5,
-        "actividad": "Re mayor."
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Gymnopédie: DESDE EL FINAL.",
+        "melodia": "gymnopedie-1",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "lectura",
+        "minutos": 10,
+        "actividad": "LECTURA TOCANDO: 4 compases nuevos en 3/4 con Sol4–La5.",
+        "herramienta": {
+          "tipo": "primera-vista",
+          "compases": 4,
+          "tempo": 60
+        }
+      },
+      {
+        "tipo": "escucha",
+        "minutos": 8,
+        "actividad": "Escucha Always With Me en dos versiones del catálogo y anota en qué se diferencian sus tempos y sus respiraciones."
       }
     ],
     "logrosPosibles": []
@@ -2128,23 +2953,62 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 53,
-    "titulo": "Bella Ciao",
-    "objetivo": "Una pieza de folk para descansar la cabeza.",
+    "titulo": "Lo que se cae",
+    "objetivo": "Trabajar solo los compases marcados de tu jefe.",
     "bloques": [
       {
         "tipo": "calentamiento",
+        "minutos": 8,
+        "actividad": "AFINAR CON EL AIRE: en La4 y Re5, baja y sube la afinación solo girando el ángulo del aire (más hacia dentro = más bajo), sin mover los dedos ni forzar el labio.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 16,
+        "actividad": "Always With Me (Do mayor): solo los compases marcados el día 72. Cada uno: TROZOS → REGLA DE 3. Termina con una pasada entera a ♩ = 54.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 54,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Repertorio vivo: Canon y Canción de cuna.",
+        "melodia": "canon-pachelbel",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "oido",
         "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "actividad": "Test de intervalos: todos hasta la 6ª, ahora también bajando.",
+        "herramienta": {
+          "tipo": "intervalos",
+          "intervalos": [
+            "2m",
+            "2M",
+            "3m",
+            "3M",
+            "4J",
+            "5J",
+            "6m",
+            "6M"
+          ],
+          "direccion": "baja"
+        }
       },
       {
-        "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Bella Ciao (si el arreglo tiene Sib, aprende esa nota primero)."
-      },
-      {
-        "tipo": "repertorio",
-        "minutos": 15,
-        "actividad": "Always With Me a 50."
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -2165,23 +3029,48 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 54,
-    "titulo": "Subir el tempo",
-    "objetivo": "Always With Me a 56.",
+    "titulo": "Tocar de oído",
+    "objetivo": "Tu transcripción en la flauta y el tempo del jefe hacia arriba.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "AFINADOR CIEGO: Sol4, La4, Si4, Re5 y Mi5, 4 s cada una sin mirar; di «alto», «bajo» o «bien» y luego compruébalo. Anota en qué notas te equivocas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "ciego"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Always With Me a 56."
+        "minutos": 14,
+        "actividad": "Always With Me (Do mayor) a ♩ = 56. REGLA DE 3.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 56,
+          "compas": "3/4"
+        }
       },
       {
         "tipo": "oido",
-        "minutos": 15,
-        "actividad": "De oído en la flauta: saca 8 compases de una melodía conocida sin partitura y tócalos completos (prueba de «Tocar de oído»). Si te sobra tiempo, La Llorona, frase 1."
+        "minutos": 12,
+        "actividad": "Prueba del logro «Tocar de oído»: tu melodía del mes (8 compases), sin partitura, completa en la flauta."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Gymnopédie entera.",
+        "melodia": "gymnopedie-1",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 6,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": [
@@ -2194,28 +3083,61 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 55,
-    "titulo": "Repaso de la semana",
-    "objetivo": "Re mayor y grabación.",
+    "titulo": "Repaso: Always With Me completa",
+    "objetivo": "Toma completa y comparar con la del día 69.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "NOTAS LARGAS DESCENDENTES (Trevor Wye): de Si4 bajando por semitonos hasta Re4, 4 s cada una, buscando el mismo color en todas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "escalas",
-        "minutos": 10,
-        "actividad": "Prueba del logro: Re mayor a 60."
+        "minutos": 6,
+        "actividad": "Re mayor (Re4–Re5) y Do mayor de Sol4 a La5 (el Do4 grave aún no lo tienes), en negras a 66.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 11,
+        "actividad": "Always With Me (Do mayor) a ♩ = 58.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 58,
+          "compas": "3/4"
+        }
       },
       {
         "tipo": "grabacion",
-        "minutos": 25,
-        "actividad": "Graba Always With Me completa (audio)."
+        "minutos": 10,
+        "actividad": "TOMA DEL DÍA: Always With Me completa en audio. Compárala con la del día 69.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "audio",
+          "etiqueta": "Toma: Always With Me completa",
+          "compararCon": 69
+        }
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 8,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana. Si tomas una clase este mes, este es buen momento: lleva la toma de hoy y el video del jefe 1."
+      },
+      {
+        "tipo": "oido",
+        "minutos": 2,
+        "actividad": "Canta la primera frase de Always With Me antes de cerrar la flauta."
       }
     ],
-    "logrosPosibles": [
-      "logro-escala-re-mayor"
-    ]
+    "logrosPosibles": []
   },
   {
     "id": "dia-77",
@@ -2233,23 +3155,55 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 56,
-    "titulo": "Dinámicas suaves",
-    "objetivo": "Piano y forte sin desafinar.",
+    "titulo": "Notas largas estables",
+    "objetivo": "Prueba de notas largas y la última pieza corta del plan.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 12,
-        "actividad": "Notas largas con crescendo y diminuendo suaves (sin forzar)."
+        "minutos": 5,
+        "actividad": "CRESCENDO Y DIMINUENDO en Sol4, La4 y Si4: de piano a mezzoforte y de vuelta, 6 s por nota, con el afinador a la vista para que la nota no suba al crecer.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
+      },
+      {
+        "tipo": "sonido",
+        "minutos": 10,
+        "actividad": "Prueba del logro «Notas largas»: 8 s estables por nota en una octava (Sol4–Sol5), mezzoforte, sin oscilar.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "notas-largas",
+          "segundos": 8,
+          "tolerancia": 15,
+          "logro": "logro-notas-largas"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 30,
-        "actividad": "Always With Me: marca respiraciones y dinámicas."
+        "minutos": 8,
+        "actividad": "Sakura Sakura (pieza de la semana). Método: CANTAR ANTES DE TOCAR → TROZOS. Escucha cómo suena la escala japonesa.",
+        "melodia": "sakura",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
       },
       {
-        "tipo": "repaso",
-        "minutos": 3,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "tipo": "repertorio",
+        "minutos": 10,
+        "actividad": "Always With Me (Do mayor): marca respiraciones y dinámicas (dónde crece y dónde baja) y tócala respetándolas a ♩ = 58.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 58,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 12,
+        "actividad": "Teoría de la pieza: la escala de Sakura tiene 5 notas (pentatónica). Escríbela y compárala con Re menor."
       }
     ],
     "logrosPosibles": [
@@ -2263,22 +3217,54 @@
     "tipo": "practica",
     "sesion": 57,
     "titulo": "Always With Me a 60",
-    "objetivo": "Subir el tempo.",
+    "objetivo": "Subir el tempo con las dinámicas marcadas.",
     "bloques": [
       {
         "tipo": "calentamiento",
+        "minutos": 8,
+        "actividad": "AFINAR CON EL AIRE: en La4 y Re5, baja y sube la afinación solo girando el ángulo del aire (más hacia dentro = más bajo), sin mover los dedos ni forzar el labio.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 16,
+        "actividad": "Always With Me (Do mayor). REGLA DE 3 desde ♩ = 58; meta de la semana ♩ = 63.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 58,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Sakura: DESDE EL FINAL.",
+        "melodia": "sakura",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "lectura",
         "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "actividad": "Lectura de notas contra reloj, Re4–La5, 30 notas.",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Re4",
+          "hasta": "La5",
+          "cantidad": 30,
+          "segundos": 60
+        }
       },
       {
-        "tipo": "repertorio",
-        "minutos": 20,
-        "actividad": "Always With Me a 60."
-      },
-      {
-        "tipo": "repertorio",
-        "minutos": 15,
-        "actividad": "Promise of the World completa."
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -2290,22 +3276,51 @@
     "tipo": "practica",
     "sesion": 58,
     "titulo": "Con la pista",
-    "objetivo": "Tocar con acompañamiento.",
+    "objetivo": "Tocar con acompañamiento si el tempo lo permite.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "NOTAS LARGAS DESCENDENTES (Trevor Wye): de Si4 bajando por semitonos hasta Re4, 4 s cada una, buscando el mismo color en todas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 30,
-        "actividad": "Always With Me con el karaoke de Yayoi (desde el minuto 3:15) si el tempo te lo permite; si no, con metrónomo."
+        "minutos": 18,
+        "actividad": "Always With Me (Do mayor) con una pista o karaoke de la canción si suena en Do mayor y a tu tempo; si no, con metrónomo a ♩ = 60. Tocar con otra música obliga a no pararse.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Sakura entera.",
+        "melodia": "sakura",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "oido",
+        "minutos": 10,
+        "actividad": "Dictado de 3 compases.",
+        "herramienta": {
+          "tipo": "dictado",
+          "compases": 3
+        }
       },
       {
         "tipo": "repaso",
         "minutos": 5,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -2327,22 +3342,46 @@
     "tipo": "practica",
     "sesion": 59,
     "titulo": "Video de prueba",
-    "objetivo": "Ensayo de grabación completo.",
+    "objetivo": "El jefe completo en video: revisar encuadre, luz y sonido.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "AFINADOR CIEGO: Sol4, La4, Si4, Re5 y Mi5, 4 s cada una sin mirar; di «alto», «bajo» o «bien» y luego compruébalo. Anota en qué notas te equivocas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "ciego"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 7,
+        "actividad": "Always With Me (Do mayor) a ♩ = 60 como calentamiento.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "3/4"
+        }
       },
       {
         "tipo": "grabacion",
-        "minutos": 30,
-        "actividad": "Video completo de Always With Me: revisa encuadre, luz y audio."
+        "minutos": 20,
+        "actividad": "Video completo de Always With Me (Do mayor). Revisa encuadre, luz y audio, y apunta 3 cosas concretas que mejorar.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "video",
+          "etiqueta": "Prueba de video del jefe 2"
+        }
+      },
+      {
+        "tipo": "guitarra",
+        "minutos": 10,
+        "actividad": "Acompaña con la guitarra la melodía de Always With Me (acordes de Do mayor) mientras la cantas: te ayuda a sentir dónde descansa cada frase."
       },
       {
         "tipo": "repaso",
         "minutos": 5,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -2354,22 +3393,47 @@
     "tipo": "practica",
     "sesion": 60,
     "titulo": "Corregir",
-    "objetivo": "Arreglar lo que viste en el video.",
+    "objetivo": "Trabajar lo que viste en el video.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "CRESCENDO Y DIMINUENDO en Sol4, La4 y Si4: de piano a mezzoforte y de vuelta, 6 s por nota, con el afinador a la vista para que la nota no suba al crecer.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 30,
-        "actividad": "Corrige lo que viste en el video; Always With Me a 63."
+        "minutos": 18,
+        "actividad": "Always With Me (Do mayor): los 3 puntos del día 82, uno por uno, y luego entera a ♩ = 63.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 63,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Repertorio vivo: Gymnopédie y Sakura.",
+        "melodia": "gymnopedie-1",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "escucha",
+        "minutos": 7,
+        "actividad": "Escucha a un flautista tocando una pieza lenta y fíjate en el vibrato (aún no es para ti: es para tu oído)."
       },
       {
         "tipo": "repaso",
-        "minutos": 5,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "minutos": 6,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": [],
@@ -2392,22 +3456,51 @@
     "tipo": "practica",
     "sesion": 61,
     "titulo": "Pasajes difíciles",
-    "objetivo": "Always With Me a 66 por fragmentos.",
+    "objetivo": "Los últimos compases que fallan, a tempo.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 12,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "NOTAS LARGAS DESCENDENTES (Trevor Wye): de Si4 bajando por semitonos hasta Re4, 4 s cada una, buscando el mismo color en todas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 30,
-        "actividad": "Fragmentos difíciles: lento → 66."
+        "minutos": 18,
+        "actividad": "Always With Me (Do mayor): los pasajes difíciles, lento → ♩ = 66 con REGLA DE 3.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 60,
+          "compas": "3/4"
+        }
+      },
+      {
+        "tipo": "escalas",
+        "minutos": 8,
+        "actividad": "Sol, Re y Do mayor en negras ligadas a 66.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "4/4"
+        }
+      },
+      {
+        "tipo": "lectura",
+        "minutos": 10,
+        "actividad": "LECTURA TOCANDO: 8 compases nuevos, sin pararte.",
+        "herramienta": {
+          "tipo": "primera-vista",
+          "compases": 8,
+          "tempo": 60
+        }
       },
       {
         "tipo": "repaso",
-        "minutos": 3,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -2419,22 +3512,51 @@
     "tipo": "practica",
     "sesion": 62,
     "titulo": "Ensayo general",
-    "objetivo": "Dos tomas seguidas.",
+    "objetivo": "Tocar tu jefe a su tempo, dos veces seguidas.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "AFINAR CON EL AIRE: en La4 y Re5, baja y sube la afinación solo girando el ángulo del aire (más hacia dentro = más bajo), sin mover los dedos ni forzar el labio.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "repertorio",
-        "minutos": 30,
-        "actividad": "Always With Me a 66: 2 tomas seguidas."
+        "minutos": 20,
+        "actividad": "Always With Me (Do mayor) a ♩ = 66: 2 tomas seguidas. Si no llegas, a ♩ = 63 y sube con REGLA DE 3.",
+        "herramienta": {
+          "tipo": "metronomo",
+          "bpm": 66,
+          "compas": "3/4"
+        }
       },
       {
-        "tipo": "repaso",
-        "minutos": 5,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "tipo": "teoria",
+        "minutos": 10,
+        "actividad": "Repasa en el cuaderno todo lo de los 90 días: notas, escalas, intervalos y tonalidades que ya conoces. Marca lo que aún te cuesta."
+      },
+      {
+        "tipo": "oido",
+        "minutos": 10,
+        "actividad": "Test de intervalos final hasta la octava.",
+        "herramienta": {
+          "tipo": "intervalos",
+          "intervalos": [
+            "2m",
+            "2M",
+            "3m",
+            "3M",
+            "4J",
+            "5J",
+            "6m",
+            "6M",
+            "8J"
+          ],
+          "direccion": "sube"
+        }
       }
     ],
     "logrosPosibles": []
@@ -2445,23 +3567,37 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 63,
-    "titulo": "Tu repertorio",
-    "objetivo": "Repasar todo lo aprendido.",
+    "titulo": "Concierto de bolsillo",
+    "objetivo": "Tocar 5 de tus piezas seguidas y grabarlas: tu repertorio de los 90 días.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "NOTAS LARGAS DESCENDENTES (Trevor Wye): de Si4 bajando por semitonos hasta Re4, 4 s cada una, buscando el mismo color en todas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
-        "tipo": "escalas",
-        "minutos": 10,
-        "actividad": "Sol y Re mayor."
-      },
-      {
-        "tipo": "repertorio",
+        "tipo": "grabacion",
         "minutos": 25,
-        "actividad": "Wellerman, Bella Ciao, La Llorona y Promise of the World."
+        "actividad": "CONCIERTO: elige 5 piezas (Wellerman y 4 piezas cortas) y tócalas seguidas, sin parar entre una y otra, en una sola grabación. Es tu repertorio de los 90 días.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "video",
+          "etiqueta": "Concierto de los 90 días"
+        }
+      },
+      {
+        "tipo": "escucha",
+        "minutos": 10,
+        "actividad": "Escucha el concierto: ¿qué pieza te sale mejor? ¿Cuál te gustaría aprender completa en la zona 3?"
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 5,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
     "logrosPosibles": []
@@ -2483,22 +3619,36 @@
     "tipo": "practica",
     "sesion": 64,
     "titulo": "Ensayo del jefe 2",
-    "objetivo": "Simular el día del jefe.",
+    "objetivo": "Grabar como si fuera el día del combate.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 8,
+        "actividad": "AFINADOR CIEGO: Sol4, La4, Si4, Re5 y Mi5, 4 s cada una sin mirar; di «alto», «bajo» o «bien» y luego compruébalo. Anota en qué notas te equivocas.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "ciego"
+        }
       },
       {
         "tipo": "grabacion",
-        "minutos": 30,
-        "actividad": "Graba Always With Me como si fuera el día del jefe."
+        "minutos": 25,
+        "actividad": "Graba Always With Me (Do mayor) como si fuera el día del jefe: video, ♩ = 66, 2 tomas seguidas.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "video",
+          "etiqueta": "Ensayo del jefe 2"
+        }
+      },
+      {
+        "tipo": "escucha",
+        "minutos": 6,
+        "actividad": "Escucha la mejor toma de hoy con la partitura delante: ¿algo que cambiar mañana? Solo una cosa."
       },
       {
         "tipo": "repaso",
-        "minutos": 5,
-        "actividad": "Cuaderno (sin soplar): anota los minutos, qué salió bien y qué repetir mañana."
+        "minutos": 6,
+        "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana. Prepara mañana: flauta limpia, teléfono cargado, partitura con respiraciones."
       }
     ],
     "logrosPosibles": []
@@ -2510,22 +3660,38 @@
     "tipo": "practica",
     "sesion": 65,
     "titulo": "JEFE 2: Siempre Conmigo",
-    "objetivo": "Vencer al jefe del día 90 y cerrar el plan.",
+    "objetivo": "Vencer al jefe del día 90 en su versión del plan: Do mayor, ♩ = 66, en video.",
     "bloques": [
       {
         "tipo": "calentamiento",
         "minutos": 12,
-        "actividad": "Notas largas y escalas."
+        "actividad": "Notas largas (Trevor Wye), saltos de octava y Do mayor. Sin prisa.",
+        "herramienta": {
+          "tipo": "afinador",
+          "modo": "libre"
+        }
       },
       {
         "tipo": "grabacion",
         "minutos": 25,
-        "actividad": "Graba Always With Me completa a ♩ = 66: 2 tomas seguidas sin errores graves."
+        "actividad": "COMBATE: graba Always With Me (Do mayor) completa (compases 1–33) a ♩ = 66 en video. Necesitas 2 tomas seguidas sin errores graves.",
+        "herramienta": {
+          "tipo": "grabadora",
+          "modo": "video",
+          "etiqueta": "JEFE 2: Siempre Conmigo"
+        }
       },
       {
         "tipo": "repaso",
         "minutos": 15,
-        "actividad": "Test de lectura final y retrospectiva de los 90 días: qué funcionó, qué no y qué sigue (la zona 3, con su semana tipo)."
+        "actividad": "Test de lectura final (Do4–Do7) y retrospectiva de los 90 días: qué funcionó, qué no y qué sigue (la zona 3, con su semana tipo en /rutina).",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Do4",
+          "hasta": "Do7",
+          "cantidad": 20,
+          "segundos": 60
+        }
       }
     ],
     "logrosPosibles": [

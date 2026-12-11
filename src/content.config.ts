@@ -98,6 +98,34 @@ const jefes = defineCollection({
     requiere: z.array(reference("logros")),
     final: z.boolean().optional(),
     notas: z.string().optional(),
+    /**
+     * Versión del plan (fase 8): la partitura transportada para que quepa en las notas
+     * que ya sabes el día del jefe. Solo datos (tonalidad, compases, rango): las partituras
+     * con derechos no se suben a la web. `pnpm verificar` comprueba que `notas` estén
+     * aprendidas ese día.
+     */
+    arreglo: z
+      .object({
+        tonalidad: z.string(),
+        /** Semitonos respecto a la original (negativo = hacia abajo). */
+        transporte: z.number().int().min(-12).max(12),
+        compases: z.string(),
+        rango: z.object({ desde: z.string(), hasta: z.string() }),
+        /** Notas que pide el arreglo, como «Fa#4». */
+        notas: z.array(z.string()).min(1),
+        nota: z.string().optional(),
+      })
+      .optional(),
+    /** Revancha (modo difícil, opcional): la versión original, para cuando llegues a su zona. */
+    revancha: z
+      .object({
+        descripcion: z.string(),
+        tempo: z.string(),
+        criterios: z.array(z.string()).min(1),
+        requiere: z.array(reference("logros")),
+        zona: reference("niveles"),
+      })
+      .optional(),
   }),
 });
 

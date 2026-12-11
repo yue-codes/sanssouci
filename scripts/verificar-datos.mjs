@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 // Node entiende TypeScript sencillo: la regla de los descansos vive en un solo sitio.
 import { DIAS_DEL_PLAN, esDiaDeDescanso } from "../src/lib/plan.ts";
-import { midiDeNota, notasDeAbc, notasQueFaltan } from "../src/lib/notas.ts";
+import { midiDeNota, notasDeAbc, notasHastaDia, notasQueFaltan } from "../src/lib/notas.ts";
 
 const leer = (n) => JSON.parse(readFileSync(new URL(`../src/data/${n}.json`, import.meta.url), "utf8"));
 const canciones = leer("canciones");
@@ -71,6 +71,21 @@ for (const d of dias) {
     const m = melodias.find((x) => x.id === b.melodia);
     check(!m || d.numero >= m.desdeDia, `${d.id} propone ${b.melodia}, que no se puede tocar hasta el día ${m?.desdeDia}.`);
   }
+}
+
+// 4b. El arreglo de cada jefe (fase 8) cabe en las notas aprendidas el día del jefe, y su
+//     rango coincide con sus notas.
+for (const j of jefes.filter((x) => x.arreglo)) {
+  const dia = dias.find((d) => d.jefe === j.id)?.numero;
+  if (!dia) continue;
+  const sabidas = notasHastaDia(dia);
+  const midis = j.arreglo.notas.map(midiDeNota);
+  const faltan = j.arreglo.notas.filter((_, i) => !sabidas.has(midis[i]));
+  check(faltan.length === 0, `${j.id}: su arreglo pide ${faltan.join(", ")}, que el día ${dia} aún no sabes.`);
+  check(
+    Math.min(...midis) === midiDeNota(j.arreglo.rango.desde) && Math.max(...midis) === midiDeNota(j.arreglo.rango.hasta),
+    `${j.id}: el rango del arreglo no coincide con sus notas.`,
+  );
 }
 
 // 5. Herramientas de los bloques (fase 9): lo que Zod no ve. El rango de lectura va de grave

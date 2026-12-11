@@ -54,5 +54,61 @@
     "desdeDia": 29,
     "abc": "X:1\nT:Cumpleaños feliz\nM:3/4\nL:1/4\nQ:1/4=80\nK:G\nD3/4 D/4 | E D G | F2 D3/4 D/4 | E D A | G2 D3/4 D/4 | d B G | F E c3/4 c/4 | B G A | G2 |]",
     "nota": "La pieza más útil del plan: la vas a tocar en cada cumpleaños. En el salto de Re4 a Re5 (tercera frase) levantas solo el índice izquierdo: lo demás lo hace el aire, con más velocidad y no con más fuerza."
+  },
+  {
+    "id": "estrellita",
+    "titulo": "Estrellita (Ah, vous dirai-je, maman)",
+    "origen": "Francia, s. XVIII (Mozart le escribió 12 variaciones)",
+    "desdeDia": 38,
+    "abc": "X:1\nT:Estrellita\nM:4/4\nL:1/4\nQ:1/4=72\nK:G\nG G d d | e e d2 | c c B B | A A G2 |\nd d c c | B B A2 | d d c c | B B A2 |\nG G d d | e e d2 | c c B B | A A G2 |]",
+    "nota": "Tu primer Mi5: el salto Re5–Mi5 del compás 2 se hace con la misma posición de labios; si el Mi5 sale grave, más velocidad de aire, no más fuerza. Rango Sol4–Mi5."
+  },
+  {
+    "id": "drunken-sailor",
+    "titulo": "Drunken Sailor",
+    "origen": "Canción marinera tradicional (s. XIX)",
+    "desdeDia": 43,
+    "abc": "X:1\nT:Drunken Sailor\nM:4/4\nL:1/8\nQ:1/4=96\nK:Edor\nB2 BB B2 BB | B2 E2 G2 B2 | A2 AA A2 AA | A2 D2 F2 A2 |\nB2 BB B2 BB | B2 c2 d2 e2 | d2 B2 A2 F2 | E4 E4 |\nB4 B4 | B2 E2 G2 B2 | A4 A4 | A2 D2 F2 A2 |\nB4 B4 | B2 c2 d2 e2 | d2 B2 A2 F2 | E4 E4 |]",
+    "nota": "El ensayo de Wellerman: canción marinera, Mi menor (modo dórico, con Do#) y casi las mismas notas (Re4–Mi5). Las notas repetidas son para el picado: «tu-tu-tu» con la lengua suelta y el aire sin cortarse."
+  },
+  {
+    "id": "la-manana",
+    "titulo": "La mañana (Peer Gynt)",
+    "origen": "Edvard Grieg, 1875 (en la orquesta, un solo de flauta)",
+    "desdeDia": 43,
+    "abc": "X:1\nT:La mañana\nM:6/8\nL:1/8\nQ:3/8=48\nK:G\nd2B A2G | A2B d2B | A2G ABA | B2A B3 |\nd2B A2G | A2B d2B | d2B e2B | e2d B2A | G6 |]",
+    "nota": "Arreglo simplificado del tema, transportado a Sol mayor (Sol4–Mi5). Es música de amanecer: sonido redondo y sin prisa, cada frase en un solo aire. En 6/8 se cuentan dos pulsos por compás."
+  },
+  {
+    "id": "cancion-de-cuna-brahms",
+    "titulo": "Canción de cuna (Wiegenlied)",
+    "origen": "Johannes Brahms, 1868",
+    "desdeDia": 50,
+    "abc": "X:1\nT:Canción de cuna\nM:3/4\nL:1/8\nQ:1/4=60\nK:G\nBB | d4 BB | d4 Bd | g2 f3 e | e2 d2 AB | c2 A2 AB | c4 Ac | fe d2 f2 | g4 GG |\ng4 ec | d4 BG | c2 d2 e2 | d4 GG | g4 ec | d4 BG | c2 B2 A2 | G4 |]",
+    "nota": "Tu primera pieza con Fa#5 y Sol5, y con saltos de octava (Sol4–Sol5 en la segunda mitad): el ejercicio de esta semana hecho canción. Muy ligada y suave."
+  },
+  {
+    "id": "canon-pachelbel",
+    "titulo": "Canon (tema)",
+    "origen": "Johann Pachelbel, hacia 1690",
+    "desdeDia": 64,
+    "abc": "X:1\nT:Canon\nM:4/4\nL:1/4\nQ:1/4=60\nK:D\nf2 e2 | d2 c2 | B2 A2 | B2 c2 |\nd2 c2 | B2 A2 | G2 F2 | G2 E2 |\nD F A G | F D F E | D B G A | G B A G |\nF D E c | d4 |]",
+    "nota": "Arreglo del tema y de la primera variación en negras, en Re mayor (Re4–Fa#5). Las blancas son para el sonido; las negras, para ligar sin que se note el cambio de dedos."
+  },
+  {
+    "id": "gymnopedie-1",
+    "titulo": "Gymnopédie nº 1 (melodía)",
+    "origen": "Erik Satie, 1888",
+    "desdeDia": 71,
+    "abc": "X:1\nT:Gymnopédie nº 1\nM:3/4\nL:1/4\nQ:1/4=66\nK:D\nz f a | g f c | B c d | A3 | F3- | F3 |\nz f a | g f c | B c d | A3 | c3- | c3 | e3- | e3 | d3- | d3 |]",
+    "nota": "Melodía simplificada, en Re mayor (Fa#4–La5). Lenta y en 3/4, como Always With Me: el ensayo de las notas largas que cruzan el compás sin perder sonido."
+  },
+  {
+    "id": "sakura",
+    "titulo": "Sakura Sakura",
+    "origen": "Japón, canción tradicional (periodo Edo)",
+    "desdeDia": 78,
+    "abc": "X:1\nT:Sakura Sakura\nM:4/4\nL:1/4\nQ:1/4=60\nK:Dm\nd d e2 | d d e2 | d e f e | d e/d/ B2 |\nA F A B | A A/F/ E2 | d e f e | d e/d/ B2 |\nA F A B | A A/F/ E2 | d d e2 | d d e2 | A B e/d/ B | A4 |]",
+    "nota": "Escala japonesa (Re, Mi, Fa, La, Si♭): suena distinta aunque son notas que ya tienes. Transportada a Re (Mi4–Fa5). Toca muy ligado y deja que cada nota larga se apague sola al final de la frase."
   }
 ]

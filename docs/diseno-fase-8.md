@@ -87,12 +87,12 @@ Una **pieza de la semana** desde el día 8, con 8–12 min en 3 de las 5 sesione
 | 8 | *Canción de cuna* | Brahms, 1868 | ≈ La4–Sol5 * |
 | 10 | *Canon* (tema) | Pachelbel, ≈ 1690 | La4–Fa#5 |
 | 11 | *Gymnopédie nº 1* (melodía; 3/4 lento, ensayo de Always With Me) | Satie, 1888 | ≈ Fa#4–La5 * |
-| 12 | *Cielito lindo* (3/4) | Quirino Mendoza y Cortés, 1882 | por confirmar * |
+| 12 | *Sakura Sakura* (en lugar de *Cielito lindo*, cuya melodía no pude confirmar sin una fuente fiable) | Japón, tradicional | Mi4–Fa5 |
 
 Al escribirlas (8a) cambió el orden: el *Himno a la alegría* pasó a la semana 4 porque su tercera frase baja a Re4, y entró *Hänschen klein* en la 3. \* El rango exacto se fija al escribir el arreglo. Si alguna se pasa de tus notas, se ajusta o se cambia por otra.
 
 - Las semanas 9 y 13 (las de los jefes) no traen pieza nueva: son de **repertorio vivo**. El día 87 es un «concierto»: tocas 5 de tus piezas seguidas y las grabas.
-- **De reserva**, por si una no te gusta: *Sakura Sakura*, *Scarborough Fair*, *Las mañanitas* (esta, mejor de oído).
+- **De reserva**, por si una no te gusta: *Cielito lindo* (si me pasas su partitura), *Scarborough Fair*, *Las mañanitas* (esta, mejor de oído).
 - Las del catálogo que ya estaban en el plan (*Bella Ciao*, *Promise of the World*, *La Llorona*, *Sadness and Sorrow*) quedan como **opcionales**, solo si su arreglo cabe en tus notas (ahora el dato de rango lo dirá).
 
 ## 5. Cómo practicar (lo que vuelve activo el plan)
@@ -157,7 +157,7 @@ Sugeridas, no obligatorias: **días 15–20** (embocadura y postura recién empe
 |---|---|---|
 | **8a** ✅ (10 dic) | `notas.ts` (calendario + lector de ABC), colección `melodias` con 7 piezas (semanas 2–5), campo `melodia` en los bloques, regla 4 de `verificar`, días 8–34 reescritos (5, 6 y 27 sin cambios), temario de la zona 0, `docs/piezas-cortas.md` generado. | **Antes del día 8** (18 dic) |
 | **8b** ✅ (10 dic) | Isla `Partitura` con abcjs en `/dias/[n]` (dibuja, toca con sonido de flauta, tempo y metrónomo, ilumina la nota que suena; enlace desde el bloque de la misión). `docs/plan.md` («Cómo practicar», libro, calentamiento) pasa a 8d. | Antes del día 8 |
-| **8c** | Días 35–90, piezas de las semanas 6–12, `arreglo` y `revancha` en los jefes, `/jefes/[id]`. | Antes del día 29 |
+| **8c** ✅ (10 dic) | Días 36–90, piezas de las semanas 6–12, `arreglo` y `revancha` en los jefes (`VersionesJefe` en `/jefes/[id]`), regla 4b de `verificar`. Bloques ya con `herramienta` (fase 9). | Antes del día 29 |
 | **8d** | Logros nuevos, lista de piezas en `/repertorio`, `generar-docs`, `CLAUDE.md`, hoja de ruta y auditoría. | Antes del día 36 |
 
 ## 11. Preguntas abiertas

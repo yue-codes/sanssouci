@@ -89,8 +89,9 @@ Tu primera pieza completa en la flauta, en el registro grave.
 
 - **Canción:** Wellerman — Canción marinera (sea shanty) ([versión de referencia](https://www.youtube.com/watch?v=A0uLw142DQY))
 - **Tempo:** ♩ = 72 con metrónomo
-- [ ] Estrofa y estribillo completos.
+- [ ] Versión del plan: Mi menor, compases 1–17 (estrofa y estribillo).
 - [ ] Sonido sin cortes y respiraciones en los sitios marcados.
+- [ ] Picado claro en las notas repetidas.
 - [ ] 2 tomas seguidas sin errores graves.
 - [ ] **Grabar el video** (grabar es parte de la victoria)
 - **Requiere:** Registro grave, Si · La · Sol
@@ -128,8 +129,8 @@ El jefe del día 90. La canción de El viaje de Chihiro, con sonido cantado.
 
 - **Canción:** Always With Me (Itsumo Nando Demo) — Spirited Away ([versión de referencia](https://www.youtube.com/watch?v=37o_w10YsYg))
 - **Tempo:** ♩ = 66 con metrónomo (o con la pista, si llegas a su tempo)
-- [ ] Pieza completa, de principio a fin.
-- [ ] Sonido limpio en las dos octavas que usa.
+- [ ] Versión del plan: Do mayor, compases 1–33, sin trinos (se toca la nota escrita).
+- [ ] Sonido cantado y limpio de Sol4 a La5.
 - [ ] Respiraciones planeadas, sin quedarte sin aire.
 - [ ] 2 tomas seguidas sin errores graves.
 - [ ] **Grabar el video** (grabar es parte de la victoria)

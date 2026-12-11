@@ -1,0 +1,71 @@
+---
+/**
+ * @component VersionesJefe
+ * Las dos caras de un jefe (fase 8): la **versión del plan** (la partitura transportada a
+ * notas que ya sabes el día del combate: tonalidad, compases, rango y notas) y la
+ * **revancha** (la original, modo difícil y opcional, con su zona y sus llaves).
+ * No pinta nada si el jefe no tiene ninguna de las dos. Estática.
+ */
+import { Map as IconoMapa, RotateCcw, Skull } from "lucide-preact";
+import type { Contenido, Jefe } from "@/lib/contenido";
+
+interface Props {
+  jefe: Jefe;
+  /** Contenido cargado (para nombres de zonas y logros). */
+  c: Contenido;
+}
+const { jefe, c } = Astro.props;
+const { arreglo, revancha } = jefe.data;
+
+/** «8 semitonos abajo», «una quinta arriba»… */
+function textoTransporte(st: number): string {
+  const nombres: Record<number, string> = { 5: "una cuarta", 7: "una quinta", 12: "una octava" };
+  const cuanto = nombres[Math.abs(st)] ?? `${Math.abs(st)} semitonos`;
+  return `${cuanto} ${st < 0 ? "abajo" : "arriba"}`;
+}
+const zona = revancha && c.nivelPorId.get(revancha.zona.id);
+---
+
+{(arreglo || revancha) && (
+  <section class="mt-20 grid gap-6 lg:grid-cols-2" aria-labelledby="titulo-versiones-jefe">
+    <h2 id="titulo-versiones-jefe" class="sr-only">Versión del plan y revancha</h2>
+
+    {arreglo && (
+      <article class="rounded-md border border-acento/40 bg-superficie p-6 sm:p-8">
+        <p class="eyebrow flex items-center gap-2"><IconoMapa size={14} aria-hidden="true" /> La versión del plan</p>
+        <h3 class="mt-3 text-3xl">{arreglo.tonalidad}</h3>
+        <dl class="mt-5 grid grid-cols-[auto_1fr] gap-x-5 gap-y-2 text-sm">
+          <dt class="text-tenue">Transporte</dt><dd>{textoTransporte(arreglo.transporte)} de la original</dd>
+          <dt class="text-tenue">Compases</dt><dd>{arreglo.compases}</dd>
+          <dt class="text-tenue">Rango</dt><dd class="font-mono">{arreglo.rango.desde}–{arreglo.rango.hasta}</dd>
+        </dl>
+        <ul class="mt-5 flex flex-wrap gap-1.5" aria-label="Notas que pide">
+          {arreglo.notas.map((n) => <li class="rounded-[3px] border border-borde px-2 py-0.5 font-mono text-xs">{n}</li>)}
+        </ul>
+        {arreglo.nota && <p class="mt-5 text-sm leading-relaxed text-tenue">{arreglo.nota}</p>}
+      </article>
+    )}
+
+    {revancha && (
+      <article class="rounded-md border border-peligro/40 bg-superficie p-6 sm:p-8">
+        <p class="eyebrow flex items-center gap-2 !text-peligro"><RotateCcw size={14} aria-hidden="true" /> Revancha · modo difícil</p>
+        <h3 class="mt-3 text-3xl">La original</h3>
+        <p class="mt-3 leading-relaxed text-tenue">{revancha.descripcion}</p>
+        <p class="mt-4 font-mono text-sm">{revancha.tempo}</p>
+        <ul class="mt-4 grid gap-2 text-sm">
+          {revancha.criterios.map((cr) => (
+            <li class="flex gap-2"><Skull size={14} class="mt-1 shrink-0 text-peligro" aria-hidden="true" />{cr}</li>
+          ))}
+        </ul>
+        <p class="mt-5 text-sm text-tenue">
+          Opcional. Se abre en la {zona && <a href={`/niveles/${zona.id}`} class="text-texto underline decoration-borde-fuerte underline-offset-4 hover:decoration-acento">zona {zona.data.orden} · {zona.data.nombre}</a>}
+          {revancha.requiere.length > 0 && (
+            <>, con {revancha.requiere.map((r, i) => (
+              <>{i > 0 && (i === revancha.requiere.length - 1 ? " y " : ", ")}<a href={`/logros#${r.id}`} class="text-texto underline decoration-borde-fuerte underline-offset-4 hover:decoration-acento">{c.logroPorId.get(r.id)?.data.nombre}</a></>
+            ))}</>
+          )}.
+        </p>
+      </article>
+    )}
+  </section>
+)}

@@ -14,13 +14,9 @@
 
 ## 0--. Fase 9 (10 dic 2026): caja de herramientas
 
-Diseño en `docs/diseno-fase-9.md`, **aprobado** el 10 dic 2026. **9a ✅ hecho** (metrónomo en `/herramientas/metronomo` y dentro de la misión, campo `herramienta` en 26 bloques de los días 1–34 y la semana 0). Siguiente: **8c**. Orden: 9a (metrónomo) → 8c → 9b → 9c → 9d → 9e → 9f → 8d → 9g → 9h.
+Diseño en `docs/diseno-fase-9.md`, **aprobado** el 10 dic 2026. **9a ✅ hecho** (metrónomo en `/herramientas/metronomo` y dentro de la misión, campo `herramienta` en 26 bloques de los días 1–34 y la semana 0). **8c ✅ hecho** (ver fase 8). Siguiente: **9b** (trozos en bucle, regla de 3 y transportar dentro de `Partitura`). Orden: 9a (metrónomo) → 8c → 9b → 9c → 9d → 9e → 9f → 8d → 9g → 9h.
 
-## 0--. Fase 9 (10 dic 2026): caja de herramientas
-
-Diseño en `docs/diseno-fase-9.md`, **aprobado** el 10 dic 2026. **9a ✅ hecho** (metrónomo en `/herramientas/metronomo` y dentro de la misión, campo `herramienta` en 26 bloques de los días 1–34 y la semana 0). Siguiente: **8c**. Orden: 9a (metrónomo) → 8c → 9b → 9c → 9d → 9e → 9f → 8d → 9g → 9h.
-
-## 0-. Fase 8 (10 dic 2026): plan más activo (8a y 8b hechos)
+## 0-. Fase 8 (10 dic 2026): plan más activo (8a, 8b y 8c hechos)
 
 Diseño en `docs/diseno-fase-8.md`, **aprobado** el 10 dic 2026 (Always With Me en Do mayor). Pasos 8a–8d en su §10.
 
@@ -28,7 +24,7 @@ Diseño en `docs/diseno-fase-8.md`, **aprobado** el 10 dic 2026 (Always With Me 
 - ✅ **8b (10 dic):** abcjs instalado; isla `Partitura` en `/dias/[n]` y enlace desde el bloque de la misión. Verificado: `astro check`, `auditar` (274 páginas) y las 7 partituras sin avisos de abcjs. El 10 dic, tras reiniciar `pnpm dev` (las colecciones nuevas no se ven hasta reiniciar), el usuario vio `/partituras` y dijo «por ahora todo bien». Si algo falla al usarlo (sonido, tempo, metrónomo, nota iluminada), se revisa entonces.
 - `docs/plan.md` («Cómo practicar una pieza», el libro, la rotación del calentamiento y las clases) pasó a 8d.
 - ✅ **Extra (10 dic): `/partituras`**, las partituras que comparte el usuario (`partituras.json`), con la isla `Partitura`. Primera: *Snowman* (Sia, fragmento), original en Sib menor y transportada a La menor. El usuario decidió publicarlas en la web como cualquier página («hazlo normal»), aunque se le avisó de que *Snowman* tiene derechos de autor. Para añadir otra: leer la imagen (o mejor, un MusicXML), escribir el ABC, comprobarlo con `abcjs.parseOnly` y `pnpm verificar`.
-- **8c (antes del día 29):** días 35–90. **Ojo:** hasta entonces el día 36 sigue diciendo «notas nuevas: Do, Fa y Mi», que ya se aprendieron en las semanas 2–3.
+- ✅ **8c (10 dic):** días 36–90 reescritos: calendario de notas de la fase 8 (Mi5 día 38, Fa#5 43, Sol5 44, La5 51, Fa5 64), Wellerman en Mi menor y Always With Me en Do mayor (transportado el día 64), técnicas de práctica con nombre y meta medible en cada bloque de repertorio, calentamiento que rota, oído, teoría y lectura tocando cada semana, clases sugeridas en los días 48 y 76, y concierto grabado el día 87. **Tope de soplido** respetado (30 min en la semana 6, 35 desde la 7; los días de jefe llevan pausas entre tomas). Cada bloque trae su `herramienta` (178 en total; la misión solo enseña las ya construidas). 6 piezas nuevas en `melodias.json` (Estrellita, Drunken Sailor, La mañana, Canción de cuna, Canon, Gymnopédie nº 1 y Sakura Sakura). *Cielito lindo* se cambió por *Sakura Sakura*: no pude confirmar su melodía sin una fuente fiable. Jefes 1 y 2 con `arreglo` (versión del plan) y `revancha` (original, zona 4), que se ven en `/jefes/[id]` (`VersionesJefe`); regla 4b de `pnpm verificar` (el arreglo cabe en las notas del día del jefe). Logros conservados; se añadieron «Oído afinado» (día 47) y «Luces, cámara…» (día 62) como posibles. Verificado: `verificar`, `astro check`, `auditar` (277 páginas). **Pendiente del visto bueno del usuario.**
 - **8d:** logros nuevos, `/repertorio`, documentación.
 
 ## 0a. Fase 7 (10 dic 2026): plan sin fechas, hecha y aprobada
