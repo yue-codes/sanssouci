@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 // Node entiende TypeScript sencillo: la regla de los descansos vive en un solo sitio.
 import { DIAS_DEL_PLAN, esDiaDeDescanso } from "../src/lib/plan.ts";
-import { notasQueFaltan } from "../src/lib/notas.ts";
+import { notasDeAbc, notasQueFaltan } from "../src/lib/notas.ts";
 
 const leer = (n) => JSON.parse(readFileSync(new URL(`../src/data/${n}.json`, import.meta.url), "utf8"));
 const canciones = leer("canciones");
@@ -70,6 +70,15 @@ for (const d of dias) {
   for (const b of d.bloques.filter((x) => x.melodia)) {
     const m = melodias.find((x) => x.id === b.melodia);
     check(!m || d.numero >= m.desdeDia, `${d.id} propone ${b.melodia}, que no se puede tocar hasta el día ${m?.desdeDia}.`);
+  }
+}
+
+// 5. Tus partituras: que se puedan leer (tonalidad conocida y con notas).
+for (const p of leer("partituras")) {
+  try {
+    check(notasDeAbc(p.abc).length > 0, `${p.id}: la partitura no tiene notas.`);
+  } catch (e) {
+    check(false, `${p.id}: ${e.message}`);
   }
 }
 

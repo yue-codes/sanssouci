@@ -49,6 +49,9 @@ const BASE_ESPANOL: Record<string, number> = { Do: 0, Re: 2, Mi: 4, Fa: 5, Sol: 
 /** Nombre preferido de cada semitono (los bemoles solo donde la flauta los lee así). */
 const NOMBRES = ["Do", "Do#", "Re", "Mib", "Mi", "Fa", "Fa#", "Sol", "Sol#", "La", "Sib", "Si"];
 
+/** Nombres con bemoles, para las piezas en tonalidades con bemoles (Lab4, no Sol#4). */
+const NOMBRES_BEMOL = ["Do", "Reb", "Re", "Mib", "Mi", "Fa", "Solb", "Sol", "Lab", "La", "Sib", "Si"];
+
 /**
  * Número MIDI de una nota escrita en español.
  *
@@ -68,10 +71,12 @@ export function midiDeNota(nombre: string): number {
  * Nombre en español de un número MIDI.
  *
  * @param midi Número MIDI.
+ * @param bemoles Nombrar las teclas negras con bemoles (para tonalidades con bemoles).
  * @example nombreDeNota(70) // → "Sib4"
+ * @example nombreDeNota(68, true) // → "Lab4"
  */
-export function nombreDeNota(midi: number): string {
-  return `${NOMBRES[midi % 12]}${Math.floor(midi / 12) - 1}`;
+export function nombreDeNota(midi: number, bemoles = false): string {
+  return `${(bemoles ? NOMBRES_BEMOL : NOMBRES)[midi % 12]}${Math.floor(midi / 12) - 1}`;
 }
 
 /**
@@ -95,6 +100,9 @@ const ARMADURAS: Record<string, Record<string, number>> = {
   F: { B: -1 }, Dm: { B: -1 }, Gdor: { B: -1 },
   Bb: { B: -1, E: -1 }, Gm: { B: -1, E: -1 },
   Eb: { B: -1, E: -1, A: -1 }, Cm: { B: -1, E: -1, A: -1 },
+  E: { F: 1, C: 1, G: 1, D: 1 }, "C#m": { F: 1, C: 1, G: 1, D: 1 },
+  Ab: { B: -1, E: -1, A: -1, D: -1 }, Fm: { B: -1, E: -1, A: -1, D: -1 },
+  Db: { B: -1, E: -1, A: -1, D: -1, G: -1 }, Bbm: { B: -1, E: -1, A: -1, D: -1, G: -1 },
 };
 
 /** Semitonos desde Do de cada letra ABC. */
@@ -159,6 +167,9 @@ const NOMBRE_TONALIDAD: Record<string, string> = {
   F: "Fa mayor", Dm: "Re menor", Gdor: "Sol dórico",
   Bb: "Sib mayor", Gm: "Sol menor",
   Eb: "Mib mayor", Cm: "Do menor",
+  E: "Mi mayor", "C#m": "Do# menor",
+  Ab: "Lab mayor", Fm: "Fa menor",
+  Db: "Reb mayor", Bbm: "Sib menor",
 };
 
 /**
@@ -174,6 +185,15 @@ export function tonalidadDeAbc(abc: string): string {
 }
 
 /**
+ * ¿La armadura de la partitura lleva bemoles? Sirve para nombrar sus notas como se leen.
+ *
+ * @param abc Partitura en ABC.
+ */
+function conBemoles(abc: string): boolean {
+  return Object.values(ARMADURAS[campoAbc(abc, "K") ?? ""] ?? {}).some((v) => v < 0);
+}
+
+/**
  * Nota más grave y más aguda de una partitura ABC.
  *
  * @param abc Partitura en ABC.
@@ -183,7 +203,8 @@ export function tonalidadDeAbc(abc: string): string {
 export function rangoDeAbc(abc: string): { grave: string; aguda: string } | null {
   const notas = notasDeAbc(abc);
   if (notas.length === 0) return null;
-  return { grave: nombreDeNota(Math.min(...notas)), aguda: nombreDeNota(Math.max(...notas)) };
+  const b = conBemoles(abc);
+  return { grave: nombreDeNota(Math.min(...notas), b), aguda: nombreDeNota(Math.max(...notas), b) };
 }
 
 /**
@@ -197,5 +218,32 @@ export function rangoDeAbc(abc: string): { grave: string; aguda: string } | null
 export function notasQueFaltan(abc: string, dia: number): string[] {
   const sabidas = notasHastaDia(dia);
   const faltan = new Set(notasDeAbc(abc).filter((n) => !sabidas.has(n)));
-  return [...faltan].sort((a, b) => a - b).map(nombreDeNota);
+  return [...faltan].sort((a, b) => a - b).map((n) => nombreDeNota(n, conBemoles(abc)));
+}
+
+/**
+ * Desde qué día del plan se conocen todas las notas de una partitura.
+ *
+ * @param abc Partitura en ABC.
+ * @returns `dia`: el primer día en que cabe (o `null` si pide notas que el plan no enseña);
+ *   `fuera`: esas notas, de grave a agudo.
+ * @example diaEnQueCabe("X:1\nK:G\nG A B c") // → { dia: 12, fuera: [] }
+ */
+export function diaEnQueCabe(abc: string): { dia: number | null; fuera: string[] } {
+  const diaDe = new Map(CALENDARIO_NOTAS.map((n) => [midiDeNota(n.nota), n.dia]));
+  const notas = [...new Set(notasDeAbc(abc))].sort((a, b) => a - b);
+  const fuera = notas.filter((n) => !diaDe.has(n)).map((n) => nombreDeNota(n, conBemoles(abc)));
+  const dia = fuera.length ? null : Math.max(0, ...notas.map((n) => diaDe.get(n)!));
+  return { dia, fuera };
+}
+
+/**
+ * Resumen de una partitura para enseñar bajo su título: tonalidad, compás y rango.
+ *
+ * @param abc Partitura en ABC.
+ * @example detallesDeAbc("X:1\nM:3/4\nK:G\nD G d") // → "Sol mayor · 3/4 · Re4–Re5"
+ */
+export function detallesDeAbc(abc: string): string {
+  const r = rangoDeAbc(abc);
+  return [tonalidadDeAbc(abc), campoAbc(abc, "M"), r && `${r.grave}–${r.aguda}`].filter(Boolean).join(" · ");
 }

@@ -29,7 +29,8 @@ src/
 │   ├── formato.ts     formato para mostrar: duracion, sumarMinutos (puras)
 │   ├── partitura.ts   los 90 días como partitura: componerPartitura (pura, va al navegador)
 │   ├── notas.ts       notas de la flauta (fase 8): CALENDARIO_NOTAS, notasHastaDia, y lectura de ABC:
-│   │                  notasDeAbc, rangoDeAbc, tonalidadDeAbc, notasQueFaltan (puras, sin imports;
+│   │                  notasDeAbc, rangoDeAbc, tonalidadDeAbc, detallesDeAbc, notasQueFaltan,
+│   │                  diaEnQueCabe (puras, sin imports;
 │   │                  las usan los scripts y van al navegador)
 │   ├── arbol.ts       nodos y disposición del árbol: construirNodosArbol, posicionarArbol
 │   ├── supabase.ts    crearClienteServidor, usuarioActual, rutaInterna (solo servidor)
@@ -61,7 +62,7 @@ src/
 │   ├── cuenta/        lo que se ve en /panel, /entrar, /perfil y /contrasena: PantallaPanel;
 │   │                  PantallaCuenta (marco común); TarjetaEntrar + estado-entrar.ts;
 │   │                  TarjetaPerfil; TarjetaContrasena; isla CampoContrasena (mostrar u ocultar)
-│   ├── melodias/      isla Partitura (abcjs: dibuja, toca y sigue las piezas cortas)
+│   ├── melodias/      isla Partitura (abcjs: dibuja, toca y sigue las piezas cortas y tus partituras)
 │   └── sesion/        isla MisionDelDia (cronómetro); ResumenSesion; bloques.ts
 ├── layouts/         Esqueletos de página (Base.astro)
 ├── middleware.ts    Sesión de cada petición de servidor y protección de RUTAS_PRIVADAS
@@ -206,7 +207,8 @@ Instalado el 10 dic 2026 (fase 8): **abcjs**, que dibuja una partitura escrita e
 - **Colores:** se dibuja con `foregroundColor: "currentColor"`, así hereda el color del texto del tema. La nota que suena recibe la clase `nota-sonando` (con `TimingCallbacks`) y se pinta con `[&_.nota-sonando]:text-acento`.
 - **Sonido:** `synth.CreateSynth` con el instrumento 73 (flauta), el tempo elegido (`qpm`) y metrónomo opcional (`drum` + `drumIntro: 1`, con `extraMeasuresAtBeginning: 1` en el cursor para que vayan a la par). El sintetizador se crea al pulsar «Escuchar», porque los navegadores solo dejan sonar audio después de un clic. **El sonido de flauta se descarga de los servidores de abcjs** la primera vez (sin conexión, la partitura se ve pero no suena).
 - **Accesibilidad:** `ariaLabel` en el SVG, detalles en texto, controles con etiqueta y estado en `aria-live`. El texto ABC va en un `<details>` para copiarlo.
-- **`pnpm verificar`** comprueba que cada pieza use solo notas que ya se tocan en su `desdeDia` (`notasQueFaltan`). Para revisar una partitura a mano en Node: `abcjs.parseOnly(abc)[0].warnings`.
+- **Tus partituras** (`src/data/partituras.json`, página `/partituras`): las que comparte el usuario (de una imagen o un MusicXML), pasadas a ABC a mano. Una entrada por versión (original y transportada). No son del plan: la página calcula con `diaEnQueCabe` desde qué día conoce todas sus notas, o cuáles no enseña el plan. Las notas se nombran con bemoles si la armadura los lleva (Lab4, no Sol#4).
+- **`pnpm verificar`** comprueba que cada pieza use solo notas que ya se tocan en su `desdeDia` (`notasQueFaltan`) y que cada partitura se pueda leer (tonalidad en `ARMADURAS`; si llega una nueva, añádela allí y en `NOMBRE_TONALIDAD`). Para revisar una partitura a mano en Node: `abcjs.parseOnly(abc)[0].warnings`.
 
 ## Documentación del código
 

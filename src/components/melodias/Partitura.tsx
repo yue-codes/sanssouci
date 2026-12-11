@@ -13,14 +13,16 @@ interface Props {
   titulo: string;
   /** Autor o procedencia («Beethoven, 1824»). */
   origen: string;
-  /** Día del plan desde el que se puede tocar. */
-  desdeDia: number;
+  /** Texto pequeño encima del título («Pieza corta · desde el día 10»). */
+  etiqueta: string;
   /** Tonalidad, compás y rango ya calculados («Sol mayor · 4/4 · Re4–Re5»). */
   detalles: string;
   /** La partitura en notación ABC. */
   abc: string;
   /** Consejo para tocarla. */
   nota?: string;
+  /** Nivel del título: 3 (dentro de una sección, por defecto) o 2 (en una página que solo tiene partituras). */
+  nivelTitulo?: 2 | 3;
 }
 
 /** Instrumento General MIDI de la flauta (numerado desde 0). */
@@ -58,7 +60,7 @@ function patronMetronomo(tiempos: number): string {
 
 /**
  * @component Partitura (isla: `client:visible`)
- * Una pieza corta del plan: dibuja su partitura (ABC) con **abcjs**, la toca con sonido
+ * Una partitura (una pieza corta del plan o una tuya): dibuja su partitura (ABC) con **abcjs**, la toca con sonido
  * de flauta al tempo que elijas, con metrónomo opcional (con un compás de entrada), e
  * ilumina cada nota mientras suena para que puedas seguirla o tocar encima.
  *
@@ -71,7 +73,8 @@ function patronMetronomo(tiempos: number): string {
  * de notas); los detalles (tonalidad, compás, rango) van en texto; los controles tienen
  * etiqueta y el estado se anuncia con `aria-live`. El texto ABC se puede copiar.
  */
-export default function Partitura({ id, titulo, origen, desdeDia, detalles, abc, nota }: Props) {
+export default function Partitura({ id, titulo, origen, etiqueta, detalles, abc, nota, nivelTitulo = 3 }: Props) {
+  const Titulo = nivelTitulo === 2 ? "h2" : "h3";
   const papel = useRef<HTMLDivElement>(null);
   const tune = useRef<TuneObject | undefined>(undefined);
   const synth = useRef<MidiBuffer | undefined>(undefined);
@@ -191,9 +194,9 @@ export default function Partitura({ id, titulo, origen, desdeDia, detalles, abc,
     <figure id={`pieza-${id}`} class="scroll-mt-24 rounded-md border border-borde bg-superficie p-5 sm:p-7">
       <figcaption>
         <p class="eyebrow flex items-center gap-2">
-          <Music size={13} aria-hidden="true" /> Pieza corta · desde el día {desdeDia}
+          <Music size={13} aria-hidden="true" /> {etiqueta}
         </p>
-        <h3 class="mt-2 text-3xl">{titulo}</h3>
+        <Titulo class="mt-2 text-3xl">{titulo}</Titulo>
         <p class="mt-1 text-sm text-tenue">
           {origen} · <span class="font-mono text-xs">{detalles}</span>
         </p>

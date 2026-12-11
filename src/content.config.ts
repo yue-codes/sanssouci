@@ -201,6 +201,24 @@ const melodias = defineCollection({
   }),
 });
 
+/**
+ * Partituras que comparte el usuario (de imágenes o archivos suyos), pasadas a ABC.
+ * No son del plan: no tienen día ni cuentan para nada; se ven y suenan en /partituras.
+ * Una misma obra puede tener varias versiones (p. ej. original y transportada): una
+ * entrada por versión.
+ */
+const partituras = defineCollection({
+  loader: file("src/data/partituras.json"),
+  schema: z.object({
+    titulo: z.string(),
+    autor: z.string(),
+    /** Qué versión es («Original», «En La menor, transportada…»). */
+    version: z.string(),
+    abc: z.string().regex(/^X:/m).regex(/^K:/m),
+    nota: z.string().optional(),
+  }),
+});
+
 /** Una sesión de práctica genérica (sin fecha): las de la semana tipo. */
 const sesion = z.object({
   titulo: z.string(),
@@ -225,4 +243,4 @@ const semanas = defineCollection({
 });
 
 /** Colecciones que Astro registra (los nombres son los de `getCollection("…")`). */
-export const collections = { rutas, logros, niveles, jefes, canciones, extras, dias, arranque, semanas, melodias };
+export const collections = { rutas, logros, niveles, jefes, canciones, extras, dias, arranque, semanas, melodias, partituras };

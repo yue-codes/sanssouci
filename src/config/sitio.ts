@@ -44,6 +44,7 @@ export const NAVEGACION: readonly EnlaceNavegacion[] = [
   { href: "/calendario", texto: "Calendario" },
   { href: "/canciones", texto: "Canciones" },
   { href: "/repertorio", texto: "Repertorio" },
+  { href: "/partituras", texto: "Partituras" },
   { href: "/logros", texto: "Logros" },
 ];
 

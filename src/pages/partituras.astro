@@ -1,0 +1,58 @@
+---
+/**
+ * Página /partituras: las partituras que comparte el usuario (de una imagen o un
+ * archivo suyo), pasadas a ABC en `src/data/partituras.json`. Cada una se ve, suena
+ * (con tempo y metrónomo) e ilumina la nota que suena, con la misma isla `Partitura`
+ * de las piezas cortas del plan.
+ *
+ * No son del plan: no tienen día. Lo que sí se calcula (`diaEnQueCabe`) es desde qué
+ * día conoces todas sus notas, o qué notas pide que el plan aún no enseña.
+ * Estática: no depende de quién visita.
+ */
+import Base from "@/layouts/Base.astro";
+import Partitura from "@/components/melodias/Partitura";
+import { cargarContenido } from "@/lib/contenido";
+import { diaEnQueCabe, detallesDeAbc } from "@/lib/notas";
+
+const { partituras } = await cargarContenido();
+
+/** Texto de encima del título: desde cuándo la puedes tocar con las notas del plan. */
+function etiqueta(abc: string): string {
+  const { dia, fuera } = diaEnQueCabe(abc);
+  if (dia !== null) return `Tu partitura · cabe en tus notas desde el día ${dia}`;
+  return `Tu partitura · pide ${fuera.length === 1 ? "una nota" : "notas"} que el plan aún no enseña: ${fuera.join(", ")}`;
+}
+---
+
+<Base titulo="Tus partituras" descripcion="Las partituras que compartes, para verlas, escucharlas y tocar encima.">
+  <div class="py-14 sm:py-20">
+    <header class="mb-12 max-w-3xl" data-revelar="hijos">
+      <p class="eyebrow">Para ver, escuchar y tocar encima</p>
+      <h1 class="mt-4 text-5xl leading-[0.95] sm:text-7xl">Tus partituras</h1>
+      <p class="mt-5 max-w-[60ch] text-lg leading-relaxed text-tenue">
+        Las partituras que compartes (una imagen o un archivo de MuseScore), pasadas a texto.
+        Escúchala, baja el tempo y toca encima: la nota que suena se ilumina.
+      </p>
+    </header>
+
+    {partituras.length === 0 ? (
+      <p class="text-tenue">Aún no hay ninguna.</p>
+    ) : (
+      <div class="grid max-w-4xl gap-8">
+        {partituras.map((p) => (
+          <Partitura
+            client:visible
+            id={p.id}
+            titulo={p.data.titulo}
+            origen={`${p.data.autor} · ${p.data.version}`}
+            etiqueta={etiqueta(p.data.abc)}
+            detalles={detallesDeAbc(p.data.abc)}
+            abc={p.data.abc}
+            nota={p.data.nota}
+            nivelTitulo={2}
+          />
+        ))}
+      </div>
+    )}
+  </div>
+</Base>

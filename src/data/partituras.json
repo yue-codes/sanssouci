@@ -1,0 +1,18 @@
+[
+  {
+    "id": "snowman-la-menor",
+    "titulo": "Snowman (fragmento)",
+    "autor": "Sia",
+    "version": "En La menor, transportada medio tono abajo para tocarla con menos alteraciones",
+    "abc": "X:1\nT:Snowman (fragmento)\nC:Sia\nM:3/4\nL:1/4\nQ:1/4=210\nK:Am\nE E ^G | B (d e) | B c d | c B A | A G B | d e f | d e f | e d c |\nc E ^G | B (d e) | B c d | c B A | A e2- | e d2- | d f2- | f e2- | e G ^G |\nA c e | c G ^G | B e d- | d c A | c d e | c G A | c e d- | d G ^G |\nA c e | c G ^G | B e d- | d c A | c d e | c G A | c e Hd |]",
+    "nota": "La versión para ti: de Mi4 a Fa5 y solo una alteración (Sol#). El original va a ♩ = 210; practícala a 100 o menos."
+  },
+  {
+    "id": "snowman-original",
+    "titulo": "Snowman (fragmento)",
+    "autor": "Sia",
+    "version": "Original, en Si♭ menor (5 bemoles)",
+    "abc": "X:1\nT:Snowman (fragmento)\nC:Sia\nM:3/4\nL:1/4\nQ:1/4=210\nK:Bbm\nF F =A | c (e f) | c d e | d c B | B A c | e f g | e f g | f e d |\nd F =A | c (e f) | c d e | d c B | B f2- | f e2- | e g2- | g f2- | f A =A |\nB d f | d A =A | c f e- | e d B | d e f | d A B | d f e- | e A =A |\nB d f | d A =A | c f e- | e d B | d e f | d A B | d f He |]",
+    "nota": "Tu partitura venía con sostenidos y bemoles mezclados (La# y La♭, Re# y Mi♭); aquí está escrita en su tonalidad real y suena igual. En los compases 17, 19, 25 y 27 leí «La♭ → La natural»: compáralo con la canción."
+  }
+]
