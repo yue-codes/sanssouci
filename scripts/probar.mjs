@@ -10,8 +10,9 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { compasesDeAbc, extraerCompases, tonalidadTranspuesta } from "../src/lib/abc.ts";
-import { diaEnQueCabe, midiDeNota, notasDeAbc, notasHastaDia, rangoDeAbc } from "../src/lib/notas.ts";
+import { CALENDARIO_NOTAS, diaEnQueCabe, midiDeNota, nombreDeNota, notasDeAbc, notasHastaDia, rangoDeAbc } from "../src/lib/notas.ts";
 import { SEMITONOS_INTERVALO, abcDeNegras, azar, intervaloAleatorio, letraAbc, melodiaPrimeraVista, notaAbcExplicita, notasNaturales, serieDeNotas } from "../src/lib/ejercicios.ts";
+import { LLAVES, describirDigitacion, digitacionDe } from "../src/lib/digitaciones.ts";
 import { PLANTILLA_ABC, TECLAS_FIGURAS, TECLAS_NOTAS, archivoDeBorrador, insertarEn, tituloDeBorrador } from "../src/lib/borradores.ts";
 import { cuandoSeGrabo, extensionDeTipo, formatoDeGrabacion, nombreDeArchivo, tamanoLegible, tomaDelDia, tomasSinEscuchar } from "../src/lib/tomas.ts";
 import { SIN_NOTA_LARGA, detectarAltura, frecuenciaDeNota, juicioDeCents, notaDeFrecuencia, segundosSostenidos, seguirNotaLarga } from "../src/lib/afinacion.ts";
@@ -324,5 +325,33 @@ test("insertarEn sustituye lo seleccionado y deja el cursor detrás", () => {
   assert.deepEqual(insertarEn("C2 D2 E2", 3, 5, "F4"), { texto: "C2 F4 E2", cursor: 5 });
   assert.equal(archivoDeBorrador("X:1\nT:Isabella: frase 1\nK:C"), "Isabella frase 1.abc");
   assert.equal(archivoDeBorrador("X:1\nK:C"), "Sin título.abc");
+});
+
+// ─── Digitaciones (9g) ──────────────────────────────────────────────────────────────
+
+test("digitaciones: notas válidas, sin repetir, todas las del medio tono de Do4 a Do#6 y llaves conocidas", () => {
+  const datos = leer("digitaciones");
+  const midis = datos.map((d) => midiDeNota(d.nota));
+  assert.deepEqual(midis, Array.from({ length: 26 }, (_, i) => 60 + i), "de Do4 a Do#6, en orden y sin huecos");
+  for (const d of datos) {
+    // Se buscan por el nombre que da nombreDeNota (al tocar una nota de la partitura).
+    assert.equal(nombreDeNota(midiDeNota(d.nota)), d.nota);
+    assert.equal(digitacionDe(datos, d.nota), d);
+    for (const l of d.llaves) assert.ok(l in LLAVES, `${d.nota}: llave desconocida «${l}»`);
+    assert.equal(new Set(d.llaves).size, d.llaves.length, `${d.nota}: llave repetida`);
+    // Un pulgar a la vez, y el meñique derecho en una sola llave.
+    assert.ok(!(d.llaves.includes("pulgar") && d.llaves.includes("pulgar-sib")), d.nota);
+    assert.ok(d.llaves.filter((l) => ["re-sostenido", "do-sostenido-grave", "do-grave"].includes(l)).length <= 1, d.nota);
+  }
+  // Cada nota del calendario del plan tiene su digitación.
+  for (const n of CALENDARIO_NOTAS) assert.ok(digitacionDe(datos, nombreDeNota(midiDeNota(n.nota))), n.nota);
+});
+
+test("la segunda octava repite los dedos de la primera, salvo Re5 y Mib5", () => {
+  const datos = leer("digitaciones");
+  const de = (midi) => datos.find((d) => midiDeNota(d.nota) === midi).llaves.join();
+  for (let m = midiDeNota("Mi5"); m <= midiDeNota("Do#6"); m++) assert.equal(de(m), de(m - 12), nombreDeNota(m));
+  assert.notEqual(de(midiDeNota("Re5")), de(midiDeNota("Re4")));
+  assert.equal(describirDigitacion([]), "todo abierto");
 });
 

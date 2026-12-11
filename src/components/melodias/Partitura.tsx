@@ -4,7 +4,10 @@ import { Check, LoaderCircle, Minus, Music, Plus, Repeat, Square, X } from "luci
 import type { AbcElem, MidiBuffer, NoteTimingEvent, TimingCallbacks, TuneObject } from "abcjs";
 import { activarAudio } from "@/lib/audio/contexto";
 import { compasesDeAbc, extraerCompases, tonalidadTranspuesta, type Compas, type Trozo } from "@/lib/abc";
-import { campoAbc, diaEnQueCabe, rangoDeAbc } from "@/lib/notas";
+import { campoAbc, diaEnQueCabe, nombreDeNota, rangoDeAbc } from "@/lib/notas";
+import { digitacionDe, type Digitacion } from "@/lib/digitaciones";
+import DIGITACIONES from "@/data/digitaciones.json";
+import FlautaDigitacion from "@/components/herramientas/FlautaDigitacion";
 import { cargarAbcjs } from "@/lib/cargar-abcjs";
 
 interface Props {
@@ -87,6 +90,7 @@ const claveMemoria = (id: string, desde: number, hasta: number) => `sanssouci:tr
  *   tempo sube 4, con un fallo baja 4. El navegador recuerda a qué tempo llegaste en cada trozo.
  * - **Transportar:** sube o baja por semitonos; dice la tonalidad nueva, el rango y desde
  *   qué día del plan caben sus notas.
+ * - **Digitación** (9g): al tocar una nota, su digitación aparece debajo (`PanelDigitacion`).
  *
  * El dibujo y el sonido solo existen en el navegador: abcjs se importa dentro de un
  * `useEffect`. El sonido de flauta se descarga la primera vez que le das a «Escuchar».
@@ -123,6 +127,8 @@ export default function Partitura({ id, titulo, origen, etiqueta, detalles, abc,
   const trozo = useSignal<{ desde: number; hasta: number } | null>(null);
   const bucle = useSignal(true);
   const limpias = useSignal(0);
+  /** Nota que tocaste en la partitura (su nombre, «Sol4»), para enseñar su digitación. */
+  const notaTocada = useSignal<string | null>(null);
   const pasadas = useSignal(0);
 
   const tempoMax = Math.max(160, tempoOriginal);
@@ -181,6 +187,9 @@ export default function Partitura({ id, titulo, origen, etiqueta, detalles, abc,
 
   /** Clic en una figura: el primero elige su compás; el segundo, si el trozo tiene uno solo, lo alarga. */
   function alTocarNota(elemento: AbcElem) {
+    // La altura que suena (abcjs no la transporta: el transporte va aparte, como en el audio).
+    const altura = (elemento as AbcElem & { midiPitches?: { pitch: number }[] }).midiPitches?.[0]?.pitch;
+    if (altura !== undefined) notaTocada.value = nombreDeNota(altura + transporte.value);
     const n = elemento.startChar !== undefined ? compasEn(elemento.startChar) : undefined;
     if (n === undefined) return;
     const r = trozo.value;
@@ -208,6 +217,8 @@ export default function Partitura({ id, titulo, origen, etiqueta, detalles, abc,
           selectionColor: "currentColor",
         });
         tune.current = t;
+        // Calcula la altura de cada nota (para la digitación al tocarla); no suena nada.
+        t.setUpAudio({});
         const anacrusa = t.getPickupLength() > 0;
         compases.current = compasesDeAbc(base, anacrusa);
         totalCompases.value = compases.current.length;
@@ -396,6 +407,7 @@ export default function Partitura({ id, titulo, origen, etiqueta, detalles, abc,
         ref={papel}
         class="mt-5 text-texto [&_.abcjs-note]:cursor-pointer [&_.compas-elegido]:text-resalte [&_.nota-sonando]:!text-acento [&_svg]:w-full"
       />
+      {notaTocada.value && <PanelDigitacion nota={notaTocada.value} alCerrar={() => (notaTocada.value = null)} />}
       {/* Copia invisible del trozo que suena (abcjs necesita dibujarla para medir sus tiempos). */}
       <div ref={papelTrozo} class="pointer-events-none absolute -left-[9999px] w-[600px] opacity-0" aria-hidden="true" />
 
@@ -530,5 +542,38 @@ export default function Partitura({ id, titulo, origen, etiqueta, detalles, abc,
         <pre class="mt-2 overflow-x-auto rounded-[3px] bg-fondo p-3 font-mono text-xs leading-relaxed">{abc}</pre>
       </details>
     </figure>
+  );
+}
+
+interface PropsPanelDigitacion {
+  /** Nota tocada en la partitura («Sol4»). */
+  nota: string;
+  alCerrar: () => void;
+}
+
+/**
+ * @component PanelDigitacion (dentro de `Partitura`)
+ * La digitación de la nota que tocaste en la partitura (fase 9g). Si aún no está en los datos
+ * (la tercera octava), lo dice.
+ */
+function PanelDigitacion({ nota, alCerrar }: PropsPanelDigitacion) {
+  const d = digitacionDe(DIGITACIONES as Digitacion[], nota);
+  return (
+    <div class="mt-4 rounded-md border border-borde bg-fondo/60 p-4" role="status">
+      <div class="flex items-baseline justify-between gap-3">
+        <p class="eyebrow">Digitación de {nota}</p>
+        <button type="button" onClick={alCerrar} class="text-xs text-tenue underline hover:text-texto">
+          Cerrar
+        </button>
+      </div>
+      {d ? (
+        <FlautaDigitacion digitacion={d} class="mt-2 max-w-md" />
+      ) : (
+        <p class="mt-2 text-sm text-tenue">Aún no está en la tabla (llega con la tercera octava).</p>
+      )}
+      <a href="/herramientas/digitaciones" class="mt-2 inline-block text-xs text-acento hover:text-acento-claro">
+        Tabla de digitaciones →
+      </a>
+    </div>
   );
 }

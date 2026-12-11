@@ -1,0 +1,308 @@
+[
+  {
+    "id": "do4",
+    "nota": "Do4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "d1",
+      "d2",
+      "d3",
+      "do-grave"
+    ],
+    "consejo": "Toda la flauta cerrada: el meñique derecho baja al rodillo de Do grave. Aire lento y abundante."
+  },
+  {
+    "id": "do-sostenido4",
+    "nota": "Do#4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "d1",
+      "d2",
+      "d3",
+      "do-sostenido-grave"
+    ],
+    "consejo": "Como Do4, pero el meñique derecho en el rodillo de Do#."
+  },
+  {
+    "id": "re4",
+    "nota": "Re4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "d1",
+      "d2",
+      "d3"
+    ],
+    "consejo": "Todos los dedos abajo y el meñique derecho levantado (sin la llave de Re#): es la única nota grave sin ella."
+  },
+  {
+    "id": "mib4",
+    "nota": "Mib4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "d1",
+      "d2",
+      "d3",
+      "re-sostenido"
+    ]
+  },
+  {
+    "id": "mi4",
+    "nota": "Mi4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "d1",
+      "d2",
+      "re-sostenido"
+    ]
+  },
+  {
+    "id": "fa4",
+    "nota": "Fa4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "d1",
+      "re-sostenido"
+    ]
+  },
+  {
+    "id": "fa-sostenido4",
+    "nota": "Fa#4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "d3",
+      "re-sostenido"
+    ],
+    "consejo": "Con el anular derecho, no con el medio."
+  },
+  {
+    "id": "sol4",
+    "nota": "Sol4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "re-sostenido"
+    ]
+  },
+  {
+    "id": "sol-sostenido4",
+    "nota": "Sol#4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "sol-sostenido",
+      "re-sostenido"
+    ],
+    "consejo": "El meñique izquierdo pulsa la llave de Sol#."
+  },
+  {
+    "id": "la4",
+    "nota": "La4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "re-sostenido"
+    ]
+  },
+  {
+    "id": "sib4",
+    "nota": "Sib4",
+    "llaves": [
+      "pulgar-sib",
+      "i1",
+      "re-sostenido"
+    ],
+    "consejo": "Con el pulgar en la palanca de Sib (palanca Briccialdi). Otra forma: pulgar normal, índice izquierdo e índice derecho."
+  },
+  {
+    "id": "si4",
+    "nota": "Si4",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "re-sostenido"
+    ]
+  },
+  {
+    "id": "do5",
+    "nota": "Do5",
+    "llaves": [
+      "i1",
+      "re-sostenido"
+    ],
+    "consejo": "El pulgar se levanta. Solo el índice izquierdo y el meñique derecho."
+  },
+  {
+    "id": "do-sostenido5",
+    "nota": "Do#5",
+    "llaves": [
+      "re-sostenido"
+    ],
+    "consejo": "Casi todo abierto: suele salir débil y algo baja de afinación. Cuida el aire y compruébala con el afinador."
+  },
+  {
+    "id": "re5",
+    "nota": "Re5",
+    "llaves": [
+      "pulgar",
+      "i2",
+      "i3",
+      "d1",
+      "d2",
+      "d3"
+    ],
+    "consejo": "Como Re4, pero con el índice izquierdo levantado. Sin la llave de Re#."
+  },
+  {
+    "id": "mib5",
+    "nota": "Mib5",
+    "llaves": [
+      "pulgar",
+      "i2",
+      "i3",
+      "d1",
+      "d2",
+      "d3",
+      "re-sostenido"
+    ],
+    "consejo": "Como Re5 y con la llave de Re# (meñique derecho)."
+  },
+  {
+    "id": "mi5",
+    "nota": "Mi5",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "d1",
+      "d2",
+      "re-sostenido"
+    ],
+    "consejo": "La misma digitación que Mi4, con el aire más rápido y dirigido un poco más arriba (segunda octava)."
+  },
+  {
+    "id": "fa5",
+    "nota": "Fa5",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "d1",
+      "re-sostenido"
+    ],
+    "consejo": "La misma digitación que Fa4, con el aire más rápido y dirigido un poco más arriba (segunda octava)."
+  },
+  {
+    "id": "fa-sostenido5",
+    "nota": "Fa#5",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "d3",
+      "re-sostenido"
+    ],
+    "consejo": "La misma digitación que Fa#4, con el aire más rápido y dirigido un poco más arriba (segunda octava)."
+  },
+  {
+    "id": "sol5",
+    "nota": "Sol5",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "re-sostenido"
+    ],
+    "consejo": "La misma digitación que Sol4, con el aire más rápido y dirigido un poco más arriba (segunda octava)."
+  },
+  {
+    "id": "sol-sostenido5",
+    "nota": "Sol#5",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "i3",
+      "sol-sostenido",
+      "re-sostenido"
+    ],
+    "consejo": "La misma digitación que Sol#4, con el aire más rápido y dirigido un poco más arriba (segunda octava)."
+  },
+  {
+    "id": "la5",
+    "nota": "La5",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "i2",
+      "re-sostenido"
+    ],
+    "consejo": "La misma digitación que La4, con el aire más rápido y dirigido un poco más arriba (segunda octava)."
+  },
+  {
+    "id": "sib5",
+    "nota": "Sib5",
+    "llaves": [
+      "pulgar-sib",
+      "i1",
+      "re-sostenido"
+    ],
+    "consejo": "La misma digitación que Sib4, con el aire más rápido y dirigido un poco más arriba (segunda octava)."
+  },
+  {
+    "id": "si5",
+    "nota": "Si5",
+    "llaves": [
+      "pulgar",
+      "i1",
+      "re-sostenido"
+    ],
+    "consejo": "La misma digitación que Si4, con el aire más rápido y dirigido un poco más arriba (segunda octava)."
+  },
+  {
+    "id": "do6",
+    "nota": "Do6",
+    "llaves": [
+      "i1",
+      "re-sostenido"
+    ],
+    "consejo": "La misma digitación que Do5, con el aire más rápido y dirigido un poco más arriba (segunda octava)."
+  },
+  {
+    "id": "do-sostenido6",
+    "nota": "Do#6",
+    "llaves": [
+      "re-sostenido"
+    ],
+    "consejo": "La misma digitación que Do#5, con el aire más rápido y dirigido un poco más arriba (segunda octava)."
+  }
+]

@@ -1,0 +1,62 @@
+---
+/**
+ * Página /herramientas/digitaciones: la tabla de digitaciones (fase 9g), de Do4 a Do#6, en
+ * dos grupos (registro grave y segunda octava), con el día del plan en que aprendes cada
+ * nota. Los dibujos (`FlautaDigitacion`) se pintan al compilar: sin JavaScript. Dentro de
+ * cada partitura, tocar una nota enseña la suya.
+ */
+import { TriangleAlert } from "lucide-preact";
+import Base from "@/layouts/Base.astro";
+import MigasDePan from "@/components/ui/MigasDePan.astro";
+import FlautaDigitacion from "@/components/herramientas/FlautaDigitacion";
+import DIGITACIONES from "@/data/digitaciones.json";
+import type { Digitacion } from "@/lib/digitaciones";
+import { CALENDARIO_NOTAS, midiDeNota } from "@/lib/notas";
+
+const datos = DIGITACIONES as Digitacion[];
+const diaDe = new Map(CALENDARIO_NOTAS.map((n) => [midiDeNota(n.nota), n.dia]));
+// Re5 empieza la segunda octava: desde ahí se sopla más rápido con (casi) los mismos dedos.
+const grupos = [
+  { titulo: "Registro grave", texto: "De Do4 a Do#5.", notas: datos.filter((d) => midiDeNota(d.nota) < midiDeNota("Re5")) },
+  { titulo: "Segunda octava", texto: "De Re5 a Do#6: casi todas con los dedos de la octava de abajo y el aire más rápido.", notas: datos.filter((d) => midiDeNota(d.nota) >= midiDeNota("Re5")) },
+];
+---
+
+<Base titulo="Digitaciones" descripcion="Tabla de digitaciones de la flauta traversa (sistema Boehm), de Do4 a Do#6.">
+  <div class="py-10 sm:py-14">
+    <MigasDePan items={[{ texto: "Herramientas", href: "/herramientas" }, { texto: "Digitaciones" }]} />
+    <h1 class="mt-6 text-5xl sm:text-6xl">Digitaciones</h1>
+    <p class="mt-4 max-w-[60ch] text-tenue">
+      Sistema Boehm con pata de Do, como tu FL-430 (los agujeros abiertos, con los tapones puestos). Las llaves llenas son las
+      que pulsas. En cualquier partitura de la web, toca una nota y verás la suya.
+    </p>
+    <p class="mt-4 flex max-w-[60ch] items-start gap-2 rounded-md border border-resalte/40 p-3 text-sm">
+      <TriangleAlert size={16} class="mt-0.5 shrink-0 text-resalte" aria-hidden="true" />
+      <span>
+        Son las digitaciones estándar, <strong>por contrastar con la tabla del libro de Trevor Wye</strong> cuando lo tengas. Si
+        alguna no coincide, manda el libro. La tercera octava llega después.
+      </span>
+    </p>
+
+    {grupos.map((g, i) => (
+      <section class="mt-12" aria-labelledby={`grupo-${i}`}>
+        <h2 id={`grupo-${i}`} class="text-3xl">{g.titulo}</h2>
+        <p class="mt-1 text-sm text-tenue">{g.texto}</p>
+        <ul class="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+          {g.notas.map((d) => {
+            const dia = diaDe.get(midiDeNota(d.nota));
+            return (
+              <li id={d.id} class="scroll-mt-24 rounded-md border border-borde bg-superficie p-4">
+                <p class="flex items-baseline justify-between gap-3">
+                  <span class="font-mono text-2xl">{d.nota}</span>
+                  {dia && <a href={`/dias/${dia}`} class="font-mono text-xs text-acento hover:text-acento-claro">día {dia}</a>}
+                </p>
+                <FlautaDigitacion digitacion={d} class="mt-3" />
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

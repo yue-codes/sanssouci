@@ -147,7 +147,7 @@ Lo más probable es que practique con el teléfono en el atril:
 | **9e** ✅ | **Lectura de notas** y **primera vista**. | Los tests de lectura (días 1, 6, 13, 19, 27) |
 | **9f** ✅ | **Intervalos** y **dictado**. | Oído desde el día 9 |
 | **8d** | (De la fase 8.) Logros nuevos, piezas en `/repertorio`, `docs/plan.md`. | — |
-| **9g** | **Digitaciones** (datos contrastados con el libro) y clic en nota. | Cuando tenga el libro |
+| **9g** ✅ | **Digitaciones** (datos contrastados con el libro) y clic en nota. Hecho el 11 dic con las digitaciones estándar (Do4–Do#6), **por contrastar con el libro**; la tercera octava, cuando esté. | Cuando tenga el libro |
 | **9h** ✅ | **Editor de transcripción.** | Transcripción semanal |
 
 Al terminar cada paso: `pnpm verificar`, `pnpm probar`, `pnpm astro check`, `pnpm auditar` y prueba en `pnpm dev` (el usuario, o yo si me lo pide).
