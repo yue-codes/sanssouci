@@ -857,5 +857,39 @@
     ],
     "descripcion": "Aguantar una obra larga sin perder el sonido.",
     "criterio": "8 min o más seguidos (una obra o varias piezas) sin perder sonido ni afinación al final, grabados."
+  },
+  {
+    "id": "logro-cancionero-1",
+    "nombre": "Cancionero I",
+    "categoria": "repertorio",
+    "nivelSugerido": "nivel-1",
+    "requiere": [
+      "logro-primera-pieza"
+    ],
+    "descripcion": "Seis piezas cortas del plan tocadas completas: tu primer cancionero.",
+    "criterio": "6 piezas cortas distintas, cada una completa y sin pararte al tempo del plan, con su toma grabada y escuchada al día siguiente."
+  },
+  {
+    "id": "logro-cancionero-2",
+    "nombre": "Cancionero II",
+    "categoria": "repertorio",
+    "nivelSugerido": "nivel-2",
+    "requiere": [
+      "logro-cancionero-1"
+    ],
+    "descripcion": "Doce piezas cortas del plan tocadas completas.",
+    "criterio": "12 piezas cortas distintas, cada una completa y sin pararte al tempo del plan, con su toma grabada. Las piezas cortas no cuentan para «Repertorio de cinco»."
+  },
+  {
+    "id": "logro-transportista",
+    "nombre": "Transportista",
+    "categoria": "teoria",
+    "nivelSugerido": "nivel-1",
+    "requiere": [
+      "logro-armaduras",
+      "logro-primera-pieza"
+    ],
+    "descripcion": "Pasar una partitura a otra tonalidad y tocarla.",
+    "criterio": "Una partitura transportada (en MuseScore o con «Transportar» de la web) a una tonalidad que cabe en tus notas, con su armadura nueva bien escrita, y tocada completa en la flauta."
   }
 ]

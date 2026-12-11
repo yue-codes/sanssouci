@@ -401,6 +401,7 @@ Jefe final. Tema y variaciones de Paganini, en la versión de Jasmine Choi.
 | Círculo de quintas | Identificar 10 armaduras al azar (hasta 4 alteraciones) sin errores. | Pradera del Silencio | Arquitecto de escalas |
 | Medir distancias | 10 intervalos al azar, al menos 9 correctos. | Pradera del Silencio | Clave de sol |
 | Lado menor | Escribir la relativa menor y sus 3 formas para 4 tonalidades. | Bosque de las Escalas | Círculo de quintas |
+| Transportista | Una partitura transportada (en MuseScore o con «Transportar» de la web) a una tonalidad que cabe en tus notas, con su armadura nueva bien escrita, y tocada completa en la flauta. | Valle del Primer Aliento | Círculo de quintas, Primera pieza |
 
 ### Respiracion
 
@@ -509,3 +510,5 @@ Jefe final. Tema y variaciones de Paganini, en la versión de Jasmine Choi.
 | Repertorio de cinco | 5 piezas tocables completas. | Bosque de las Escalas | Primera pieza |
 | Repertorio de diez | 10 piezas tocables completas. | Ciudad del Ritmo | Repertorio de cinco |
 | De memoria | Una pieza completa de memoria. | Bosque de las Escalas | Primera pieza |
+| Cancionero I | 6 piezas cortas distintas, cada una completa y sin pararte al tempo del plan, con su toma grabada y escuchada al día siguiente. | Valle del Primer Aliento | Primera pieza |
+| Cancionero II | 12 piezas cortas distintas, cada una completa y sin pararte al tempo del plan, con su toma grabada. Las piezas cortas no cuentan para «Repertorio de cinco». | Aldea de las Melodías | Cancionero I |

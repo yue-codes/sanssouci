@@ -1,6 +1,6 @@
 # Fase 8: un plan más activo
 
-> Propuesta del 10 dic 2026, **aprobada por el usuario el mismo día** («4 si»). Nace del análisis del plan de 90 días: es realista, pero lento en la flauta y pasivo en cómo se practica. **Pasos 8a y 8b hechos** (§10); lo demás, pendiente.
+> Propuesta del 10 dic 2026, **aprobada por el usuario el mismo día** («4 si»). Nace del análisis del plan de 90 días: es realista, pero lento en la flauta y pasivo en cómo se practica. **Fase terminada** (8a–8d, §10; 8d el 11 dic 2026).
 > **Urgente:** su día 1 es el viernes 11 dic. Los días 1–4 no cambian; lo primero que cambia es el día 8 (viernes 18 dic), así que los pasos 8a y 8b deben estar listos antes.
 
 ## Decisiones del usuario (10 dic 2026)
@@ -158,11 +158,11 @@ Sugeridas, no obligatorias: **días 15–20** (embocadura y postura recién empe
 | **8a** ✅ (10 dic) | `notas.ts` (calendario + lector de ABC), colección `melodias` con 7 piezas (semanas 2–5), campo `melodia` en los bloques, regla 4 de `verificar`, días 8–34 reescritos (5, 6 y 27 sin cambios), temario de la zona 0, `docs/piezas-cortas.md` generado. | **Antes del día 8** (18 dic) |
 | **8b** ✅ (10 dic) | Isla `Partitura` con abcjs en `/dias/[n]` (dibuja, toca con sonido de flauta, tempo y metrónomo, ilumina la nota que suena; enlace desde el bloque de la misión). `docs/plan.md` («Cómo practicar», libro, calentamiento) pasa a 8d. | Antes del día 8 |
 | **8c** ✅ (10 dic) | Días 36–90, piezas de las semanas 6–12, `arreglo` y `revancha` en los jefes (`VersionesJefe` en `/jefes/[id]`), regla 4b de `verificar`. Bloques ya con `herramienta` (fase 9). | Antes del día 29 |
-| **8d** | Logros nuevos, lista de piezas en `/repertorio`, `generar-docs`, `CLAUDE.md`, hoja de ruta y auditoría. | Antes del día 36 |
+| **8d** ✅ (11 dic) | Logros nuevos, lista de piezas en `/repertorio`, `generar-docs`, `CLAUDE.md`, hoja de ruta y auditoría. | Antes del día 36 |
 
 ## 11. Preguntas abiertas
 
 1. ~~Always With Me para el jefe~~ → **Do mayor** (decidido el 10 dic).
 2. ~~abcjs~~ → **sí** (10 dic).
 3. **Video de referencia de Wellerman:** aún no lo tiene; mientras, el jefe sigue con el clip actual.
-4. ¿Las piezas cortas cuentan para los logros de piezas de la zona 3 («Repertorio de cinco»)? Propuesta: **no**; tienen sus propios logros («Cancionero»), para que la zona 3 siga pidiendo piezas de su nivel.
+4. ~~¿Las piezas cortas cuentan para «Repertorio de cinco»?~~ → **no** (8d, según la propuesta): tienen sus propios logros («Cancionero I y II»), para que la zona 3 siga pidiendo piezas de su nivel. Si prefieres que cuenten, es cambiar el criterio de «Cancionero II».

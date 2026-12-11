@@ -38,7 +38,7 @@ Sustituye al «el maestro lo aprueba». Úsalo para cada logro de sonido, técni
 
 **Lo que sí conviene hacer con alguien** (con honestidad: hay cosas que no se ven solo):
 - **Revisión de la flauta por un técnico** de instrumentos de viento, o por la tienda, **dentro del plazo de devolución** (logro «Flauta revisada»). Una fuga en una zapatilla no la detecta un principiante.
-- **Opcional, muy recomendable:** una **clase suelta de chequeo** (presencial o en línea) en las primeras semanas con flauta, y otra cada 2 o 3 meses (logro «Clase de chequeo»). Los vicios de embocadura y postura son los más difíciles de quitar después.
+- **Opcional, muy recomendable:** una **clase suelta de chequeo** (presencial o en línea), tal vez una al mes (logro «Clase de chequeo»). Los vicios de embocadura y postura son los más difíciles de quitar después. El plan las sugiere sin depender de ellas: la más valiosa, entre los **días 15 y 20** (embocadura y postura recién empezadas); luego hacia los **días 48 y 76**. Lleva a cada una tu video más reciente, el cuaderno y 3 preguntas concretas (abajo, «Si tomas una clase suelta de chequeo»). Lo que diga esa persona manda sobre el plan.
 
 ### Estudios por defecto
 
@@ -62,6 +62,31 @@ Sin maestro, el plan elige los estudios. Gariboldi, Köhler y Andersen son de do
 | Estudios | Digitación en la flauta, sin soplar | Ejercicios y lectura |
 | Repertorio | Transcribir de oído con la guitarra | Piezas de tu lista |
 
+### Cómo practicar una pieza
+
+Cada bloque de repertorio del plan nombra **una técnica** y **una meta medible** («compases 1–4 a ♩ = 60, 3 veces limpias»). Las técnicas:
+
+| Técnica | Qué es | En la web |
+|---|---|---|
+| **Trozos** | 2 compases, no la pieza entera. Unes un trozo con el siguiente cuando los dos salen. | Toca una nota de la partitura y suena su compás en bucle |
+| **Regla de 3** | 3 tomas limpias seguidas → subes 4 bpm. Un error → bajas 4. | Botones «Limpia» y «Fallé» del trozo; recuerda tu tempo |
+| **Desde el final** | Aprendes el último trozo primero y vas hacia atrás: el final se ensaya más y llegas seguro. | Elige los últimos compases como trozo |
+| **Cantar antes de tocar** | Cantas la frase con el nombre de las notas. Si no la cantas, no la tienes en la cabeza. | «Escuchar» en la partitura |
+| **Dedos sin aire** | Digitas mientras cantas. No gasta labio: sirve cuando el labio ya está cansado. | — |
+| **Toma del día** | Una toma de 1 min, grabada y escuchada **al día siguiente** (el protocolo de autoevaluación). | Grabadora; el panel te recuerda las tomas sin escuchar |
+
+Las **piezas cortas** (una por semana desde el día 10, lista en [piezas-cortas.md](piezas-cortas.md) y en `/repertorio`) son melodías de dominio público escritas para las notas que tienes esa semana. Seis completas te dan «Cancionero I» y doce, «Cancionero II». No cuentan para «Repertorio de cinco»: la zona 3 sigue pidiendo piezas de su nivel.
+
+**Calentamiento que rota** (en vez de repetir siempre lo mismo):
+
+| Ejercicio | Desde |
+|---|---|
+| Notas largas descendentes con el mismo color de sonido (Trevor Wye y Moyse) | semana 2 |
+| Melodía lenta cuidando solo el sonido (la pieza de la semana, muy despacio) | semana 3 |
+| Crescendo y diminuendo sin que se mueva la afinación | semana 6 |
+| «Afinador a ciegas»: tocas, dices si estás alto o bajo y luego miras | semana 7 |
+| Bajar y subir la afinación solo con el ángulo del aire, sin mover los dedos | semana 8 |
+
 ### Cuidar el cuerpo
 
 - **Las primeras semanas con flauta, sopla en bloques de 3 a 5 min con descansos.** Marearse al principio es normal (hiperventilación): para, respira normal y sigue cuando se te pase.
@@ -79,6 +104,8 @@ Sin maestro, el plan elige los estudios. Gariboldi, Köhler y Andersen son de do
 ## 2. Grabación
 
 Grabar es parte de cada jefe: el video es la prueba de la victoria. El equipo (cámara, micrófono, ajustes) **queda fuera de este plan**: lo investigas por tu cuenta.
+
+La web trae una **grabadora** (`/herramientas/grabadora`, y dentro de cada bloque que pide grabar): audio o video, con un medidor que avisa si el sonido satura. Las tomas se guardan **solo en tu navegador**; descarga las que quieras conservar o subir a YouTube.
 
 ---
 
@@ -140,12 +167,13 @@ Lleva la flauta, tu cuaderno y un video reciente tuyo tocando. Elige las pregunt
 
 | Recurso | Para qué | Cuándo |
 |---|---|---|
+| **Trevor Wye, *A Beginner's Book for the Flute*, Part One** (Novello; en inglés; mejor la edición con audio) | Tu método: sonido, registro grave y las primeras piezas. Búscalo por ISBN (**9780853609339** o **9780853602293**, según la edición) en imusic.mx, Amazon México o Mercado Libre; no lo confundas con *Very First Flute Book* (para niños) ni con el *Practice Book*. El plan no depende de él página a página: cuando lo tengas, se ajustan las referencias a su orden de notas | En cuanto llegue (hay *Part Two* para después) |
 | Trevor Wye, *Practice Book for the Flute* vol. 1: **Tono** | Sonido y notas largas | Desde la llegada de la flauta |
 | Gariboldi, Moyse, Köhler y Andersen | Estudios (ver «Estudios por defecto») | Zona 3 en adelante |
 | Taffanel & Gaubert, *17 Ejercicios diarios* | Escalas y técnica de por vida | Zona 5 en adelante |
-| musictheory.net · teoria.com | Lectura, teoría e intervalos | Desde el día 1 |
-| MuseScore | Escribir tus transcripciones | Desde la semana 3 |
-| Metrónomo y afinador (una app) | Todas las sesiones | Desde el día 1 |
+| Herramientas de la web (`/herramientas`) | Metrónomo, afinador, grabadora, lectura de notas, primera vista, intervalos y dictado. Cada bloque del plan abre la suya ya preparada | Todas las sesiones |
+| musictheory.net · teoria.com | Teoría y más ejercicios de lectura e intervalos, si quieres | Opcional |
+| MuseScore | Escribir tus transcripciones (transportar también se puede en cada partitura de la web) | Desde la semana 3 |
 | Escucha: James Galway, Emmanuel Pahud y Jean-Pierre Rampal | Formar el oído y la idea de sonido | Siempre |
 
 ---

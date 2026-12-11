@@ -347,6 +347,8 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 - [ ] **oido** (7 min): De oído en la flauta: la primera frase de «Las mañanitas» (o de una canción que sepas cantar), sin partitura.
 - [ ] **lectura** (7 min): Primera vista cantada: 8 compases.
 
+🏅 Logros posibles: Cancionero I
+
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 ### Día 34 · Repaso: transporta tu jefe
@@ -359,7 +361,7 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 - [ ] **repertorio** (10 min): CONCIERTO DE BOLSILLO: toca seguidas todas las piezas que ya sabes, sin parar entre una y otra.
 - [ ] **repaso** (6 min): Cuaderno (sin soplar): cuántas notas tienes ya, a qué tempo va cada pieza y cuál repasarás la semana que viene.
 
-🏅 Logros posibles: Registro grave, Primera pieza
+🏅 Logros posibles: Registro grave, Primera pieza, Transportista
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
@@ -632,6 +634,8 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 - [ ] **repertorio** (10 min): Canon de Pachelbel (pieza de la semana), las blancas del principio: solo sonido, cada nota con el mismo color. 🎼 [Canon (tema)](piezas-cortas.md#canon-pachelbel)
 - [ ] **repaso** (5 min): Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana. Si venciste al jefe 1, anota qué funcionó.
 
+🏅 Logros posibles: Transportista
+
 > Desde esta semana, una vez por semana toca Wellerman completa: lo que no se repasa, se olvida (es el logro «Repertorio vivo»).
 
 ### Día 65 · Ligado
@@ -831,6 +835,8 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 - [ ] **grabacion** (25 min): CONCIERTO: elige 5 piezas (Wellerman y 4 piezas cortas) y tócalas seguidas, sin parar entre una y otra, en una sola grabación. Es tu repertorio de los 90 días.
 - [ ] **escucha** (10 min): Escucha el concierto: ¿qué pieza te sale mejor? ¿Cuál te gustaría aprender completa en la zona 3?
 - [ ] **repaso** (5 min): Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana.
+
+🏅 Logros posibles: Cancionero II
 
 **Día 88**: descanso.
 

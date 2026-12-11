@@ -1268,7 +1268,9 @@
         }
       }
     ],
-    "logrosPosibles": [],
+    "logrosPosibles": [
+      "logro-cancionero-1"
+    ],
     "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
@@ -1315,7 +1317,8 @@
     ],
     "logrosPosibles": [
       "logro-registro-grave",
-      "logro-primera-pieza"
+      "logro-primera-pieza",
+      "logro-transportista"
     ],
     "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
@@ -2666,7 +2669,9 @@
         "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana. Si venciste al jefe 1, anota qué funcionó."
       }
     ],
-    "logrosPosibles": [],
+    "logrosPosibles": [
+      "logro-transportista"
+    ],
     "notas": "Desde esta semana, una vez por semana toca Wellerman completa: lo que no se repasa, se olvida (es el logro «Repertorio vivo»)."
   },
   {
@@ -3706,7 +3711,9 @@
         "actividad": "Cuaderno (sin soplar): a qué tempo llegaste en cada pieza, qué salió bien y qué repites mañana."
       }
     ],
-    "logrosPosibles": []
+    "logrosPosibles": [
+      "logro-cancionero-2"
+    ]
   },
   {
     "id": "dia-88",

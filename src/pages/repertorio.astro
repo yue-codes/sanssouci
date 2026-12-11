@@ -3,15 +3,17 @@
  * Página /repertorio: «¿cuándo puedo tocarla?». Todas las canciones colocadas en
  * el tiempo, como un camino que se va abriendo:
  * 1. Las que ya puedes tocar.
- * 2. Las que se abren dentro de los 90 días, en una línea de tiempo por día estimado.
- * 3. Las de después del día 90, por zona (desplegables), con la estimación de la zona.
+ * 2. Las piezas cortas del plan (una por semana, `melodias.json`), con el día en que llegan y
+ *    los talentos «Cancionero I y II» (fase 8d).
+ * 3. Las que se abren dentro de los 90 días, en una línea de tiempo por día estimado.
+ * 4. Las de después del día 90, por zona (desplegables), con la estimación de la zona.
  * Datos: `alcanceDeCanciones` y `cuandoSeAbre` (src/lib/desbloqueos.ts).
  *
  * Es de servidor (`prerender = false`): depende de TU progreso (lo que te falta) y de
  * «hoy» desde TU día 1 (qué días ya pasaron, y la fecha de cada hito). Sin sesión o
  * sin día 1, como si empezaras y sin fechas.
  */
-import { Check, ChevronDown, LockKeyhole, Music } from "lucide-preact";
+import { Check, ChevronDown, LockKeyhole, Music, Trophy } from "lucide-preact";
 import Base from "@/layouts/Base.astro";
 import EncabezadoSeccion from "@/components/ui/EncabezadoSeccion.astro";
 import AvisoProgreso from "@/components/ui/AvisoProgreso.astro";
@@ -20,6 +22,7 @@ import { cargarContenido, nombreCortoRuta } from "@/lib/contenido";
 import { alcanceDeCanciones, diasEstimadosDeLogros, type AlcanceCancion } from "@/lib/desbloqueos";
 import { fechaCorta, fechaDelDia } from "@/lib/fechas";
 import { progresoDeVisita } from "@/lib/progreso-usuario";
+import { detallesDeAbc } from "@/lib/notas";
 
 export const prerender = false;
 
@@ -49,6 +52,17 @@ const hitos = [...new Set(enElPlan.map((a) => a.dia!))]
 const zonas = c.niveles
   .map((nivel) => ({ nivel, canciones: despues.filter((a) => a.zona.id === nivel.id).sort(porDificultad) }))
   .filter((z) => z.canciones.length > 0);
+
+// Piezas cortas: cada una enlaza al primer día del plan que la trae (ahí está su partitura).
+const piezas = c.melodias.map((m, i) => {
+  const dia = Math.min(...c.dias.filter((d) => d.data.bloques.some((b) => b.melodia?.id === m.id)).map((d) => d.data.numero), m.data.desdeDia);
+  return { m, numero: i + 1, dia, fecha: inicio ? fechaDelDia(inicio, dia) : undefined, llegada: hoy !== null && dia <= hoy };
+});
+// Las cifras repiten las del criterio de cada talento (logros.json).
+const cancioneros = [
+  { id: "logro-cancionero-1", piezas: 6 },
+  { id: "logro-cancionero-2", piezas: 12 },
+].map(({ id, piezas }) => ({ logro: c.logroPorId.get(id)!, piezas, tienes: progreso.obtenidos.has(id) }));
 
 const cifras = [
   { valor: abiertas.length, texto: "ya puedes tocar" },
@@ -103,6 +117,57 @@ const faltan = (a: AlcanceCancion, max = 2) => {
         Mientras tanto, cada logro de la zona 0 te acerca.
       </p>
     )}
+  </section>
+
+  <!-- ============ PIEZAS CORTAS DEL PLAN ============ -->
+  <section class="mt-20" aria-labelledby="titulo-piezas">
+    <EncabezadoSeccion
+      id="titulo-piezas"
+      eyebrow="Una por semana"
+      titulo="Piezas cortas del plan"
+      descripcion="Melodías de dominio público escritas para las notas que tienes cada semana. Cada una se ve y suena en su día."
+      enlace={{ href: "/calendario", texto: "Calendario" }}
+    />
+    <ul class="mb-6 flex flex-wrap gap-2" aria-label="Talentos de las piezas cortas">
+      {cancioneros.map(({ logro, piezas, tienes }) => (
+        <li>
+          <a
+            href={`/arbol#${logro.id}`}
+            class:list={[
+              "inline-flex items-center gap-2 rounded-md border px-3 py-2 text-sm transition-colors",
+              tienes ? "border-exito/40 bg-exito/10 hover:border-exito" : "border-borde bg-superficie hover:border-acento/50",
+            ]}
+          >
+            <Trophy size={14} class={tienes ? "text-exito" : "text-tenue"} aria-hidden="true" />
+            <span class="font-medium">{logro.data.nombre}</span>
+            <span class="text-tenue">· {tienes ? "conseguido" : `${piezas} piezas completas`}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <ol class="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+      {piezas.map(({ m, numero, dia, fecha, llegada }) => (
+        <li>
+          <a
+            href={`/dias/${dia}#pieza-${m.id}`}
+            class:list={[
+              "group flex h-full flex-col gap-1.5 rounded-md border p-4 transition-colors hover:bg-superficie-2",
+              llegada ? "border-acento/40 bg-superficie hover:border-acento" : "border-borde bg-superficie/60 hover:border-acento/50",
+            ]}
+          >
+            <span class="flex items-baseline justify-between gap-3 font-mono text-[0.6875rem] tracking-[0.06em] uppercase">
+              <span class="text-acento">N.º {numero}</span>
+              <span class={llegada ? "text-acento" : "text-tenue"}>
+                {llegada ? "Ya en tu camino" : `Día ${dia}`}{!llegada && fecha ? ` · ${fechaCorta(fecha)}` : ""}
+              </span>
+            </span>
+            <span class="font-display text-2xl leading-tight group-hover:text-acento-claro">{m.data.titulo}</span>
+            <span class="text-sm text-tenue">{m.data.origen}</span>
+            <span class="mt-auto pt-2 font-mono text-xs text-tenue">{detallesDeAbc(m.data.abc)}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
   </section>
 
   <!-- ============ LÍNEA DE TIEMPO: LOS 90 DÍAS ============ -->
