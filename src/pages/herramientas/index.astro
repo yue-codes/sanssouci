@@ -13,7 +13,7 @@ import { HERRAMIENTAS_LISTAS, type TipoHerramienta } from "@/lib/herramientas";
 const TARJETAS: { titulo: string; texto: string; Icono: typeof Timer; tipo?: TipoHerramienta; href?: string; paso: string }[] = [
   { titulo: "Metrónomo", texto: "Tempo, compás con el primer tiempo marcado, subdivisiones y tap.", Icono: Timer, tipo: "metronomo", href: "/herramientas/metronomo", paso: "9a" },
   { titulo: "Trozos en bucle y transportar", texto: "Dentro de cada partitura: elige compases, repítelos con la regla de 3 y cambia la tonalidad.", Icono: Repeat, href: "/partituras", paso: "9b" },
-  { titulo: "Afinador", texto: "Con el micrófono: libre, a ciegas y prueba de notas largas.", Icono: Activity, tipo: "afinador", paso: "9c" },
+  { titulo: "Afinador", texto: "Con el micrófono: libre, a ciegas y prueba de notas largas.", Icono: Activity, tipo: "afinador", href: "/herramientas/afinador", paso: "9c" },
   { titulo: "Grabadora", texto: "La toma del día, en audio o video, guardada solo en tu navegador.", Icono: Mic, tipo: "grabadora", paso: "9d" },
   { titulo: "Lectura y primera vista", texto: "Notas contra reloj y melodías nuevas con las notas que ya sabes.", Icono: BookOpen, tipo: "lectura", paso: "9e" },
   { titulo: "Intervalos y dictado", texto: "Oye, reconoce y escribe lo que suena.", Icono: Ear, tipo: "intervalos", paso: "9f" },
@@ -24,7 +24,7 @@ const TARJETAS: { titulo: string; texto: string; Icono: typeof Timer; tipo?: Tip
 const lista = (t: (typeof TARJETAS)[number]) => !!t.href && (!t.tipo || HERRAMIENTAS_LISTAS.includes(t.tipo));
 ---
 
-<Base titulo="Herramientas" descripcion="Metrónomo y demás herramientas de práctica, dentro de la web.">
+<Base titulo="Herramientas" descripcion="Metrónomo, afinador y demás herramientas de práctica, dentro de la web.">
   <div class="py-14 sm:py-20">
     <header class="mb-12 max-w-3xl" data-revelar="hijos">
       <p class="eyebrow">Para no salir de la web</p>

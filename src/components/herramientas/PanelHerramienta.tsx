@@ -1,7 +1,7 @@
 import type { ComponentType } from "preact";
 import { useSignal } from "@preact/signals";
 import { useId, useRef } from "preact/hooks";
-import { Timer, X } from "lucide-preact";
+import { Activity, Timer, X } from "lucide-preact";
 import { HERRAMIENTAS_LISTAS, NOMBRE_HERRAMIENTA, detalleHerramienta, type Herramienta, type TipoHerramienta } from "@/lib/herramientas";
 
 interface Props {
@@ -19,11 +19,18 @@ const CARGAR: Partial<Record<TipoHerramienta, (h: Herramienta) => Promise<{ Comp
     const { default: Componente } = await import("./Metronomo");
     return { Componente, props: h.tipo === "metronomo" ? { bpm: h.bpm, compas: h.compas, subdivision: h.subdivision } : {} };
   },
+  afinador: async (h) => {
+    const { default: Componente } = await import("./Afinador");
+    return { Componente, props: h.tipo === "afinador" ? { modo: h.modo, segundos: h.segundos, tolerancia: h.tolerancia, logro: h.logro } : {} };
+  },
 };
+
+/** Icono del botón de cada herramienta (el del metrónomo, para las que no tengan uno). */
+const ICONO: Partial<Record<TipoHerramienta, typeof Timer>> = { metronomo: Timer, afinador: Activity };
 
 /**
  * @component PanelHerramienta (dentro de la isla `MisionDelDia`)
- * El botón «Abrir metrónomo (♩ = 60)» de un bloque y el panel (`<dialog>`) donde se abre la
+ * El botón «Abrir metrónomo (♩ = 60)» o «Abrir afinador» de un bloque y el panel (`<dialog>`) donde se abre la
  * herramienta ya preparada con los ajustes del bloque. En el teléfono ocupa toda la pantalla.
  * Al cerrarlo, la herramienta se desmonta (y para su sonido). No pinta nada si la herramienta
  * aún no está construida (`HERRAMIENTAS_LISTAS`).
@@ -41,6 +48,7 @@ export default function PanelHerramienta({ herramienta }: Props) {
 
   const nombre = NOMBRE_HERRAMIENTA[herramienta.tipo];
   const detalle = detalleHerramienta(herramienta);
+  const Icono = ICONO[herramienta.tipo] ?? Timer;
 
   async function abrir() {
     dialogo.current?.showModal();
@@ -57,7 +65,7 @@ export default function PanelHerramienta({ herramienta }: Props) {
   return (
     <>
       <button type="button" onClick={abrir} class="mt-3 inline-flex min-h-11 items-center gap-2 rounded-[3px] border border-acento/40 bg-acento-suave/40 px-3 py-2 text-sm font-semibold text-acento-claro hover:border-acento">
-        <Timer size={15} aria-hidden="true" /> Abrir {nombre.toLowerCase()}
+        <Icono size={15} aria-hidden="true" /> Abrir {nombre.toLowerCase()}
         {detalle && <span class="font-mono text-xs font-normal text-tenue">{detalle}</span>}
       </button>
 

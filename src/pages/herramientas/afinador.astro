@@ -1,0 +1,20 @@
+---
+/**
+ * Página /herramientas/afinador: el afinador suelto (libre, a ciegas y notas largas), sin
+ * prueba de talento (esas se abren desde su día del plan). Estática: el micrófono se pide
+ * en el navegador al pulsar «Empezar».
+ */
+import Base from "@/layouts/Base.astro";
+import MigasDePan from "@/components/ui/MigasDePan.astro";
+import Afinador from "@/components/herramientas/Afinador";
+---
+
+<Base titulo="Afinador" descripcion="Afinador con el micrófono: libre, a ciegas y prueba de notas largas, dentro de la web.">
+  <div class="py-10 sm:py-14">
+    <MigasDePan items={[{ texto: "Herramientas", href: "/herramientas" }, { texto: "Afinador" }]} />
+    <h1 class="mt-6 text-5xl sm:text-6xl">Afinador</h1>
+    <div class="mt-8 max-w-xl rounded-md border border-borde bg-superficie p-5 sm:p-8">
+      <Afinador client:load />
+    </div>
+  </div>
+</Base>

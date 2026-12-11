@@ -6,9 +6,10 @@
 
 ## 0. Al abrir la próxima sesión
 
-1. `git status` y `git log --oneline -5`. **Último commit: `2078472` (10 dic 2026, paso 9b).** Los commits de 8c, 9a y 9b los sube el usuario con `git push` desde su terminal (aquí no hay credenciales).
-   - **Por dónde seguir: el paso 9c, el afinador** (§0--; diseño en `docs/diseno-fase-9.md`, filas 4 de «Las herramientas» y 9c de «Pasos»). Lo que hace falta: `src/lib/afinacion.ts` (YIN, frecuencia → nota y cents, La4 = 440 ajustable) con sus casos en `pnpm probar` (una onda de 440 Hz → La4 ±2 cents); isla `Afinador` (modos libre, ciego y notas largas; micrófono sin cancelación de eco, supresión de ruido ni ganancia automática; permiso al pulsar «Empezar»); añadir `afinador` a `HERRAMIENTAS_LISTAS` y a `CARGAR` en `PanelHerramienta.tsx`; página `/herramientas/afinador`; botón «Conseguirlo» con la acción `conseguirLogro` cuando una prueba con `logro` se cumple. Los bloques de los días ya traen sus ajustes de afinador (campo `herramienta`).
-   - Después: 9d (grabadora), 9e (lectura y primera vista), 9f (intervalos y dictado), 8d, 9g, 9h. El plan empieza el **11 dic 2026** (día 1); la flauta llega el día 5.
+1. `git status` y `git log --oneline -5`. Los commits los sube el usuario con `git push` desde su terminal (aquí no hay credenciales).
+   - **9c (afinador) hecho el 11 dic 2026, falta su visto bueno**: que lo pruebe con el micrófono en `/herramientas/afinador` (con la flauta, desde el día 5; antes sirve silbar o la guitarra) y en un día con afinador (p. ej. `/dias/41`, notas largas con talento).
+   - **Por dónde seguir: el paso 9d, la grabadora** (diseño en `docs/diseno-fase-9.md`; primera toma el día 13).
+   - Después: 9e (lectura y primera vista), 9f (intervalos y dictado), 8d, 9g, 9h. El plan empieza el **11 dic 2026** (día 1); la flauta llega el día 5.
    - La web está publicada (fase 5) en https://sanssouci.eduardo-jes-angeles-hdz.workers.dev. Pendiente desde la fase 5: antes de compartirla, cambiar las imágenes ajenas (§2, punto 7).
    - Comprobaciones al cerrar cada paso: `pnpm verificar`, `pnpm probar`, `pnpm astro check`, `pnpm auditar` y prueba en el navegador con el `pnpm dev` del usuario (solo si él lo encendió; si cambian colecciones o esquemas, él debe reiniciarlo).
 2. ✅ (3 nov 2026) El usuario aprobó todo el rediseño: `/niveles/[id]`, `/logros`, `/canciones`, `/canciones/[id]`, `/panel` y `/entrar`.
@@ -16,7 +17,7 @@
 
 ## 0--. Fase 9 (10 dic 2026): caja de herramientas
 
-Diseño en `docs/diseno-fase-9.md`, **aprobado** el 10 dic 2026. **9a ✅ hecho** (metrónomo en `/herramientas/metronomo` y dentro de la misión, campo `herramienta` en 26 bloques de los días 1–34 y la semana 0). **8c ✅ hecho** (ver fase 8). **9b ✅ hecho** (trozos en bucle eligiendo compases con un toque o con números, regla de 3 con memoria del tempo en el navegador, transportar con tonalidad, rango y día en que cabe; `src/lib/abc.ts` y las primeras pruebas automáticas, `pnpm probar`; probado en el navegador con la Canción de cuna, que tiene anacrusa; commit `2078472`). Falta que el usuario lo use en su práctica real; si algo falla, se corrige entonces. Siguiente: **9c** (afinador). Orden: 9a (metrónomo) → 8c → 9b → 9c → 9d → 9e → 9f → 8d → 9g → 9h.
+Diseño en `docs/diseno-fase-9.md`, **aprobado** el 10 dic 2026. **9a ✅ hecho** (metrónomo en `/herramientas/metronomo` y dentro de la misión, campo `herramienta` en 26 bloques de los días 1–34 y la semana 0). **8c ✅ hecho** (ver fase 8). **9b ✅ hecho** (trozos en bucle eligiendo compases con un toque o con números, regla de 3 con memoria del tempo en el navegador, transportar con tonalidad, rango y día en que cabe; `src/lib/abc.ts` y las primeras pruebas automáticas, `pnpm probar`; probado en el navegador con la Canción de cuna, que tiene anacrusa; commit `2078472`). Falta que el usuario lo use en su práctica real; si algo falla, se corrige entonces. **9c ✅ hecho** (11 dic: afinador libre, a ciegas y notas largas en `/herramientas/afinador` y dentro de la misión; `src/lib/afinacion.ts` con YIN y 6 pruebas nuevas en `pnpm probar`, entre ellas La4 ±2 cents a 48 y 44,1 kHz, todo el rango Do4–Do7 con La4 = 442 y la flauta grave con el segundo armónico más fuerte; `src/lib/audio/microfono.ts`; botón «Conseguir el talento» en las pruebas de los días 41 y 78). Falta el visto bueno del usuario con el micrófono real. Siguiente: **9d** (grabadora). Orden: 9a (metrónomo) → 8c → 9b → 9c → 9d → 9e → 9f → 8d → 9g → 9h.
 
 ## 0-. Fase 8 (10 dic 2026): plan más activo (8a, 8b y 8c hechos; falta 8d)
 
