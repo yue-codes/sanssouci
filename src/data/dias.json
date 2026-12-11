@@ -207,8 +207,8 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 6,
-    "titulo": "Armar la flauta y las primeras agudas",
-    "objetivo": "Sostener la flauta completa con buena postura y leer por encima del pentagrama.",
+    "titulo": "Armar la flauta y el primer Si",
+    "objetivo": "Sostener la flauta completa con buena postura y sacar la primera nota con la lengua.",
     "bloques": [
       {
         "tipo": "respiracion",
@@ -216,18 +216,18 @@
         "actividad": "Soplido 'sss': intenta 15 s parejos."
       },
       {
-        "tipo": "sonido",
-        "minutos": 10,
-        "actividad": "Cabeza sola: 4 sonidos de 4 s, tapada y abierta."
-      },
-      {
         "tipo": "tecnica",
         "minutos": 10,
-        "actividad": "Flauta completa frente al espejo: armado (la embocadura alineada con la primera llave), posición de las manos y apoyo en tres puntos (barbilla, base del índice izquierdo y pulgar derecho). Sin soplar todavía."
+        "actividad": "Flauta completa frente al espejo: armado (la embocadura alineada con la primera llave), posición de las manos y apoyo en tres puntos (barbilla, base del índice izquierdo y pulgar derecho)."
+      },
+      {
+        "tipo": "sonido",
+        "minutos": 8,
+        "actividad": "Si4 (mano izquierda: pulgar e índice; meñique derecho en la llave de Mi bemol). Empieza cada nota con la lengua: «tu», la punta detrás de los dientes de arriba, y el aire no se corta. Notas de 4 s."
       },
       {
         "tipo": "lectura",
-        "minutos": 12,
+        "minutos": 10,
         "actividad": "Líneas adicionales arriba: La5, Si5 y Do6. Drill de 5 rondas.",
         "recurso": "musictheory.net (Exercises → Note Identification)"
       },
@@ -251,8 +251,8 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 7,
-    "titulo": "Primer Si",
-    "objetivo": "La primera nota con la flauta completa.",
+    "titulo": "Si y La",
+    "objetivo": "La segunda nota y pasar de una a otra.",
     "bloques": [
       {
         "tipo": "respiracion",
@@ -261,14 +261,13 @@
       },
       {
         "tipo": "sonido",
-        "minutos": 12,
-        "actividad": "Si4 con la flauta completa (mano izquierda: pulgar e índice; meñique derecho en la llave de Mi bemol). Notas largas de 4 s, sin apretar los labios (Trevor Wye, Practice Book vol. 1: Tono, primeras páginas)."
+        "minutos": 10,
+        "actividad": "Notas largas de 4 s en Si4 y La4, cada una empezada con «tu». Después, Si→La sin cortar el aire (Trevor Wye, Practice Book vol. 1: Tono, primeras páginas)."
       },
       {
         "tipo": "lectura",
         "minutos": 12,
-        "actividad": "Re6 a Sol6. Ve más despacio y sin errores.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
+        "actividad": "Lee y nombra melodías cortas con Sol, La y Si; luego digítalas en la flauta, sin soplar, diciendo cada nota."
       },
       {
         "tipo": "ritmo",
@@ -293,8 +292,8 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 8,
-    "titulo": "Si y La",
-    "objetivo": "La segunda nota y las semicorcheas.",
+    "titulo": "Sol y tu primera melodía",
+    "objetivo": "La tercera nota y una canción entera con tres notas.",
     "bloques": [
       {
         "tipo": "respiracion",
@@ -303,23 +302,30 @@
       },
       {
         "tipo": "sonido",
-        "minutos": 12,
-        "actividad": "Notas largas en Si4 y La4. Pasa de una a otra sin cortar el aire."
+        "minutos": 6,
+        "actividad": "Notas largas Si4, La4 y Sol4 (Sol es la nueva: los tres dedos de la mano izquierda), cada una con «tu»."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 6,
+        "actividad": "Hot Cross Buns. Método: CANTAR ANTES DE TOCAR (cántala con el nombre de las notas) → DEDOS SIN AIRE (digítala mientras la cantas) → tócala. Meta: entera a ♩ = 60 sin pararte.",
+        "melodia": "hot-cross-buns"
       },
       {
         "tipo": "teoria",
-        "minutos": 10,
+        "minutos": 12,
         "actividad": "Escalas de Re mayor y Fa mayor (Si bemol)."
-      },
-      {
-        "tipo": "ritmo",
-        "minutos": 10,
-        "actividad": "Semicorcheas (4 por pulso) a 60, contando 1-y-2-y…"
       },
       {
         "tipo": "oido",
         "minutos": 12,
         "actividad": "La Llorona: saca de oído en la guitarra la primera frase."
+      },
+      {
+        "tipo": "lectura",
+        "minutos": 6,
+        "actividad": "Drill de notas del pentagrama.",
+        "recurso": "musictheory.net (Exercises → Note Identification)"
       }
     ],
     "logrosPosibles": [],
@@ -341,8 +347,8 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 9,
-    "titulo": "Si · La · Sol",
-    "objetivo": "La tercera nota y el mapa de dedos en la flauta.",
+    "titulo": "Do",
+    "objetivo": "La cuarta nota y el mapa de dedos.",
     "bloques": [
       {
         "tipo": "respiracion",
@@ -351,13 +357,19 @@
       },
       {
         "tipo": "sonido",
-        "minutos": 12,
-        "actividad": "Notas largas en Si4, La4 y Sol4 con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+        "minutos": 6,
+        "actividad": "Do5 (nuevo: solo el dedo medio izquierdo y el meñique derecho) y Si-La-Sol en notas largas, con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 6,
+        "actividad": "Au clair de la lune (frases A). Método: TROZOS (2 compases; unes un trozo con el siguiente cuando los dos salen). Meta: la frase entera dos veces seguidas.",
+        "melodia": "au-clair-de-la-lune"
       },
       {
         "tipo": "tecnica",
-        "minutos": 12,
-        "actividad": "Digitaciones de Si, La, Sol, Do y Re graves en la flauta, sin soplar: nombra cada nota en voz alta mientras la digitas."
+        "minutos": 10,
+        "actividad": "Digitaciones de Sol a Re5 y de Fa, Mi y Re graves en la flauta, sin soplar: nombra cada nota en voz alta mientras la digitas."
       },
       {
         "tipo": "lectura",
@@ -383,7 +395,7 @@
     "tipo": "practica",
     "sesion": 10,
     "titulo": "Repaso de la semana",
-    "objetivo": "Test de agudas, La Llorona y tu primera autoevaluación de postura.",
+    "objetivo": "Test de agudas, tu primer video de postura y tu primera toma del día.",
     "bloques": [
       {
         "tipo": "repaso",
@@ -394,7 +406,13 @@
       {
         "tipo": "revision",
         "minutos": 10,
-        "actividad": "Autoevaluación con video: grábate de frente y de lado tocando Si-La-Sol 1 min. Revísalo con la lista de postura y embocadura de docs/plan.md (hombros, muñecas, cabeza, labios, apertura) y anota 2 cosas a corregir."
+        "actividad": "Autoevaluación con video: grábate de frente y de lado tocando Hot Cross Buns y notas largas Si-La-Sol-Do (1 min). Revísalo con la lista de postura y embocadura de docs/plan.md (hombros, muñecas, cabeza, labios, apertura) y anota 2 cosas a corregir."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 6,
+        "actividad": "TOMA DEL DÍA: graba una toma de Au clair de la lune y escúchala mañana (no en caliente).",
+        "melodia": "au-clair-de-la-lune"
       },
       {
         "tipo": "ritmo",
@@ -403,7 +421,7 @@
       },
       {
         "tipo": "guitarra",
-        "minutos": 17,
+        "minutos": 13,
         "actividad": "La Llorona completa de oído."
       }
     ],
@@ -414,7 +432,7 @@
       "logro-postura",
       "logro-primera-clase"
     ],
-    "notas": "Si puedes, toma estas semanas una clase suelta de chequeo (presencial o en línea): es opcional, pero corrige a tiempo los vicios de embocadura y postura, los más difíciles de quitar después. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
+    "notas": "Si puedes, toma una clase suelta de chequeo entre los días 15 y 20 (presencial o en línea): es opcional, pero es la más valiosa, porque corrige a tiempo los vicios de embocadura y postura. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
     "id": "dia-14",
@@ -432,8 +450,8 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 11,
-    "titulo": "Círculo de quintas (sostenidos)",
-    "objetivo": "Entender las armaduras con sostenidos y asentar Si-La-Sol.",
+    "titulo": "Re y el círculo de quintas",
+    "objetivo": "La quinta nota, tu primera canción con cinco notas y las armaduras con sostenidos.",
     "bloques": [
       {
         "tipo": "respiracion",
@@ -442,8 +460,14 @@
       },
       {
         "tipo": "sonido",
-        "minutos": 12,
-        "actividad": "Notas largas Si-La-Sol aplicando las 2 correcciones de tu autoevaluación. Meta: 4 s claras cada una."
+        "minutos": 6,
+        "actividad": "Re5 (nuevo): mira su digitación en la tabla; el índice izquierdo va levantado. Suele salir débil: aire dirigido y constante, sin apretar los labios. Luego Do5-Re5 ligados."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Jingle Bells (estribillo). Método: TROZOS de 2 compases a ♩ = 50. Meta: la primera mitad sin pararte.",
+        "melodia": "jingle-bells"
       },
       {
         "tipo": "teoria",
@@ -452,16 +476,16 @@
         "recurso": "teoria.com (ejercicios en español)"
       },
       {
-        "tipo": "lectura",
-        "minutos": 8,
-        "actividad": "Agudas hasta Do7.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
-      },
-      {
         "tipo": "oido",
         "minutos": 10,
         "actividad": "Intervalos de 4ª y 5ª.",
         "recurso": "teoria.com (ejercicios en español)"
+      },
+      {
+        "tipo": "lectura",
+        "minutos": 6,
+        "actividad": "Agudas hasta Do7, solo 2 rondas.",
+        "recurso": "musictheory.net (Exercises → Note Identification)"
       }
     ],
     "logrosPosibles": [
@@ -475,8 +499,8 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 12,
-    "titulo": "Bemoles y primera transcripción",
-    "objetivo": "Armaduras con bemoles y empezar a transcribir.",
+    "titulo": "Fa y primera transcripción",
+    "objetivo": "Entra la mano derecha, y empiezas a transcribir.",
     "bloques": [
       {
         "tipo": "respiracion",
@@ -485,8 +509,14 @@
       },
       {
         "tipo": "sonido",
-        "minutos": 12,
-        "actividad": "Melodías inventadas con Si-La-Sol en negras a 60. Inhala en los silencios, nunca a mitad de la nota."
+        "minutos": 6,
+        "actividad": "Fa4 (nuevo: entra la mano derecha). Sol→Fa ligados, sin que cambie el sonido."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Jingle Bells. Método: REGLA DE 3 (3 tomas limpias seguidas → subes 4 bpm; un error → bajas 4), desde ♩ = 50. Anota en el cuaderno a qué tempo llegaste.",
+        "melodia": "jingle-bells"
       },
       {
         "tipo": "teoria",
@@ -511,23 +541,29 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 13,
-    "titulo": "Intervalos en el papel",
-    "objetivo": "Medir intervalos y conocer la segunda octava en la flauta.",
+    "titulo": "Mi grave e intervalos",
+    "objetivo": "La séptima nota y una pieza nueva de cinco notas.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 8,
-        "actividad": "Cabeza sola: 3 sonidos de 4 s. Después, Si-La-Sol en notas largas."
+        "minutos": 5,
+        "actividad": "Notas largas DESCENDENTES desde Do5 hasta Fa4, con el mismo color de sonido en todas (Trevor Wye, Tono)."
+      },
+      {
+        "tipo": "sonido",
+        "minutos": 5,
+        "actividad": "Mi4 (nuevo). Fa→Mi ligados; si no sale, labios más sueltos y aire más lento, nunca más fuerte."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 5,
+        "actividad": "Hänschen klein. Método: CANTAR ANTES DE TOCAR y DEDOS SIN AIRE; después, solo la primera frase en la flauta.",
+        "melodia": "hanschen-klein"
       },
       {
         "tipo": "teoria",
         "minutos": 10,
         "actividad": "Intervalos en el papel: cuenta semitonos (2ª, 3ª, 4ª, 5ª, 8ª)."
-      },
-      {
-        "tipo": "tecnica",
-        "minutos": 10,
-        "actividad": "Digitación de la segunda octava (Re5 a Re6) en la flauta, sin soplar: nombra cada nota."
       },
       {
         "tipo": "oido",
@@ -562,12 +598,19 @@
     "bloques": [
       {
         "tipo": "calentamiento",
+        "minutos": 5,
+        "actividad": "MELODÍA LENTA DE SONIDO: Au clair de la lune a ♩ = 40, pendiente solo de que cada nota suene redonda.",
+        "melodia": "au-clair-de-la-lune"
+      },
+      {
+        "tipo": "repertorio",
         "minutos": 8,
-        "actividad": "Notas largas Si-La-Sol con el afinador a la vista."
+        "actividad": "Hänschen klein. Método: DESDE EL FINAL (aprende la última frase, luego la penúltima + la última…). Meta: entera a ♩ = 60.",
+        "melodia": "hanschen-klein"
       },
       {
         "tipo": "lectura",
-        "minutos": 12,
+        "minutos": 10,
         "actividad": "Test de lectura de mitad de fase: compáralo con el del día 1.",
         "recurso": "musictheory.net (Exercises → Note Identification)"
       },
@@ -578,13 +621,8 @@
       },
       {
         "tipo": "teoria",
-        "minutos": 10,
-        "actividad": "Repaso: armaduras e intervalos."
-      },
-      {
-        "tipo": "oido",
-        "minutos": 5,
-        "actividad": "En la flauta: toca de oído frases simples con Si, La y Sol."
+        "minutos": 8,
+        "actividad": "Repaso: armaduras e intervalos. Di la tonalidad y la armadura de Jingle Bells y de Hänschen klein."
       }
     ],
     "logrosPosibles": [
@@ -603,22 +641,28 @@
     "bloques": [
       {
         "tipo": "repaso",
-        "minutos": 15,
+        "minutos": 12,
         "actividad": "Armaduras e intervalos: 10 ejercicios en papel, sin mirar las respuestas."
       },
       {
         "tipo": "sonido",
-        "minutos": 10,
-        "actividad": "Notas largas Si-La-Sol."
+        "minutos": 5,
+        "actividad": "Notas largas de Mi4 a Re5."
       },
       {
         "tipo": "grabacion",
-        "minutos": 8,
-        "actividad": "Graba en audio Si-La-Sol en notas largas, para compararlo dentro de dos semanas."
+        "minutos": 6,
+        "actividad": "Audio de referencia: notas largas Si-La-Sol y Jingle Bells completa. Lo compararás el día 34.",
+        "melodia": "jingle-bells"
+      },
+      {
+        "tipo": "lectura",
+        "minutos": 6,
+        "actividad": "LECTURA TOCANDO: 4 compases nuevos a primera vista en la flauta (inventa o busca una melodía con Mi4–Re5), a ♩ = 50 sin pararte."
       },
       {
         "tipo": "guitarra",
-        "minutos": 15,
+        "minutos": 16,
         "actividad": "Isabella's Lullaby completa en guitarra con metrónomo."
       }
     ],
@@ -641,30 +685,35 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 16,
-    "titulo": "Escuchar Hallownest",
-    "objetivo": "Empezar a preparar el jefe 0.",
+    "titulo": "Re grave y Hallownest",
+    "objetivo": "La nota más grave por ahora y empezar a preparar el jefe 0.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas Si-La-Sol con el afinador; cada nota, 2 veces de 4 s."
+        "minutos": 6,
+        "actividad": "Notas largas descendentes de Do5 a Mi4, mismo color de sonido."
       },
       {
-        "tipo": "teoria",
-        "minutos": 8,
-        "actividad": "Escalas menores relativas (introducción): La menor y Mi menor."
+        "tipo": "sonido",
+        "minutos": 6,
+        "actividad": "Re4 (nuevo: todos los dedos abajo). Aire más lento y dirigido un poco más abajo, labios sueltos. Si no sale hoy, no lo fuerces: el grave llega con los días."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 6,
+        "actividad": "Himno a la alegría, frases 1 y 2. Método: CANTAR ANTES DE TOCAR y TROZOS.",
+        "melodia": "himno-a-la-alegria"
       },
       {
         "tipo": "oido",
-        "minutos": 25,
+        "minutos": 22,
         "actividad": "JEFE 0: escucha Enter Hallownest 3 veces, canta la melodía y busca en la guitarra la tonalidad y la primera nota.",
         "recurso": "Karne Flute Covers – Enter Hallownest"
       },
       {
-        "tipo": "lectura",
-        "minutos": 7,
-        "actividad": "Drill de notas.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
+        "tipo": "teoria",
+        "minutos": 6,
+        "actividad": "Escalas menores relativas (introducción): La menor y Mi menor."
       }
     ],
     "logrosPosibles": [
@@ -678,22 +727,34 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 17,
-    "titulo": "Hallownest, sección A",
-    "objetivo": "Transcribir la primera sección.",
+    "titulo": "Fa sostenido y Hallownest A",
+    "objetivo": "Completar el registro grave útil y transcribir la primera sección.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Notas largas Si-La-Sol y pasos Si→La→Sol ligados, sin cortar el aire."
+        "minutos": 5,
+        "actividad": "MELODÍA LENTA DE SONIDO: Hänschen klein a ♩ = 40, solo sonido.",
+        "melodia": "hanschen-klein"
+      },
+      {
+        "tipo": "sonido",
+        "minutos": 6,
+        "actividad": "Fa#4 (nuevo). Re-Mi-Fa#-Sol lento y ligado, que suene como una escala."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 6,
+        "actividad": "Himno a la alegría, frases 3 y 4 (con el Re4 del final). Método: REGLA DE 3 desde ♩ = 50.",
+        "melodia": "himno-a-la-alegria"
       },
       {
         "tipo": "oido",
-        "minutos": 28,
+        "minutos": 25,
         "actividad": "Transcribe la sección A de Enter Hallownest en la guitarra."
       },
       {
         "tipo": "lectura",
-        "minutos": 12,
+        "minutos": 8,
         "actividad": "Primera vista: 8 compases nuevos cantados a 60."
       }
     ],
@@ -708,24 +769,30 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 18,
-    "titulo": "Hallownest, sección B",
-    "objetivo": "Terminar la transcripción y escribirla.",
+    "titulo": "Amazing Grace y Hallownest B",
+    "objetivo": "Tu primera pieza en 3/4 y terminar la transcripción.",
     "bloques": [
       {
         "tipo": "calentamiento",
+        "minutos": 5,
+        "actividad": "Notas largas de Re4 a Re5 con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla."
+      },
+      {
+        "tipo": "repertorio",
         "minutos": 10,
-        "actividad": "Notas largas Si-La-Sol."
+        "actividad": "Amazing Grace. Método: CANTAR ANTES DE TOCAR, y marca con una coma dónde respiras. Meta: primera mitad sin quedarte sin aire.",
+        "melodia": "amazing-grace"
       },
       {
         "tipo": "oido",
         "minutos": 22,
-        "actividad": "Sección B; escribe todo en pentagrama."
+        "actividad": "Sección B de Enter Hallownest; escribe todo en pentagrama."
       },
       {
-        "tipo": "tecnica",
-        "minutos": 13,
-        "actividad": "Always With Me: solfea la partitura y digítala en la flauta, sin soplar.",
-        "recurso": "Yayoi FLUTE / そのちゃんフルート"
+        "tipo": "lectura",
+        "minutos": 8,
+        "actividad": "Drill de agudas (prueba del logro «Las agudas ya no asustan»).",
+        "recurso": "musictheory.net (Exercises → Note Identification)"
       }
     ],
     "logrosPosibles": [
@@ -754,18 +821,24 @@
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 8,
-        "actividad": "Notas largas suaves Si-La-Sol."
+        "minutos": 6,
+        "actividad": "Notas largas suaves de Re4 a Re5."
+      },
+      {
+        "tipo": "repertorio",
+        "minutos": 10,
+        "actividad": "TOMA DEL DÍA: Himno a la alegría completo, grabado. Escúchalo mañana.",
+        "melodia": "himno-a-la-alegria"
       },
       {
         "tipo": "guitarra",
-        "minutos": 25,
+        "minutos": 22,
         "actividad": "Enter Hallownest en guitarra con metrónomo: 50 → 55 → 60."
       },
       {
         "tipo": "grabacion",
-        "minutos": 12,
-        "actividad": "Prueba de grabación: graba una toma corta y escúchala."
+        "minutos": 10,
+        "actividad": "Prueba de grabación: graba una toma corta de Hallownest y escúchala."
       }
     ],
     "logrosPosibles": [],
@@ -824,31 +897,39 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 21,
-    "titulo": "Más aire, mejor sonido",
-    "objetivo": "Un sonido más estable y más largo en Si-La-Sol.",
+    "titulo": "Do sostenido y Cumpleaños feliz",
+    "objetivo": "Más sonido, una nota nueva y la pieza más útil del plan.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 10,
-        "actividad": "Cabeza sola: 3 sonidos de 4 s. Después, notas largas Si-La-Sol."
+        "minutos": 8,
+        "actividad": "Notas largas descendentes de Re5 a Re4, mismo color de sonido (Trevor Wye, Tono)."
       },
       {
         "tipo": "sonido",
-        "minutos": 15,
-        "actividad": "Si-La-Sol de 6 s con el afinador (Trevor Wye, Practice Book vol. 1: Tono). Busca el mismo color de sonido en las tres."
+        "minutos": 6,
+        "actividad": "Do#5 (nuevo: casi todos los dedos levantados). Suele salir alto: míralo en el afinador y bájalo con el aire, no apretando."
       },
       {
-        "tipo": "estudios",
-        "minutos": 12,
-        "actividad": "Combina Si-La-Sol en ritmos de negras y corcheas a 60."
+        "tipo": "repertorio",
+        "minutos": 10,
+        "actividad": "Cumpleaños feliz. Método: CANTAR ANTES DE TOCAR y DESDE EL FINAL. Meta: entera a ♩ = 70.",
+        "melodia": "cumpleanos-feliz"
       },
       {
         "tipo": "lectura",
         "minutos": 10,
-        "actividad": "Solfea Always With Me."
+        "actividad": "Primera vista cantada: 8 compases nuevos a 60."
+      },
+      {
+        "tipo": "oido",
+        "minutos": 11,
+        "actividad": "TRANSCRIPCIÓN EN CURSO: elige una melodía del catálogo que te guste y saca 4 compases en la guitarra. Cada semana, 4 más."
       }
     ],
-    "logrosPosibles": [],
+    "logrosPosibles": [
+      "logro-afinacion-basica"
+    ],
     "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {
@@ -858,28 +939,33 @@
     "tipo": "practica",
     "sesion": 22,
     "titulo": "Embocadura bajo la lupa",
-    "objetivo": "Comparar tu embocadura con la de tu primer video y probar el Do.",
+    "objetivo": "Comparar tu embocadura con la de tu primer video y aprender Si bemol.",
     "bloques": [
       {
         "tipo": "sonido",
-        "minutos": 15,
-        "actividad": "Cabeza sola y flauta completa frente al espejo: labios relajados, apertura pequeña, el aire hacia el borde."
+        "minutos": 8,
+        "actividad": "Flauta completa frente al espejo: labios relajados, apertura pequeña, el aire hacia el borde."
       },
       {
         "tipo": "tecnica",
-        "minutos": 15,
+        "minutos": 12,
         "actividad": "Grábate 1 min de frente y de lado y compáralo con el video del día 13: ¿corregiste lo que anotaste?"
       },
       {
         "tipo": "sonido",
-        "minutos": 10,
-        "actividad": "Primeros intentos de Do5 (mira su digitación en la tabla de tu método): 4 s, sin forzar."
+        "minutos": 6,
+        "actividad": "Sib4 (nuevo): aprende la digitación que traiga la tabla de tu método (al principio se usa sobre todo la del pulgar). Sol-La-Sib-La lento."
       },
       {
-        "tipo": "lectura",
-        "minutos": 10,
-        "actividad": "Drill de notas.",
-        "recurso": "musictheory.net (Exercises → Note Identification)"
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "Cumpleaños feliz. Método: REGLA DE 3 desde ♩ = 60.",
+        "melodia": "cumpleanos-feliz"
+      },
+      {
+        "tipo": "teoria",
+        "minutos": 11,
+        "actividad": "Transportar: qué es (la misma melodía en otra tonalidad) y por qué se hace. Toca Hot Cross Buns empezando en Re5 en vez de en Si4: ¿qué notas cambian?"
       }
     ],
     "logrosPosibles": [],
@@ -891,28 +977,34 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 23,
-    "titulo": "Si · La · Sol con metrónomo",
-    "objetivo": "Tocar en el pulso.",
+    "titulo": "Re mayor grave",
+    "objetivo": "Tu primera escala completa con la lengua.",
     "bloques": [
       {
         "tipo": "calentamiento",
+        "minutos": 6,
+        "actividad": "MELODÍA LENTA DE SONIDO: Amazing Grace a ♩ = 50, solo sonido.",
+        "melodia": "amazing-grace"
+      },
+      {
+        "tipo": "escalas",
         "minutos": 8,
-        "actividad": "Notas largas Si-La-Sol."
+        "actividad": "Re mayor, Re4–Re5, en blancas con «tu» a 60. Ya tienes todas sus notas."
       },
       {
-        "tipo": "sonido",
-        "minutos": 15,
-        "actividad": "Notas largas en Si4, La4 y Sol4 con el afinador; corrige con el aire, no apretando los labios."
-      },
-      {
-        "tipo": "estudios",
-        "minutos": 12,
-        "actividad": "Si-La-Sol en ritmos de negras a 60 con metrónomo."
+        "tipo": "repertorio",
+        "minutos": 10,
+        "actividad": "REPERTORIO VIVO: elige 2 piezas que ya sepas y tócalas completas sin pararte, aunque fallen notas."
       },
       {
         "tipo": "lectura",
         "minutos": 10,
-        "actividad": "Lee melodías sencillas con Si, La y Sol."
+        "actividad": "Lee melodías sencillas con Re4–Re5 y nombra las notas antes de cantarlas."
+      },
+      {
+        "tipo": "oido",
+        "minutos": 11,
+        "actividad": "Transcripción en curso: 4 compases más."
       }
     ],
     "logrosPosibles": [],
@@ -940,22 +1032,28 @@
       {
         "tipo": "revision",
         "minutos": 15,
-        "actividad": "Autoevaluación con video: grábate de frente y de lado tocando Si-La-Sol 2 min seguidos. Revísalo con la lista de docs/plan.md y compáralo con el del día 13: anota qué mejoró y 2 cosas a corregir."
+        "actividad": "Autoevaluación con video: grábate de frente y de lado tocando Cumpleaños feliz y Amazing Grace (2 min seguidos). Revísalo con la lista de docs/plan.md y compáralo con el del día 13: anota qué mejoró y 2 cosas a corregir."
       },
       {
         "tipo": "sonido",
-        "minutos": 15,
-        "actividad": "Notas largas Si-La-Sol corrigiendo lo que viste en el video."
+        "minutos": 8,
+        "actividad": "Notas largas de Re4 a Re5 corrigiendo lo que viste en el video."
       },
       {
-        "tipo": "estudios",
-        "minutos": 10,
-        "actividad": "Inventa y lee melodías con Si-La-Sol con metrónomo a 60. Inhala en los silencios."
+        "tipo": "repertorio",
+        "minutos": 8,
+        "actividad": "TOMA DEL DÍA: Cumpleaños feliz, grabada. Escúchala mañana.",
+        "melodia": "cumpleanos-feliz"
       },
       {
         "tipo": "oido",
-        "minutos": 5,
-        "actividad": "Toca de oído en la flauta frases simples con esas 3 notas."
+        "minutos": 7,
+        "actividad": "De oído en la flauta: la primera frase de «Las mañanitas» (o de una canción que sepas cantar), sin partitura."
+      },
+      {
+        "tipo": "lectura",
+        "minutos": 7,
+        "actividad": "Primera vista cantada: 8 compases."
       }
     ],
     "logrosPosibles": [],
@@ -967,31 +1065,40 @@
     "fase": "con-flauta",
     "tipo": "practica",
     "sesion": 25,
-    "titulo": "Repaso de la semana",
-    "objetivo": "Medir cuánto ha crecido tu sonido.",
+    "titulo": "Repaso: transporta tu jefe",
+    "objetivo": "Medir cuánto creció tu sonido y preparar la partitura de Wellerman.",
     "bloques": [
       {
         "tipo": "calentamiento",
-        "minutos": 8,
-        "actividad": "Cabeza sola + Si-La-Sol."
+        "minutos": 6,
+        "actividad": "Notas largas de Re4 a Re5."
       },
       {
         "tipo": "grabacion",
-        "minutos": 10,
-        "actividad": "Graba en audio Si-La-Sol en notas largas y compáralo con la grabación del día 20."
+        "minutos": 8,
+        "actividad": "Graba en audio notas largas Si-La-Sol y Jingle Bells, y compáralo con la grabación del día 20.",
+        "melodia": "jingle-bells"
       },
       {
-        "tipo": "estudios",
+        "tipo": "teoria",
         "minutos": 15,
-        "actividad": "Melodías de 3 notas."
+        "actividad": "TRANSPORTA WELLERMAN en MuseScore: Herramientas → Transportar → «A la tonalidad» Sol mayor / Mi menor, dirección «Abajo» (baja 8 semitonos, de Do menor a Mi menor). Si solo la tienes en imagen o PDF, cópiala antes en MuseScore (es lectura de la buena). Comprueba que la nota más grave sea Re4 y apunta las notas que aún no tienes (las del estribillo, como Mi5)."
       },
       {
-        "tipo": "lectura",
-        "minutos": 12,
-        "actividad": "Wellerman: lee la partitura y nombra las notas."
+        "tipo": "repertorio",
+        "minutos": 10,
+        "actividad": "CONCIERTO DE BOLSILLO: toca seguidas todas las piezas que ya sabes, sin parar entre una y otra."
+      },
+      {
+        "tipo": "repaso",
+        "minutos": 6,
+        "actividad": "Cuaderno (sin soplar): cuántas notas tienes ya, a qué tempo va cada pieza y cuál repasarás la semana que viene."
       }
     ],
-    "logrosPosibles": [],
+    "logrosPosibles": [
+      "logro-registro-grave",
+      "logro-primera-pieza"
+    ],
     "notas": "Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar."
   },
   {

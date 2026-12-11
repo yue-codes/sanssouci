@@ -1,6 +1,6 @@
 import { useComputed, useSignal } from "@preact/signals";
 import { useEffect } from "preact/hooks";
-import { Check, Pause, Play, RotateCcw, SkipForward, Timer, Trophy } from "lucide-preact";
+import { Check, Music, Pause, Play, RotateCcw, SkipForward, Timer, Trophy } from "lucide-preact";
 import AnilloProgreso from "@/components/ui/AnilloProgreso";
 import Estallido from "@/components/ui/Estallido";
 import type { RegistroDia as Registro } from "@/lib/progreso-usuario";
@@ -13,6 +13,8 @@ export interface Bloque {
   minutos: number;
   actividad: string;
   recurso?: string;
+  /** Pieza corta del bloque (su partitura se pinta más abajo, en `#pieza-<id>`). */
+  melodia?: { id: string };
 }
 
 interface Props {
@@ -187,6 +189,11 @@ export default function MisionDelDia({ numero, bloques, sesion = false, registro
                   </div>
                   <p class={`mt-1.5 leading-relaxed ${hecho ? "text-tenue line-through decoration-exito/60" : ""}`}>{b.actividad}</p>
                   {b.recurso && <p class="mt-1.5 text-sm text-tenue">Recurso: {b.recurso}</p>}
+                  {b.melodia && (
+                    <a href={`#pieza-${b.melodia.id}`} class="mt-1.5 inline-flex items-center gap-1.5 text-sm font-semibold text-acento hover:text-acento-claro">
+                      <Music size={14} aria-hidden="true" /> Ver y escuchar la partitura <span aria-hidden="true">↓</span>
+                    </a>
+                  )}
                   {!hecho && !enCurso && (
                     <button type="button" onClick={() => empezar(i)} class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-acento hover:text-acento-claro">
                       <SkipForward size={13} aria-hidden="true" /> Cronometrar esta etapa

@@ -4,6 +4,8 @@
  * Arriba, la portada con la imagen de su zona (o de su jefe), el objetivo y el
  * recorrido de los 90 días (`RecorridoPlan`). Debajo, el combate si hay jefe
  * (`AnuncioJefe`), la sesión como misión con cronómetro y las recompensas posibles.
+ * Si algún bloque propone una pieza corta, debajo de la misión van sus partituras
+ * (isla `Partitura`: se ven, suenan y se puede tocar encima).
  * La misión y sus recompensas son una Server Island (`MisionConProgreso`,
  * `server:defer`): la página sigue siendo estática y solo ese trozo se genera en
  * cada visita, con tu sesión (si el día ya está guardado, qué talentos tienes). Los días de descanso son un campamento.
@@ -19,11 +21,13 @@ import NavegacionVecinos from "@/components/ui/NavegacionVecinos.astro";
 import MisionConProgreso from "@/components/sesion/MisionConProgreso.astro";
 import AnuncioJefe from "@/components/jefes/AnuncioJefe.astro";
 import RecorridoPlan from "@/components/calendario/RecorridoPlan.astro";
+import Partitura from "@/components/melodias/Partitura";
 import { HITO } from "@/components/calendario/hitos";
 import { cargarContenido } from "@/lib/contenido";
 import { hitosDelDia, minutosDelDia, primerDiaConFlauta, zonaDelDia } from "@/lib/calendario";
 import { DIAS_DEL_PLAN, posicionEnSemana, semanaDelDia } from "@/lib/plan";
 import { IMAGEN_ZONA, IMAGENES, imagenDeJefe } from "@/config/imagenes";
+import { campoAbc, rangoDeAbc, tonalidadDeAbc } from "@/lib/notas";
 
 export async function getStaticPaths() {
   const dias = await getCollection("dias");
@@ -45,6 +49,13 @@ const siguientePractica = dias.slice(i + 1).find((x) => x.data.tipo !== "descans
 
 // La imagen: la del jefe en su día, una tranquila en los descansos y la de la zona el resto.
 const imagen = jefe ? imagenDeJefe(jefe.id) : descanso ? IMAGENES.siluetaVentana : (IMAGEN_ZONA[zona.id] ?? IMAGENES.animeCian);
+
+// Las piezas cortas del día, sin repetir, en el orden en que aparecen en la misión.
+const melodias = [...new Set(d.bloques.flatMap((b) => (b.melodia ? [b.melodia.id] : [])))].map((id) => c.melodiaPorId.get(id)!);
+const detalles = (abc: string) => {
+  const r = rangoDeAbc(abc);
+  return [tonalidadDeAbc(abc), campoAbc(abc, "M"), r && `${r.grave}–${r.aguda}`].filter(Boolean).join(" · ");
+};
 
 const vecino = (x?: (typeof dias)[number]) =>
   x && { href: `/dias/${x.data.numero}`, etiqueta: `Día ${x.data.numero}`, titulo: x.data.titulo };
@@ -142,6 +153,23 @@ const vecino = (x?: (typeof dias)[number]) =>
             </div>
           </div>
         </MisionConProgreso>
+      </section>
+    )}
+
+    <!-- ============ PIEZAS CORTAS ============ -->
+    {melodias.length > 0 && (
+      <section class="mt-20" aria-labelledby="piezas-del-dia">
+        <EncabezadoSeccion
+          id="piezas-del-dia"
+          eyebrow="Para la flauta"
+          titulo={melodias.length === 1 ? "La pieza de hoy" : "Las piezas de hoy"}
+          descripcion="Escúchala antes de tocarla. Baja el tempo y toca encima: la nota que suena se ilumina."
+        />
+        <div class="grid max-w-4xl gap-8">
+          {melodias.map((m) => (
+            <Partitura client:visible id={m.id} titulo={m.data.titulo} origen={m.data.origen} desdeDia={m.data.desdeDia} detalles={detalles(m.data.abc)} abc={m.data.abc} nota={m.data.nota} />
+          ))}
+        </div>
       </section>
     )}
 

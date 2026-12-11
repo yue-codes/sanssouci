@@ -12,6 +12,16 @@
 2. ✅ (3 nov 2026) El usuario aprobó todo el rediseño: `/niveles/[id]`, `/logros`, `/canciones`, `/canciones/[id]`, `/panel` y `/entrar`.
    - **No ejecutes `pnpm dev` tú.**
 
+## 0-. Fase 8 (10 dic 2026): plan más activo, en diseño
+
+Diseño en `docs/diseno-fase-8.md`, **aprobado** el 10 dic 2026 (Always With Me en Do mayor). Pasos 8a–8d en su §10.
+
+- ✅ **8a (10 dic):** calendario de notas y lector de ABC (`src/lib/notas.ts`), `melodias.json` (7 piezas), `bloque.melodia`, regla 4 de `pnpm verificar`, días 8–34 reescritos, `docs/piezas-cortas.md`. Verificado: `verificar`, `astro check` (0 errores), `build`.
+- ✅ **8b (10 dic):** abcjs instalado; isla `Partitura` en `/dias/[n]` y enlace desde el bloque de la misión. Verificado: `astro check`, `auditar` (274 páginas) y las 7 partituras sin avisos de abcjs. **Falta que el usuario lo pruebe en `pnpm dev`** (p. ej. `/dias/10`): dibujo, sonido, tempo, metrónomo y nota iluminada.
+- `docs/plan.md` («Cómo practicar una pieza», el libro, la rotación del calentamiento y las clases) pasó a 8d.
+- **8c (antes del día 29):** días 35–90. **Ojo:** hasta entonces el día 36 sigue diciendo «notas nuevas: Do, Fa y Mi», que ya se aprendieron en las semanas 2–3.
+- **8d:** logros nuevos, `/repertorio`, documentación.
+
 ## 0a. Fase 7 (10 dic 2026): plan sin fechas, hecha y aprobada
 
 Decidido con el usuario el 10 dic 2026: el plan va **por días, no por fechas**; cada persona elige su día 1; los descansos son los días 4 y 7 de cada semana del plan; «Retomar donde lo dejé» corre el día 1 si falta. Su progreso se reinició y su **día 1 = viernes 11 dic 2026** (ya guardado en Supabase). La flauta llega el **martes 15 dic = día 5**. Diseño y porqués: `docs/diseno-fase-7.md`.

@@ -10,10 +10,10 @@
       "lectura": "Clave de sol, líneas adicionales hasta Do7, lectura con metrónomo.",
       "teoria": "Figuras y compases, puntillos, tonos y semitonos, escalas mayores, armaduras, intervalos.",
       "respiracion": "Respiración diafragmática y soplido sostenido.",
-      "sonido": "Desde el día 5 (llega la flauta): cabeza sola y Si-La-Sol en bloques cortos. Escucha activa de Galway, Pahud y Rampal.",
+      "sonido": "Desde el día 5 (llega la flauta): cabeza sola; desde el 8, Si, La, Sol, Do y Re (mano izquierda) y después Fa, Mi, Re y Fa# graves, en bloques cortos y con «tu» desde la primera nota. Escucha activa de Galway, Pahud y Rampal.",
       "escalas": "Construcción teórica; tocarlas en guitarra.",
       "estudios": "Tabla de digitaciones en la flauta, sin soplar.",
-      "repertorio": "Transcribir de oído con la guitarra."
+      "repertorio": "Transcribir de oído con la guitarra y, en la flauta, una pieza corta por semana (docs/piezas-cortas.md)."
     },
     "requisitosParaPasar": [
       "logro-clave-sol",

@@ -28,6 +28,9 @@ src/
 │   │                  sesionDeReferencia (qué sesión enseñar «hoy») (puras)
 │   ├── formato.ts     formato para mostrar: duracion, sumarMinutos (puras)
 │   ├── partitura.ts   los 90 días como partitura: componerPartitura (pura, va al navegador)
+│   ├── notas.ts       notas de la flauta (fase 8): CALENDARIO_NOTAS, notasHastaDia, y lectura de ABC:
+│   │                  notasDeAbc, rangoDeAbc, tonalidadDeAbc, notasQueFaltan (puras, sin imports;
+│   │                  las usan los scripts y van al navegador)
 │   ├── arbol.ts       nodos y disposición del árbol: construirNodosArbol, posicionarArbol
 │   ├── supabase.ts    crearClienteServidor, usuarioActual, rutaInterna (solo servidor)
 │   ├── progreso-usuario.ts  progreso real desde Supabase: cargarProgreso, progresoDeVisita
@@ -58,6 +61,7 @@ src/
 │   ├── cuenta/        lo que se ve en /panel, /entrar, /perfil y /contrasena: PantallaPanel;
 │   │                  PantallaCuenta (marco común); TarjetaEntrar + estado-entrar.ts;
 │   │                  TarjetaPerfil; TarjetaContrasena; isla CampoContrasena (mostrar u ocultar)
+│   ├── melodias/      isla Partitura (abcjs: dibuja, toca y sigue las piezas cortas)
 │   └── sesion/        isla MisionDelDia (cronómetro); ResumenSesion; bloques.ts
 ├── layouts/         Esqueletos de página (Base.astro)
 ├── middleware.ts    Sesión de cada petición de servidor y protección de RUTAS_PRIVADAS
@@ -192,6 +196,17 @@ Instalado: **motion** (animaciones; su versión para el DOM funciona con Preact)
 - **Nunca queda contenido oculto:** el estado inicial (opacidad 0) solo se aplica si `<html>` tiene la clase `movimiento`, que pone un script en `<head>` cuando el sistema no pide menos movimiento. Si `movimiento.ts` no carga en 2,5 s, la clase se quita.
 - Las islas que animan (`PartituraNoventaDias`, `IndiceRutas`) comprueban esa misma clase antes de animar.
 - **Cambio de página:** View Transitions nativas entre documentos (`@view-transition` en `global.css`), sin router de JavaScript.
+
+## Partituras (abcjs)
+
+Instalado el 10 dic 2026 (fase 8): **abcjs**, que dibuja una partitura escrita en notación ABC (texto) y la toca en el navegador. Las piezas cortas viven en `src/data/melodias.json` (campo `abc`); la tonalidad, el compás y el rango salen del ABC con `@/lib/notas`, no se guardan.
+
+- **Isla `Partitura`** (`client:visible`): importa abcjs con `import()` dentro de un `useEffect`, porque solo funciona en el navegador. Así va en un archivo aparte que solo descargan las páginas con partitura.
+- **No le pongas hijos de Preact al `div` donde dibuja abcjs:** lo reemplaza entero y Preact se confundiría al volver a pintar.
+- **Colores:** se dibuja con `foregroundColor: "currentColor"`, así hereda el color del texto del tema. La nota que suena recibe la clase `nota-sonando` (con `TimingCallbacks`) y se pinta con `[&_.nota-sonando]:text-acento`.
+- **Sonido:** `synth.CreateSynth` con el instrumento 73 (flauta), el tempo elegido (`qpm`) y metrónomo opcional (`drum` + `drumIntro: 1`, con `extraMeasuresAtBeginning: 1` en el cursor para que vayan a la par). El sintetizador se crea al pulsar «Escuchar», porque los navegadores solo dejan sonar audio después de un clic. **El sonido de flauta se descarga de los servidores de abcjs** la primera vez (sin conexión, la partitura se ve pero no suena).
+- **Accesibilidad:** `ariaLabel` en el SVG, detalles en texto, controles con etiqueta y estado en `aria-live`. El texto ABC va en un `<details>` para copiarlo.
+- **`pnpm verificar`** comprueba que cada pieza use solo notas que ya se tocan en su `desdeDia` (`notasQueFaltan`). Para revisar una partitura a mano en Node: `abcjs.parseOnly(abc)[0].warnings`.
 
 ## Documentación del código
 

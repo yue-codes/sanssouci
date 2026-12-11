@@ -7,6 +7,7 @@ Este es el documento de entrada. Lo que cambia con frecuencia está en `src/data
 | [mapa.md](mapa.md) | Las 9 zonas, sus jefes con las condiciones de victoria, el temario por zona y todos los logros |
 | [plan-90-dias.md](plan-90-dias.md) | Los 90 días, día por día (sin fechas: tu día 1 es el día que empiezas) |
 | [catalogo.md](catalogo.md) | Todas las obras de tu lista, por ruta y dificultad, con sus versiones |
+| [piezas-cortas.md](piezas-cortas.md) | Las piezas cortas de cada semana, con su partitura en ABC (generado) |
 | [clasificar-cancion.md](clasificar-cancion.md) | Cómo clasificar una canción nueva |
 
 ---
@@ -56,7 +57,7 @@ Sin maestro, el plan elige los estudios. Gariboldi, Köhler y Andersen son de do
 
 | Bloque | Antes de la flauta (días 1–4) y bloque corto (semanas 1–4) | Con flauta (semanas 5–13) |
 |---|---|---|
-| Calentamiento | Respiración, soplido sostenido y, desde el día 5, cabeza sola y notas largas Si-La-Sol | Notas largas (Trevor Wye, Tono) |
+| Calentamiento | Respiración, soplido sostenido y, desde el día 5, cabeza sola y, desde el 8, notas largas con las notas que ya tienes (calendario en `src/lib/notas.ts`) y una pieza corta por semana ([piezas-cortas.md](piezas-cortas.md)) | Notas largas (Trevor Wye, Tono) |
 | Técnica | Lectura, ritmo y teoría | Escalas y articulación |
 | Estudios | Digitación en la flauta, sin soplar | Ejercicios y lectura |
 | Repertorio | Transcribir de oído con la guitarra | Piezas de tu lista |

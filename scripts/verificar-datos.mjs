@@ -3,6 +3,7 @@
 import { readFileSync } from "node:fs";
 // Node entiende TypeScript sencillo: la regla de los descansos vive en un solo sitio.
 import { DIAS_DEL_PLAN, esDiaDeDescanso } from "../src/lib/plan.ts";
+import { notasQueFaltan } from "../src/lib/notas.ts";
 
 const leer = (n) => JSON.parse(readFileSync(new URL(`../src/data/${n}.json`, import.meta.url), "utf8"));
 const canciones = leer("canciones");
@@ -54,8 +55,26 @@ for (const n of niveles) {
   check(j?.nivel === n.id, `El jefe de ${n.id} (${n.jefe}) no pertenece a ese nivel.`);
 }
 
+// 4. Piezas cortas: cada una usa solo notas que ya se tocan en su `desdeDia` (calendario en
+//    src/lib/notas.ts), y ningún día la propone antes de ese día.
+const melodias = leer("melodias");
+for (const m of melodias) {
+  try {
+    const faltan = notasQueFaltan(m.abc, m.desdeDia);
+    check(faltan.length === 0, `${m.id} pide notas que el día ${m.desdeDia} aún no se tocan: ${faltan.join(", ")}.`);
+  } catch (e) {
+    check(false, `${m.id}: ${e.message}`);
+  }
+}
+for (const d of dias) {
+  for (const b of d.bloques.filter((x) => x.melodia)) {
+    const m = melodias.find((x) => x.id === b.melodia);
+    check(!m || d.numero >= m.desdeDia, `${d.id} propone ${b.melodia}, que no se puede tocar hasta el día ${m?.desdeDia}.`);
+  }
+}
+
 if (errores.length) {
   console.error(`✗ ${errores.length} problema(s):\n- ${errores.join("\n- ")}`);
   process.exit(1);
 }
-console.log(`✓ Datos coherentes: ${canciones.length} obras, ${extras.length} extras, ${ids.length} videos, ${practica.length} sesiones.`);
+console.log(`✓ Datos coherentes: ${canciones.length} obras, ${extras.length} extras, ${ids.length} videos, ${practica.length} sesiones, ${melodias.length} piezas cortas.`);

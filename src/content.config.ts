@@ -147,6 +147,8 @@ const bloque = z.object({
   minutos: z.number().int().positive(),
   actividad: z.string(),
   recurso: z.string().optional(),
+  /** Pieza corta que se toca en este bloque (su partitura está en `melodias.json`). */
+  melodia: reference("melodias").optional(),
 });
 
 const dias = defineCollection({
@@ -182,6 +184,23 @@ const arranque = defineCollection({
   }),
 });
 
+/**
+ * Piezas cortas del plan (fase 8): melodías de dominio público, fuera del catálogo, con la
+ * partitura en notación ABC escrita en las notas que ya se saben en `desdeDia`.
+ * La tonalidad, el compás y el rango no se guardan: salen del ABC (`@/lib/notas`).
+ * `pnpm verificar` comprueba que ninguna pida una nota antes de tiempo.
+ */
+const melodias = defineCollection({
+  loader: file("src/data/melodias.json"),
+  schema: z.object({
+    titulo: z.string(),
+    origen: z.string(),
+    desdeDia: z.number().int().min(1).max(90),
+    abc: z.string().regex(/^X:/m).regex(/^K:/m),
+    nota: z.string().optional(),
+  }),
+});
+
 /** Una sesión de práctica genérica (sin fecha): las de la semana tipo. */
 const sesion = z.object({
   titulo: z.string(),
@@ -206,4 +225,4 @@ const semanas = defineCollection({
 });
 
 /** Colecciones que Astro registra (los nombres son los de `getCollection("…")`). */
-export const collections = { rutas, logros, niveles, jefes, canciones, extras, dias, arranque, semanas };
+export const collections = { rutas, logros, niveles, jefes, canciones, extras, dias, arranque, semanas, melodias };

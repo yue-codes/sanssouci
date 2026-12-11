@@ -1,0 +1,58 @@
+[
+  {
+    "id": "hot-cross-buns",
+    "titulo": "Hot Cross Buns",
+    "origen": "Inglaterra, canción popular (s. XVIII)",
+    "desdeDia": 10,
+    "abc": "X:1\nT:Hot Cross Buns\nM:4/4\nL:1/4\nQ:1/4=60\nK:G\nB A G2 | B A G2 | G/G/G/G/ A/A/A/A/ | B A G2 |]",
+    "nota": "Tu primera melodía con tres notas. Empieza cada nota con «tu»."
+  },
+  {
+    "id": "au-clair-de-la-lune",
+    "titulo": "Au clair de la lune (frases A)",
+    "origen": "Francia, canción popular (s. XVIII)",
+    "desdeDia": 12,
+    "abc": "X:1\nT:Au clair de la lune (frases A)\nM:4/4\nL:1/4\nQ:1/4=60\nK:G\n|: G G G A | B2 A2 | G B A A | G4 :|",
+    "nota": "Solo las frases A, que usan Sol, La y Si; la frase del medio pide notas que llegan después. Respira en el silencio que deja la redonda."
+  },
+  {
+    "id": "jingle-bells",
+    "titulo": "Jingle Bells (estribillo)",
+    "origen": "James Lord Pierpont, 1857",
+    "desdeDia": 15,
+    "abc": "X:1\nT:Jingle Bells (estribillo)\nM:4/4\nL:1/4\nQ:1/4=60\nK:G\nB B B2 | B B B2 | B d G3/2 A/ | B4 |\nc c c3/2 c/ | c B B B/B/ | B A A B | A2 d2 |\nB B B2 | B B B2 | B d G3/2 A/ | B4 |\nc c c3/2 c/ | c B B B/B/ | d d c A | G4 |]",
+    "nota": "Las dos mitades empiezan igual: apréndete bien la primera y la segunda sale casi sola."
+  },
+  {
+    "id": "hanschen-klein",
+    "titulo": "Hänschen klein (Lightly Row)",
+    "origen": "Alemania, canción popular (s. XIX)",
+    "desdeDia": 15,
+    "abc": "X:1\nT:Hänschen klein (Lightly Row)\nM:4/4\nL:1/4\nQ:1/4=60\nK:G\nd B B2 | c A A2 | G A B c | d d d2 |\nd B B2 | c A A2 | G B d d | G4 |\nA A A A | A B c2 | B B B B | B c d2 |\nd B B2 | c A A2 | G B d d | G4 |]",
+    "nota": "Cinco notas seguidas (Sol a Re) en todas las combinaciones: es un estudio disfrazado de canción."
+  },
+  {
+    "id": "himno-a-la-alegria",
+    "titulo": "Himno a la alegría",
+    "origen": "Ludwig van Beethoven, Sinfonía nº 9 (1824)",
+    "desdeDia": 22,
+    "abc": "X:1\nT:Himno a la alegría\nC:L. van Beethoven\nM:4/4\nL:1/4\nQ:1/4=60\nK:G\nB B c d | d c B A | G G A B | B3/2 A/ A2 |\nB B c d | d c B A | G G A B | A3/2 G/ G2 |\nA A B G | A B/c/ B G | A B/c/ B A | G A D2 |\nB B c d | d c B A | G G A B | A3/2 G/ G2 |]",
+    "nota": "El salto a Re4 al final de la tercera frase es la prueba de tu registro grave: si no sale, tócalo una octava arriba (Re5) hasta que salga."
+  },
+  {
+    "id": "amazing-grace",
+    "titulo": "Amazing Grace",
+    "origen": "John Newton (letra, 1779); melodía «New Britain» (1829)",
+    "desdeDia": 24,
+    "abc": "X:1\nT:Amazing Grace\nM:3/4\nL:1/4\nQ:1/4=72\nK:G\nD | G2 B/G/ | B2 A | G2 E | D2 D | G2 B/G/ | B2 A | d3- | d2 B |\nd2 B/G/ | B2 A | G2 E | D2 D | G2 B/G/ | B2 A | G3- | G2 |]",
+    "nota": "Tu primera pieza en 3/4 y con notas largas: sostén el aire hasta el final de cada una. Respira en las notas de un tiempo que van antes de cada frase."
+  },
+  {
+    "id": "cumpleanos-feliz",
+    "titulo": "Cumpleaños feliz",
+    "origen": "Mildred y Patty Hill (melodía de 1893)",
+    "desdeDia": 29,
+    "abc": "X:1\nT:Cumpleaños feliz\nM:3/4\nL:1/4\nQ:1/4=80\nK:G\nD3/4 D/4 | E D G | F2 D3/4 D/4 | E D A | G2 D3/4 D/4 | d B G | F E c3/4 c/4 | B G A | G2 |]",
+    "nota": "La pieza más útil del plan: la vas a tocar en cada cumpleaños. En el salto de Re4 a Re5 (tercera frase) levantas solo el índice izquierdo: lo demás lo hace el aire, con más velocidad y no con más fuerza."
+  }
+]

@@ -29,10 +29,10 @@ Aprender a leer, contar y escuchar mientras das tus primeros soplidos. Lo que co
 - **Lectura:** Clave de sol, líneas adicionales hasta Do7, lectura con metrónomo.
 - **Teoria:** Figuras y compases, puntillos, tonos y semitonos, escalas mayores, armaduras, intervalos.
 - **Respiracion:** Respiración diafragmática y soplido sostenido.
-- **Sonido:** Desde el día 5 (llega la flauta): cabeza sola y Si-La-Sol en bloques cortos. Escucha activa de Galway, Pahud y Rampal.
+- **Sonido:** Desde el día 5 (llega la flauta): cabeza sola; desde el 8, Si, La, Sol, Do y Re (mano izquierda) y después Fa, Mi, Re y Fa# graves, en bloques cortos y con «tu» desde la primera nota. Escucha activa de Galway, Pahud y Rampal.
 - **Escalas:** Construcción teórica; tocarlas en guitarra.
 - **Estudios:** Tabla de digitaciones en la flauta, sin soplar.
-- **Repertorio:** Transcribir de oído con la guitarra.
+- **Repertorio:** Transcribir de oído con la guitarra y, en la flauta, una pieza corta por semana (docs/piezas-cortas.md).
 
 ### Para pasar de zona
 

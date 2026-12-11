@@ -1,18 +1,19 @@
 // Genera documentos Markdown legibles a partir de src/data (la única fuente de verdad).
-// Uso: pnpm generar-docs  →  docs/mapa.md, docs/catalogo.md, docs/plan-90-dias.md
-// No edites esos tres archivos a mano: se sobrescriben cada vez que ejecutas el script.
+// Uso: pnpm generar-docs  →  docs/mapa.md, docs/catalogo.md, docs/plan-90-dias.md, docs/piezas-cortas.md
+// No edites esos archivos a mano: se sobrescriben cada vez que ejecutas el script.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 // Node entiende TypeScript sencillo: el ritmo del plan vive en un solo sitio.
 import { semanaDelDia } from "../src/lib/plan.ts";
+import { campoAbc, rangoDeAbc, tonalidadDeAbc } from "../src/lib/notas.ts";
 
 const raiz = new URL("../", import.meta.url);
 const leer = (n) => JSON.parse(readFileSync(new URL(`src/data/${n}.json`, raiz), "utf8"));
-const [rutas, niveles, jefes, logros, canciones, extras, dias] =
-  ["rutas", "niveles", "jefes", "logros", "canciones", "extras", "dias"].map(leer);
+const [rutas, niveles, jefes, logros, canciones, extras, dias, melodias] =
+  ["rutas", "niveles", "jefes", "logros", "canciones", "extras", "dias", "melodias"].map(leer);
 
 // --- utilidades -------------------------------------------------------------
 const porId = (lista) => new Map(lista.map((x) => [x.id, x]));
-const N = porId(niveles), J = porId(jefes), L = porId(logros), C = porId(canciones);
+const N = porId(niveles), J = porId(jefes), L = porId(logros), C = porId(canciones), M = porId(melodias);
 const AVISO = "<!-- Archivo generado por scripts/generar-docs.mjs. No lo edites a mano: cambia src/data y ejecuta `pnpm generar-docs`. -->\n\n";
 const USO = { "de-oido": "de oído", acompanamiento: "acompañamiento" };
 const yt = (id) => `https://www.youtube.com/watch?v=${id}`;
@@ -110,11 +111,26 @@ const escribir = (nombre, contenido) => {
       const min = d.bloques.reduce((t, b) => t + b.minutos, 0);
       md += `\n### Día ${d.numero} · ${d.jefe ? "⚔️ " : ""}${d.titulo}\n\n`;
       md += `*Sesión ${d.sesion} · ${min} min* — ${d.objetivo}\n\n`;
-      md += d.bloques.map((b) => `- [ ] **${b.tipo}** (${b.minutos} min): ${b.actividad}${b.recurso ? ` *(${b.recurso})*` : ""}`).join("\n") + "\n";
+      md += d.bloques.map((b) => `- [ ] **${b.tipo}** (${b.minutos} min): ${b.actividad}${b.recurso ? ` *(${b.recurso})*` : ""}${b.melodia ? ` 🎼 [${M.get(b.melodia).titulo}](piezas-cortas.md#${b.melodia})` : ""}`).join("\n") + "\n";
       if (d.logrosPosibles.length) md += `\n🏅 Logros posibles: ${nombreLogros(d.logrosPosibles)}\n`;
       if (d.jefe) md += `\n⚔️ **${J.get(d.jefe).nombre}**: condiciones de victoria en [mapa.md](mapa.md).\n`;
       if (d.notas) md += `\n> ${d.notas}\n`;
     }
   }
   escribir("plan-90-dias.md", md);
+}
+
+// --- piezas-cortas.md -------------------------------------------------------
+{
+  let md = `# Piezas cortas\n\n`;
+  md += `Una por semana, de dominio público y escritas en las notas que ya tocas ese día (calendario en \`src/lib/notas.ts\`). `;
+  md += `En la web, cada pieza se ve y suena en la página de su día. Aquí va su texto ABC, por si quieres pegarlo en otro programa (por ejemplo, https://editor.drawthedots.com).\n`;
+  for (const m of [...melodias].sort((a, b) => a.desdeDia - b.desdeDia)) {
+    const r = rangoDeAbc(m.abc);
+    md += `\n<a id="${m.id}"></a>\n\n## ${m.titulo}\n\n`;
+    md += `*${m.origen}* · desde el día ${m.desdeDia} · ${tonalidadDeAbc(m.abc)}, ${campoAbc(m.abc, "M")} · ${r.grave}–${r.aguda}\n\n`;
+    if (m.nota) md += `${m.nota}\n\n`;
+    md += "```abc\n" + m.abc + "\n```\n";
+  }
+  escribir("piezas-cortas.md", md);
 }

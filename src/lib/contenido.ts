@@ -18,6 +18,8 @@ export type Ruta = CollectionEntry<"rutas">;
 export type SesionArranque = CollectionEntry<"arranque">;
 /** La semana tipo de una zona (la rutina después del día 90). */
 export type SemanaTipo = CollectionEntry<"semanas">;
+/** Una pieza corta del plan (partitura en ABC). */
+export type Melodia = CollectionEntry<"melodias">;
 /** Categoría de un logro (cada una es una rama del árbol de habilidades). */
 export type CategoriaLogro = Logro["data"]["categoria"];
 
@@ -31,7 +33,7 @@ export type CategoriaLogro = Logro["data"]["categoria"];
  * const jefe = c.jefePorId.get("jefe-0");
  */
 export async function cargarContenido() {
-  const [rutas, niveles, jefes, logros, canciones, dias, arranque, semanas] = await Promise.all([
+  const [rutas, niveles, jefes, logros, canciones, dias, arranque, semanas, melodias] = await Promise.all([
     getCollection("rutas"),
     getCollection("niveles"),
     getCollection("jefes"),
@@ -40,18 +42,21 @@ export async function cargarContenido() {
     getCollection("dias"),
     getCollection("arranque"),
     getCollection("semanas"),
+    getCollection("melodias"),
   ]);
   const indice = <T extends { id: string }>(xs: T[]) => new Map(xs.map((x) => [x.id, x]));
   return {
     rutas, logros, canciones, dias, jefes,
     arranque: [...arranque].sort((a, b) => a.data.numero - b.data.numero),
     semanas,
+    melodias: [...melodias].sort((a, b) => a.data.desdeDia - b.data.desdeDia),
     niveles: [...niveles].sort((a, b) => a.data.orden - b.data.orden),
     rutaPorId: indice(rutas),
     nivelPorId: indice(niveles),
     jefePorId: indice(jefes),
     logroPorId: indice(logros),
     cancionPorId: indice(canciones),
+    melodiaPorId: indice(melodias),
   };
 }
 

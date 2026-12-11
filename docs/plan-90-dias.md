@@ -74,26 +74,26 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 ## Semana 2 · días 8–14 · con flauta
 
-### Día 8 · Armar la flauta y las primeras agudas
+### Día 8 · Armar la flauta y el primer Si
 
-*Sesión 6 · 55 min* — Sostener la flauta completa con buena postura y leer por encima del pentagrama.
+*Sesión 6 · 51 min* — Sostener la flauta completa con buena postura y sacar la primera nota con la lengua.
 
 - [ ] **respiracion** (5 min): Soplido 'sss': intenta 15 s parejos.
-- [ ] **sonido** (10 min): Cabeza sola: 4 sonidos de 4 s, tapada y abierta.
-- [ ] **tecnica** (10 min): Flauta completa frente al espejo: armado (la embocadura alineada con la primera llave), posición de las manos y apoyo en tres puntos (barbilla, base del índice izquierdo y pulgar derecho). Sin soplar todavía.
-- [ ] **lectura** (12 min): Líneas adicionales arriba: La5, Si5 y Do6. Drill de 5 rondas. *(musictheory.net (Exercises → Note Identification))*
+- [ ] **tecnica** (10 min): Flauta completa frente al espejo: armado (la embocadura alineada con la primera llave), posición de las manos y apoyo en tres puntos (barbilla, base del índice izquierdo y pulgar derecho).
+- [ ] **sonido** (8 min): Si4 (mano izquierda: pulgar e índice; meñique derecho en la llave de Mi bemol). Empieza cada nota con la lengua: «tu», la punta detrás de los dientes de arriba, y el aire no se corta. Notas de 4 s.
+- [ ] **lectura** (10 min): Líneas adicionales arriba: La5, Si5 y Do6. Drill de 5 rondas. *(musictheory.net (Exercises → Note Identification))*
 - [ ] **ritmo** (10 min): Puntillo: blanca con puntillo y negra con puntillo, a 60.
 - [ ] **teoria** (8 min): Escala de Sol mayor (Fa#). Escríbela y tócala en la guitarra.
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-### Día 9 · Primer Si
+### Día 9 · Si y La
 
-*Sesión 7 · 47 min* — La primera nota con la flauta completa.
+*Sesión 7 · 45 min* — La segunda nota y pasar de una a otra.
 
 - [ ] **respiracion** (5 min): Respiración diafragmática de pie, con la postura de la flauta.
-- [ ] **sonido** (12 min): Si4 con la flauta completa (mano izquierda: pulgar e índice; meñique derecho en la llave de Mi bemol). Notas largas de 4 s, sin apretar los labios (Trevor Wye, Practice Book vol. 1: Tono, primeras páginas).
-- [ ] **lectura** (12 min): Re6 a Sol6. Ve más despacio y sin errores. *(musictheory.net (Exercises → Note Identification))*
+- [ ] **sonido** (10 min): Notas largas de 4 s en Si4 y La4, cada una empezada con «tu». Después, Si→La sin cortar el aire (Trevor Wye, Practice Book vol. 1: Tono, primeras páginas).
+- [ ] **lectura** (12 min): Lee y nombra melodías cortas con Sol, La y Si; luego digítalas en la flauta, sin soplar, diciendo cada nota.
 - [ ] **ritmo** (8 min): Ligaduras de prolongación.
 - [ ] **oido** (10 min): Intervalos de 2ª y 3ª al oído. *(teoria.com (ejercicios en español))*
 
@@ -101,27 +101,29 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-### Día 10 · Si y La
+### Día 10 · Sol y tu primera melodía
 
-*Sesión 8 · 49 min* — La segunda nota y las semicorcheas.
+*Sesión 8 · 47 min* — La tercera nota y una canción entera con tres notas.
 
 - [ ] **respiracion** (5 min): Soplido 'sss' de 15–20 s.
-- [ ] **sonido** (12 min): Notas largas en Si4 y La4. Pasa de una a otra sin cortar el aire.
-- [ ] **teoria** (10 min): Escalas de Re mayor y Fa mayor (Si bemol).
-- [ ] **ritmo** (10 min): Semicorcheas (4 por pulso) a 60, contando 1-y-2-y…
+- [ ] **sonido** (6 min): Notas largas Si4, La4 y Sol4 (Sol es la nueva: los tres dedos de la mano izquierda), cada una con «tu».
+- [ ] **repertorio** (6 min): Hot Cross Buns. Método: CANTAR ANTES DE TOCAR (cántala con el nombre de las notas) → DEDOS SIN AIRE (digítala mientras la cantas) → tócala. Meta: entera a ♩ = 60 sin pararte. 🎼 [Hot Cross Buns](piezas-cortas.md#hot-cross-buns)
+- [ ] **teoria** (12 min): Escalas de Re mayor y Fa mayor (Si bemol).
 - [ ] **oido** (12 min): La Llorona: saca de oído en la guitarra la primera frase.
+- [ ] **lectura** (6 min): Drill de notas del pentagrama. *(musictheory.net (Exercises → Note Identification))*
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 **Día 11**: descanso.
 
-### Día 12 · Si · La · Sol
+### Día 12 · Do
 
-*Sesión 9 · 47 min* — La tercera nota y el mapa de dedos en la flauta.
+*Sesión 9 · 45 min* — La cuarta nota y el mapa de dedos.
 
 - [ ] **respiracion** (5 min): Rutina de respiración: inhala 4, exhala 8, cinco veces.
-- [ ] **sonido** (12 min): Notas largas en Si4, La4 y Sol4 con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla.
-- [ ] **tecnica** (12 min): Digitaciones de Si, La, Sol, Do y Re graves en la flauta, sin soplar: nombra cada nota en voz alta mientras la digitas.
+- [ ] **sonido** (6 min): Do5 (nuevo: solo el dedo medio izquierdo y el meñique derecho) y Si-La-Sol en notas largas, con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla.
+- [ ] **repertorio** (6 min): Au clair de la lune (frases A). Método: TROZOS (2 compases; unes un trozo con el siguiente cuando los dos salen). Meta: la frase entera dos veces seguidas. 🎼 [Au clair de la lune (frases A)](piezas-cortas.md#au-clair-de-la-lune)
+- [ ] **tecnica** (10 min): Digitaciones de Sol a Re5 y de Fa, Mi y Re graves en la flauta, sin soplar: nombra cada nota en voz alta mientras la digitas.
 - [ ] **lectura** (10 min): Primera vista: canta una melodía nueva de 4 compases con el nombre de las notas.
 - [ ] **escucha** (8 min): Busca a 3 flautistas en una misma obra (por ejemplo, Syrinx de Debussy) y compáralos.
 
@@ -131,41 +133,44 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 ### Día 13 · Repaso de la semana
 
-*Sesión 10 · 45 min* — Test de agudas, La Llorona y tu primera autoevaluación de postura.
+*Sesión 10 · 47 min* — Test de agudas, tu primer video de postura y tu primera toma del día.
 
 - [ ] **repaso** (10 min): Test de Do4 a Do7: meta de 20 notas en menos de 60 s. *(musictheory.net (Exercises → Note Identification))*
-- [ ] **revision** (10 min): Autoevaluación con video: grábate de frente y de lado tocando Si-La-Sol 1 min. Revísalo con la lista de postura y embocadura de docs/plan.md (hombros, muñecas, cabeza, labios, apertura) y anota 2 cosas a corregir.
+- [ ] **revision** (10 min): Autoevaluación con video: grábate de frente y de lado tocando Hot Cross Buns y notas largas Si-La-Sol-Do (1 min). Revísalo con la lista de postura y embocadura de docs/plan.md (hombros, muñecas, cabeza, labios, apertura) y anota 2 cosas a corregir.
+- [ ] **repertorio** (6 min): TOMA DEL DÍA: graba una toma de Au clair de la lune y escúchala mañana (no en caliente). 🎼 [Au clair de la lune (frases A)](piezas-cortas.md#au-clair-de-la-lune)
 - [ ] **ritmo** (8 min): 8 compases con puntillos y semicorcheas a 60.
-- [ ] **guitarra** (17 min): La Llorona completa de oído.
+- [ ] **guitarra** (13 min): La Llorona completa de oído.
 
 🏅 Logros posibles: Clave de sol, Puntillos y ligaduras, Aire largo, Postura revisada, Clase de chequeo
 
-> Si puedes, toma estas semanas una clase suelta de chequeo (presencial o en línea): es opcional, pero corrige a tiempo los vicios de embocadura y postura, los más difíciles de quitar después. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
+> Si puedes, toma una clase suelta de chequeo entre los días 15 y 20 (presencial o en línea): es opcional, pero es la más valiosa, porque corrige a tiempo los vicios de embocadura y postura. Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 **Día 14**: descanso.
 
 ## Semana 3 · días 15–21 · con flauta
 
-### Día 15 · Círculo de quintas (sostenidos)
+### Día 15 · Re y el círculo de quintas
 
-*Sesión 11 · 47 min* — Entender las armaduras con sostenidos y asentar Si-La-Sol.
+*Sesión 11 · 47 min* — La quinta nota, tu primera canción con cinco notas y las armaduras con sostenidos.
 
 - [ ] **respiracion** (5 min): Soplido 'sss' de 20 s, tres repeticiones.
-- [ ] **sonido** (12 min): Notas largas Si-La-Sol aplicando las 2 correcciones de tu autoevaluación. Meta: 4 s claras cada una.
+- [ ] **sonido** (6 min): Re5 (nuevo): mira su digitación en la tabla; el índice izquierdo va levantado. Suele salir débil: aire dirigido y constante, sin apretar los labios. Luego Do5-Re5 ligados.
+- [ ] **repertorio** (8 min): Jingle Bells (estribillo). Método: TROZOS de 2 compases a ♩ = 50. Meta: la primera mitad sin pararte. 🎼 [Jingle Bells (estribillo)](piezas-cortas.md#jingle-bells)
 - [ ] **teoria** (12 min): Círculo de quintas: armaduras de 1 a 3 sostenidos (Sol, Re, La). *(teoria.com (ejercicios en español))*
-- [ ] **lectura** (8 min): Agudas hasta Do7. *(musictheory.net (Exercises → Note Identification))*
 - [ ] **oido** (10 min): Intervalos de 4ª y 5ª. *(teoria.com (ejercicios en español))*
+- [ ] **lectura** (6 min): Agudas hasta Do7, solo 2 rondas. *(musictheory.net (Exercises → Note Identification))*
 
 🏅 Logros posibles: Si · La · Sol
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-### Día 16 · Bemoles y primera transcripción
+### Día 16 · Fa y primera transcripción
 
-*Sesión 12 · 47 min* — Armaduras con bemoles y empezar a transcribir.
+*Sesión 12 · 49 min* — Entra la mano derecha, y empiezas a transcribir.
 
 - [ ] **respiracion** (5 min): Respiración diafragmática + soplido.
-- [ ] **sonido** (12 min): Melodías inventadas con Si-La-Sol en negras a 60. Inhala en los silencios, nunca a mitad de la nota.
+- [ ] **sonido** (6 min): Fa4 (nuevo: entra la mano derecha). Sol→Fa ligados, sin que cambie el sonido.
+- [ ] **repertorio** (8 min): Jingle Bells. Método: REGLA DE 3 (3 tomas limpias seguidas → subes 4 bpm; un error → bajas 4), desde ♩ = 50. Anota en el cuaderno a qué tempo llegaste. 🎼 [Jingle Bells (estribillo)](piezas-cortas.md#jingle-bells)
 - [ ] **teoria** (10 min): Armaduras de 1 a 3 bemoles (Fa, Sib, Mib).
 - [ ] **oido** (20 min): TRANSCRIPCIÓN: Isabella's Lullaby, frase 1. Escúchala en bucle, cántala y encuéntrala en la guitarra. *(Karne Flute Covers – Isabella's Lullaby)*
 
@@ -173,13 +178,14 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-### Día 17 · Intervalos en el papel
+### Día 17 · Mi grave e intervalos
 
-*Sesión 13 · 48 min* — Medir intervalos y conocer la segunda octava en la flauta.
+*Sesión 13 · 45 min* — La séptima nota y una pieza nueva de cinco notas.
 
-- [ ] **calentamiento** (8 min): Cabeza sola: 3 sonidos de 4 s. Después, Si-La-Sol en notas largas.
+- [ ] **calentamiento** (5 min): Notas largas DESCENDENTES desde Do5 hasta Fa4, con el mismo color de sonido en todas (Trevor Wye, Tono).
+- [ ] **sonido** (5 min): Mi4 (nuevo). Fa→Mi ligados; si no sale, labios más sueltos y aire más lento, nunca más fuerte.
+- [ ] **repertorio** (5 min): Hänschen klein. Método: CANTAR ANTES DE TOCAR y DEDOS SIN AIRE; después, solo la primera frase en la flauta. 🎼 [Hänschen klein (Lightly Row)](piezas-cortas.md#hanschen-klein)
 - [ ] **teoria** (10 min): Intervalos en el papel: cuenta semitonos (2ª, 3ª, 4ª, 5ª, 8ª).
-- [ ] **tecnica** (10 min): Digitación de la segunda octava (Re5 a Re6) en la flauta, sin soplar: nombra cada nota.
 - [ ] **oido** (20 min): Isabella's Lullaby, frase 2. Escribe en pentagrama lo transcrito (papel o MuseScore).
 
 🏅 Logros posibles: Medir distancias, Mapa de dedos
@@ -190,13 +196,13 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 ### Día 19 · Cerrar Isabella's Lullaby
 
-*Sesión 14 · 50 min* — Terminar la transcripción y medir tu lectura a mitad de fase.
+*Sesión 14 · 46 min* — Terminar la transcripción y medir tu lectura a mitad de fase.
 
-- [ ] **calentamiento** (8 min): Notas largas Si-La-Sol con el afinador a la vista.
-- [ ] **lectura** (12 min): Test de lectura de mitad de fase: compáralo con el del día 1. *(musictheory.net (Exercises → Note Identification))*
+- [ ] **calentamiento** (5 min): MELODÍA LENTA DE SONIDO: Au clair de la lune a ♩ = 40, pendiente solo de que cada nota suene redonda. 🎼 [Au clair de la lune (frases A)](piezas-cortas.md#au-clair-de-la-lune)
+- [ ] **repertorio** (8 min): Hänschen klein. Método: DESDE EL FINAL (aprende la última frase, luego la penúltima + la última…). Meta: entera a ♩ = 60. 🎼 [Hänschen klein (Lightly Row)](piezas-cortas.md#hanschen-klein)
+- [ ] **lectura** (10 min): Test de lectura de mitad de fase: compáralo con el del día 1. *(musictheory.net (Exercises → Note Identification))*
 - [ ] **oido** (15 min): Termina Isabella's Lullaby.
-- [ ] **teoria** (10 min): Repaso: armaduras e intervalos.
-- [ ] **oido** (5 min): En la flauta: toca de oído frases simples con Si, La y Sol.
+- [ ] **teoria** (8 min): Repaso: armaduras e intervalos. Di la tonalidad y la armadura de Jingle Bells y de Hänschen klein.
 
 🏅 Logros posibles: Primera transcripción
 
@@ -204,12 +210,13 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 ### Día 20 · Repaso de la semana
 
-*Sesión 15 · 48 min* — Afianzar lo de las tres primeras semanas y grabar tu punto de partida.
+*Sesión 15 · 45 min* — Afianzar lo de las tres primeras semanas y grabar tu punto de partida.
 
-- [ ] **repaso** (15 min): Armaduras e intervalos: 10 ejercicios en papel, sin mirar las respuestas.
-- [ ] **sonido** (10 min): Notas largas Si-La-Sol.
-- [ ] **grabacion** (8 min): Graba en audio Si-La-Sol en notas largas, para compararlo dentro de dos semanas.
-- [ ] **guitarra** (15 min): Isabella's Lullaby completa en guitarra con metrónomo.
+- [ ] **repaso** (12 min): Armaduras e intervalos: 10 ejercicios en papel, sin mirar las respuestas.
+- [ ] **sonido** (5 min): Notas largas de Mi4 a Re5.
+- [ ] **grabacion** (6 min): Audio de referencia: notas largas Si-La-Sol y Jingle Bells completa. Lo compararás el día 34. 🎼 [Jingle Bells (estribillo)](piezas-cortas.md#jingle-bells)
+- [ ] **lectura** (6 min): LECTURA TOCANDO: 4 compases nuevos a primera vista en la flauta (inventa o busca una melodía con Mi4–Re5), a ♩ = 50 sin pararte.
+- [ ] **guitarra** (16 min): Isabella's Lullaby completa en guitarra con metrónomo.
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
@@ -217,38 +224,42 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 ## Semana 4 · días 22–28 · con flauta
 
-### Día 22 · Escuchar Hallownest
+### Día 22 · Re grave y Hallownest
 
-*Sesión 16 · 50 min* — Empezar a preparar el jefe 0.
+*Sesión 16 · 46 min* — La nota más grave por ahora y empezar a preparar el jefe 0.
 
-- [ ] **calentamiento** (10 min): Notas largas Si-La-Sol con el afinador; cada nota, 2 veces de 4 s.
-- [ ] **teoria** (8 min): Escalas menores relativas (introducción): La menor y Mi menor.
-- [ ] **oido** (25 min): JEFE 0: escucha Enter Hallownest 3 veces, canta la melodía y busca en la guitarra la tonalidad y la primera nota. *(Karne Flute Covers – Enter Hallownest)*
-- [ ] **lectura** (7 min): Drill de notas. *(musictheory.net (Exercises → Note Identification))*
+- [ ] **calentamiento** (6 min): Notas largas descendentes de Do5 a Mi4, mismo color de sonido.
+- [ ] **sonido** (6 min): Re4 (nuevo: todos los dedos abajo). Aire más lento y dirigido un poco más abajo, labios sueltos. Si no sale hoy, no lo fuerces: el grave llega con los días.
+- [ ] **repertorio** (6 min): Himno a la alegría, frases 1 y 2. Método: CANTAR ANTES DE TOCAR y TROZOS. 🎼 [Himno a la alegría](piezas-cortas.md#himno-a-la-alegria)
+- [ ] **oido** (22 min): JEFE 0: escucha Enter Hallownest 3 veces, canta la melodía y busca en la guitarra la tonalidad y la primera nota. *(Karne Flute Covers – Enter Hallownest)*
+- [ ] **teoria** (6 min): Escalas menores relativas (introducción): La menor y Mi menor.
 
 🏅 Logros posibles: Oído afinado
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-### Día 23 · Hallownest, sección A
+### Día 23 · Fa sostenido y Hallownest A
 
-*Sesión 17 · 50 min* — Transcribir la primera sección.
+*Sesión 17 · 50 min* — Completar el registro grave útil y transcribir la primera sección.
 
-- [ ] **calentamiento** (10 min): Notas largas Si-La-Sol y pasos Si→La→Sol ligados, sin cortar el aire.
-- [ ] **oido** (28 min): Transcribe la sección A de Enter Hallownest en la guitarra.
-- [ ] **lectura** (12 min): Primera vista: 8 compases nuevos cantados a 60.
+- [ ] **calentamiento** (5 min): MELODÍA LENTA DE SONIDO: Hänschen klein a ♩ = 40, solo sonido. 🎼 [Hänschen klein (Lightly Row)](piezas-cortas.md#hanschen-klein)
+- [ ] **sonido** (6 min): Fa#4 (nuevo). Re-Mi-Fa#-Sol lento y ligado, que suene como una escala.
+- [ ] **repertorio** (6 min): Himno a la alegría, frases 3 y 4 (con el Re4 del final). Método: REGLA DE 3 desde ♩ = 50. 🎼 [Himno a la alegría](piezas-cortas.md#himno-a-la-alegria)
+- [ ] **oido** (25 min): Transcribe la sección A de Enter Hallownest en la guitarra.
+- [ ] **lectura** (8 min): Primera vista: 8 compases nuevos cantados a 60.
 
 🏅 Logros posibles: Primera vista
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-### Día 24 · Hallownest, sección B
+### Día 24 · Amazing Grace y Hallownest B
 
-*Sesión 18 · 45 min* — Terminar la transcripción y escribirla.
+*Sesión 18 · 45 min* — Tu primera pieza en 3/4 y terminar la transcripción.
 
-- [ ] **calentamiento** (10 min): Notas largas Si-La-Sol.
-- [ ] **oido** (22 min): Sección B; escribe todo en pentagrama.
-- [ ] **tecnica** (13 min): Always With Me: solfea la partitura y digítala en la flauta, sin soplar. *(Yayoi FLUTE / そのちゃんフルート)*
+- [ ] **calentamiento** (5 min): Notas largas de Re4 a Re5 con el afinador a la vista: observa hacia dónde se va cada nota, sin forzar para corregirla.
+- [ ] **repertorio** (10 min): Amazing Grace. Método: CANTAR ANTES DE TOCAR, y marca con una coma dónde respiras. Meta: primera mitad sin quedarte sin aire. 🎼 [Amazing Grace](piezas-cortas.md#amazing-grace)
+- [ ] **oido** (22 min): Sección B de Enter Hallownest; escribe todo en pentagrama.
+- [ ] **lectura** (8 min): Drill de agudas (prueba del logro «Las agudas ya no asustan»). *(musictheory.net (Exercises → Note Identification))*
 
 🏅 Logros posibles: Las agudas ya no asustan
 
@@ -258,11 +269,12 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 ### Día 26 · Ensayo del jefe 0
 
-*Sesión 19 · 45 min* — Tocar la transcripción con metrónomo y probar la grabación.
+*Sesión 19 · 48 min* — Tocar la transcripción con metrónomo y probar la grabación.
 
-- [ ] **calentamiento** (8 min): Notas largas suaves Si-La-Sol.
-- [ ] **guitarra** (25 min): Enter Hallownest en guitarra con metrónomo: 50 → 55 → 60.
-- [ ] **grabacion** (12 min): Prueba de grabación: graba una toma corta y escúchala.
+- [ ] **calentamiento** (6 min): Notas largas suaves de Re4 a Re5.
+- [ ] **repertorio** (10 min): TOMA DEL DÍA: Himno a la alegría completo, grabado. Escúchalo mañana. 🎼 [Himno a la alegría](piezas-cortas.md#himno-a-la-alegria)
+- [ ] **guitarra** (22 min): Enter Hallownest en guitarra con metrónomo: 50 → 55 → 60.
+- [ ] **grabacion** (10 min): Prueba de grabación: graba una toma corta de Hallownest y escúchala.
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
@@ -285,36 +297,41 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 ## Semana 5 · días 29–35 · con flauta
 
-### Día 29 · Más aire, mejor sonido
+### Día 29 · Do sostenido y Cumpleaños feliz
 
-*Sesión 21 · 47 min* — Un sonido más estable y más largo en Si-La-Sol.
+*Sesión 21 · 45 min* — Más sonido, una nota nueva y la pieza más útil del plan.
 
-- [ ] **calentamiento** (10 min): Cabeza sola: 3 sonidos de 4 s. Después, notas largas Si-La-Sol.
-- [ ] **sonido** (15 min): Si-La-Sol de 6 s con el afinador (Trevor Wye, Practice Book vol. 1: Tono). Busca el mismo color de sonido en las tres.
-- [ ] **estudios** (12 min): Combina Si-La-Sol en ritmos de negras y corcheas a 60.
-- [ ] **lectura** (10 min): Solfea Always With Me.
+- [ ] **calentamiento** (8 min): Notas largas descendentes de Re5 a Re4, mismo color de sonido (Trevor Wye, Tono).
+- [ ] **sonido** (6 min): Do#5 (nuevo: casi todos los dedos levantados). Suele salir alto: míralo en el afinador y bájalo con el aire, no apretando.
+- [ ] **repertorio** (10 min): Cumpleaños feliz. Método: CANTAR ANTES DE TOCAR y DESDE EL FINAL. Meta: entera a ♩ = 70. 🎼 [Cumpleaños feliz](piezas-cortas.md#cumpleanos-feliz)
+- [ ] **lectura** (10 min): Primera vista cantada: 8 compases nuevos a 60.
+- [ ] **oido** (11 min): TRANSCRIPCIÓN EN CURSO: elige una melodía del catálogo que te guste y saca 4 compases en la guitarra. Cada semana, 4 más.
+
+🏅 Logros posibles: Afinado
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
 ### Día 30 · Embocadura bajo la lupa
 
-*Sesión 22 · 50 min* — Comparar tu embocadura con la de tu primer video y probar el Do.
+*Sesión 22 · 45 min* — Comparar tu embocadura con la de tu primer video y aprender Si bemol.
 
-- [ ] **sonido** (15 min): Cabeza sola y flauta completa frente al espejo: labios relajados, apertura pequeña, el aire hacia el borde.
-- [ ] **tecnica** (15 min): Grábate 1 min de frente y de lado y compáralo con el video del día 13: ¿corregiste lo que anotaste?
-- [ ] **sonido** (10 min): Primeros intentos de Do5 (mira su digitación en la tabla de tu método): 4 s, sin forzar.
-- [ ] **lectura** (10 min): Drill de notas. *(musictheory.net (Exercises → Note Identification))*
+- [ ] **sonido** (8 min): Flauta completa frente al espejo: labios relajados, apertura pequeña, el aire hacia el borde.
+- [ ] **tecnica** (12 min): Grábate 1 min de frente y de lado y compáralo con el video del día 13: ¿corregiste lo que anotaste?
+- [ ] **sonido** (6 min): Sib4 (nuevo): aprende la digitación que traiga la tabla de tu método (al principio se usa sobre todo la del pulgar). Sol-La-Sib-La lento.
+- [ ] **repertorio** (8 min): Cumpleaños feliz. Método: REGLA DE 3 desde ♩ = 60. 🎼 [Cumpleaños feliz](piezas-cortas.md#cumpleanos-feliz)
+- [ ] **teoria** (11 min): Transportar: qué es (la misma melodía en otra tonalidad) y por qué se hace. Toca Hot Cross Buns empezando en Re5 en vez de en Si4: ¿qué notas cambian?
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-### Día 31 · Si · La · Sol con metrónomo
+### Día 31 · Re mayor grave
 
-*Sesión 23 · 45 min* — Tocar en el pulso.
+*Sesión 23 · 45 min* — Tu primera escala completa con la lengua.
 
-- [ ] **calentamiento** (8 min): Notas largas Si-La-Sol.
-- [ ] **sonido** (15 min): Notas largas en Si4, La4 y Sol4 con el afinador; corrige con el aire, no apretando los labios.
-- [ ] **estudios** (12 min): Si-La-Sol en ritmos de negras a 60 con metrónomo.
-- [ ] **lectura** (10 min): Lee melodías sencillas con Si, La y Sol.
+- [ ] **calentamiento** (6 min): MELODÍA LENTA DE SONIDO: Amazing Grace a ♩ = 50, solo sonido. 🎼 [Amazing Grace](piezas-cortas.md#amazing-grace)
+- [ ] **escalas** (8 min): Re mayor, Re4–Re5, en blancas con «tu» a 60. Ya tienes todas sus notas.
+- [ ] **repertorio** (10 min): REPERTORIO VIVO: elige 2 piezas que ya sepas y tócalas completas sin pararte, aunque fallen notas.
+- [ ] **lectura** (10 min): Lee melodías sencillas con Re4–Re5 y nombra las notas antes de cantarlas.
+- [ ] **oido** (11 min): Transcripción en curso: 4 compases más.
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
@@ -324,21 +341,25 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 *Sesión 24 · 45 min* — Comprobar con video que la postura se mantiene cuando tocas más rato.
 
-- [ ] **revision** (15 min): Autoevaluación con video: grábate de frente y de lado tocando Si-La-Sol 2 min seguidos. Revísalo con la lista de docs/plan.md y compáralo con el del día 13: anota qué mejoró y 2 cosas a corregir.
-- [ ] **sonido** (15 min): Notas largas Si-La-Sol corrigiendo lo que viste en el video.
-- [ ] **estudios** (10 min): Inventa y lee melodías con Si-La-Sol con metrónomo a 60. Inhala en los silencios.
-- [ ] **oido** (5 min): Toca de oído en la flauta frases simples con esas 3 notas.
+- [ ] **revision** (15 min): Autoevaluación con video: grábate de frente y de lado tocando Cumpleaños feliz y Amazing Grace (2 min seguidos). Revísalo con la lista de docs/plan.md y compáralo con el del día 13: anota qué mejoró y 2 cosas a corregir.
+- [ ] **sonido** (8 min): Notas largas de Re4 a Re5 corrigiendo lo que viste en el video.
+- [ ] **repertorio** (8 min): TOMA DEL DÍA: Cumpleaños feliz, grabada. Escúchala mañana. 🎼 [Cumpleaños feliz](piezas-cortas.md#cumpleanos-feliz)
+- [ ] **oido** (7 min): De oído en la flauta: la primera frase de «Las mañanitas» (o de una canción que sepas cantar), sin partitura.
+- [ ] **lectura** (7 min): Primera vista cantada: 8 compases.
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
-### Día 34 · Repaso de la semana
+### Día 34 · Repaso: transporta tu jefe
 
-*Sesión 25 · 45 min* — Medir cuánto ha crecido tu sonido.
+*Sesión 25 · 45 min* — Medir cuánto creció tu sonido y preparar la partitura de Wellerman.
 
-- [ ] **calentamiento** (8 min): Cabeza sola + Si-La-Sol.
-- [ ] **grabacion** (10 min): Graba en audio Si-La-Sol en notas largas y compáralo con la grabación del día 20.
-- [ ] **estudios** (15 min): Melodías de 3 notas.
-- [ ] **lectura** (12 min): Wellerman: lee la partitura y nombra las notas.
+- [ ] **calentamiento** (6 min): Notas largas de Re4 a Re5.
+- [ ] **grabacion** (8 min): Graba en audio notas largas Si-La-Sol y Jingle Bells, y compáralo con la grabación del día 20. 🎼 [Jingle Bells (estribillo)](piezas-cortas.md#jingle-bells)
+- [ ] **teoria** (15 min): TRANSPORTA WELLERMAN en MuseScore: Herramientas → Transportar → «A la tonalidad» Sol mayor / Mi menor, dirección «Abajo» (baja 8 semitonos, de Do menor a Mi menor). Si solo la tienes en imagen o PDF, cópiala antes en MuseScore (es lectura de la buena). Comprueba que la nota más grave sea Re4 y apunta las notas que aún no tienes (las del estribillo, como Mi5).
+- [ ] **repertorio** (10 min): CONCIERTO DE BOLSILLO: toca seguidas todas las piezas que ya sabes, sin parar entre una y otra.
+- [ ] **repaso** (6 min): Cuaderno (sin soplar): cuántas notas tienes ya, a qué tempo va cada pieza y cuál repasarás la semana que viene.
+
+🏅 Logros posibles: Registro grave, Primera pieza
 
 > Sopla en bloques de 3 a 5 min con descansos. Si te mareas, para y respira normal; si te duelen los labios, termina la parte de soplar.
 
