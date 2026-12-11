@@ -1,6 +1,6 @@
 # Fase 9: caja de herramientas (salir lo menos posible de la web)
 
-> Propuesta del 10 dic 2026, **aprobada el mismo día** (orden, recomendaciones y las decisiones de abajo). Se construye por pasos (§ «Pasos»).
+> Propuesta del 10 dic 2026, **aprobada el mismo día** (orden, recomendaciones y las decisiones de abajo). Se construye por pasos (§ «Pasos»). **Construida entera el 11 dic 2026** (9a–9h); faltan los vistos buenos del usuario y contrastar las digitaciones con el libro de Wye.
 > Pidió: «con la nueva herramienta [abcjs], ¿qué podemos hacer en las clases para salir lo menos posible de la web? Planéalo bien para implementarlo».
 
 ## Decisiones del usuario (10 dic 2026)

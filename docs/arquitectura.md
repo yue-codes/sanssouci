@@ -40,7 +40,20 @@ src/
 │   ├── perfil.ts      validarPerfil: el formulario de /perfil (solo servidor)
 │   ├── cuenta.ts      correo y contraseña: validarCredenciales, validarCorreo,
 │   │                  validarContrasenaNueva, mensajeErrorAuth, urlEntrar (puras)
-│   └── tipos-supabase.ts  tipos de las tablas (GENERADO desde la base de datos)
+│   ├── tipos-supabase.ts  tipos de las tablas (GENERADO desde la base de datos)
+│   │   — Fase 9, herramientas de práctica (ver «Herramientas de práctica»): —
+│   ├── herramientas.ts  esquema del campo `herramienta` de los bloques, HERRAMIENTAS_LISTAS, nombres
+│   ├── abc.ts         manipular ABC: compasesDeAbc, extraerCompases, tonalidadTranspuesta (puras, sin imports)
+│   ├── afinacion.ts   afinador: detectarAltura (YIN), notaDeFrecuencia, seguirNotaLarga (puras, sin imports)
+│   ├── ejercicios.ts  ejercicios con semilla: azar, serieDeNotas, melodiaPrimeraVista,
+│   │                  intervaloAleatorio, abcDeIntervalo, abcDeNegras (puras, sin imports)
+│   ├── tomas.ts       tomas de la grabadora: puras (tomasSinEscuchar, tomaDelDia…) + IndexedDB
+│   ├── borradores.ts  editor de transcripción: PLANTILLA_ABC, paleta, insertarEn (puras) + localStorage
+│   ├── digitaciones.ts  llaves de la flauta y describirDigitacion (datos en data/digitaciones.json)
+│   ├── cargar-abcjs.ts  descarga abcjs una vez, al necesitarla (navegador)
+│   ├── pantalla.ts    mantenerPantallaEncendida (Wake Lock, navegador)
+│   └── audio/         solo navegador: contexto.ts (un AudioContext), metronomo.ts, microfono.ts,
+│                      grabador.ts (MediaRecorder), tocar-abc.ts (ABC con sonido de flauta)
 ├── components/      Componentes agrupados por DOMINIO (de qué tratan):
 │   ├── layout/        Cabecera, PiePagina, Logo
 │   ├── ui/            genéricos, sin conocer el juego: AnilloProgreso, AvisoProgreso, MigasDePan,
@@ -62,7 +75,11 @@ src/
 │   ├── cuenta/        lo que se ve en /panel, /entrar, /perfil y /contrasena: PantallaPanel;
 │   │                  PantallaCuenta (marco común); TarjetaEntrar + estado-entrar.ts;
 │   │                  TarjetaPerfil; TarjetaContrasena; isla CampoContrasena (mostrar u ocultar)
-│   ├── melodias/      isla Partitura (abcjs: dibuja, toca y sigue las piezas cortas y tus partituras)
+│   ├── melodias/      isla Partitura (abcjs: dibuja, toca y sigue las piezas cortas y tus partituras;
+│   │                  bucles, regla de 3, transportar y digitación de la nota tocada)
+│   ├── herramientas/  PanelHerramienta (el <dialog> de la misión, carga cada una con import());
+│   │                  Metronomo, Afinador, Grabadora, LectorNotas, PrimeraVista, Intervalos, Dictado,
+│   │                  EditorAbc; BotonLogro, RecordatorioTomas (panel), FlautaDigitacion (SVG)
 │   └── sesion/        isla MisionDelDia (cronómetro); ResumenSesion; bloques.ts
 ├── layouts/         Esqueletos de página (Base.astro)
 ├── middleware.ts    Sesión de cada petición de servidor y protección de RUTAS_PRIVADAS
@@ -299,15 +316,16 @@ Reglas que cumple cada página. **`pnpm auditar`** comprueba sobre el HTML gener
 | `/contrasena` | `pages/contrasena.astro` (servidor, privada) | `validarContrasenaNueva` → `updateUser({ password })` → redirección 303 a `?guardada=1` → `TarjetaContrasena` |
 | `/perfil` | `pages/perfil.astro` (servidor, privada) | formulario `method="post"` → `validarPerfil` → `perfiles` y redirección 303 a `?guardado=1` → `TarjetaPerfil`; `fecha_inicio` vacía = aún no empiezas |
 | `/arranque` | `pages/arranque.astro` | `c.arranque` (semana 0, antes del día 1) → isla `MisionDelDia` sin `numero` (se juega, no se guarda). La portada y el panel enseñan `AvisoArranque` cuando no hay día 1 o aún no llega (`hoy === null || hoy < 1`) |
-| `/repertorio` | `pages/repertorio.astro` (servidor) | `progresoDeVisita`; `diasEstimadosDeLogros` + `alcanceDeCanciones` (`lib/desbloqueos.ts`): abiertas, línea de tiempo por día estimado y, después del día 90, `<details>` por zona. El panel enseña lo mismo en pequeño (`ProximasCanciones`) y el árbol avisa de las canciones que abre cada talento (`cancionesQueSeAbren` en `AvisoDesbloqueo`) |
+| `/repertorio` | `pages/repertorio.astro` (servidor) | `progresoDeVisita`; `diasEstimadosDeLogros` + `alcanceDeCanciones` (`lib/desbloqueos.ts`): abiertas, piezas cortas del plan (`c.melodias`, enlace al primer día que trae cada una, estado de «Cancionero I y II»), línea de tiempo por día estimado y, después del día 90, `<details>` por zona. El panel enseña lo mismo en pequeño (`ProximasCanciones`) y el árbol avisa de las canciones que abre cada talento (`cancionesQueSeAbren` en `AvisoDesbloqueo`) |
 | `/rutina` | `pages/rutina.astro` (servidor) | `progresoDeVisita` → zona actual; `semanaDeZona` + `sesionDeRutina` (`lib/rutina.ts`, datos de `semanas.json`); `?zona=nivel-N` enseña otra zona. Desde el día 91, la portada y el panel enseñan `AvisoRutina`. No se guarda en el progreso |
+| `/herramientas` y `/herramientas/*` | `pages/herramientas/` (estáticas) | `index.astro` con las tarjetas; una página por herramienta (`metronomo`, `afinador`, `grabadora`, `lectura`, `primera-vista`, `intervalos`, `dictado`, `editor`, `digitaciones`), cada una con su isla `client:load` sin ajustes del plan (los del plan llegan por `PanelHerramienta` desde la misión). `digitaciones` no lleva JavaScript |
 
 ## Herramientas de práctica (fase 9)
 
 Diseño completo en `docs/diseno-fase-9.md`.
 
 - **Datos:** un bloque puede llevar `herramienta` (p. ej. `{ "tipo": "metronomo", "bpm": 60, "compas": "4/4" }`). El esquema vive en `src/lib/herramientas.ts` y no en `content.config.ts`, para que las islas importen su tipo sin arrastrar `astro:content`. `pnpm verificar` comprueba lo que Zod no ve (que el `logro` exista, el rango de lectura).
-- **Herramienta nueva:** añádela a `HERRAMIENTAS_LISTAS` (si no, la misión no enseña su botón) y a `CARGAR` en `PanelHerramienta.tsx`, que la descarga con `import()` solo al abrirla.
+- **Herramienta nueva:** añádela al esquema y a `NOMBRE_HERRAMIENTA` (`herramientas.ts`), a `HERRAMIENTAS_LISTAS` (si no, la misión no enseña su botón), a `CARGAR` y a `ICONO` en `PanelHerramienta.tsx` (la descarga con `import()` solo al abrirla), a su página en `src/pages/herramientas/` y a la tarjeta de `index.astro`. **Ojo:** si falta en `CARGAR`, el botón no sale y nada avisa (pasó en el 9d): búscala con `grep -n "tipo\b" PanelHerramienta.tsx` tras añadirla.
 - **Audio:** un solo `AudioContext` para todo (`src/lib/audio/contexto.ts`), también para abcjs. Se activa con `activarAudio()` **desde un gesto real** (clic o tecla): los navegadores no dejan sonar audio sin él. Por eso un clic simulado con JavaScript no arranca el metrónomo.
 - **Metrónomo:** `src/lib/audio/metronomo.ts` programa los golpes con unos 100 ms de antelación en el reloj de audio («A Tale of Two Clocks»): `setInterval` solo se retrasa si la página está ocupada.
 - **Afinador:** `src/lib/afinacion.ts` (puro, probado en `pnpm probar`) detecta la altura con **YIN** y no con el pico de la FFT, porque en la flauta grave el segundo armónico puede sonar más fuerte que la nota y la FFT diría la octava de arriba. `src/lib/audio/microfono.ts` abre el micrófono **sin** cancelación de eco, supresión de ruido ni ganancia automática y lo lee con un `AnalyserNode` que no se conecta a los altavoces; el audio no se guarda ni se envía. La isla lee una vez por cuadro (`requestAnimationFrame`), suaviza con la **mediana** de las últimas 7 lecturas y recuerda el La4 elegido en `localStorage` (`sanssouci:la4`). En «notas largas» el seguimiento es `seguirNotaLarga` (perdona fallos de menos de 0,25 s) y, si el bloque trae `logro`, enseña «Conseguir el talento» (acción `conseguirLogro`). Un micrófono no se puede probar sin una persona: el clic de «Empezar» tiene que ser real.
