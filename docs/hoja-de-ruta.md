@@ -7,7 +7,7 @@
 ## 0. Al abrir la próxima sesión
 
 1. `git status` y `git log --oneline -5`. Los commits los sube el usuario con `git push` desde su terminal (aquí no hay credenciales).
-   - **9c (afinador) hecho el 11 dic 2026, falta su visto bueno**: que lo pruebe con el micrófono en `/herramientas/afinador` (con la flauta, desde el día 5; antes sirve silbar o la guitarra) y en un día con afinador (p. ej. `/dias/41`, notas largas con talento).
+   - **Último commit: `34af2a5` (11 dic 2026, paso 9c).** **9c (afinador) hecho, falta su visto bueno**: que lo pruebe con el micrófono en `/herramientas/afinador` (con la flauta, desde el día 5; antes sirve silbar o la guitarra) y en un día con afinador (p. ej. `/dias/41`, notas largas con talento).
    - **Por dónde seguir: el paso 9d, la grabadora** (diseño en `docs/diseno-fase-9.md`; primera toma el día 13).
    - Después: 9e (lectura y primera vista), 9f (intervalos y dictado), 8d, 9g, 9h. El plan empieza el **11 dic 2026** (día 1); la flauta llega el día 5.
    - La web está publicada (fase 5) en https://sanssouci.eduardo-jes-angeles-hdz.workers.dev. Pendiente desde la fase 5: antes de compartirla, cambiar las imágenes ajenas (§2, punto 7).
