@@ -43,6 +43,8 @@ src/
 │   ├── tipos-supabase.ts  tipos de las tablas (GENERADO desde la base de datos)
 │   │   — Fase 9, herramientas de práctica (ver «Herramientas de práctica»): —
 │   ├── herramientas.ts  esquema del campo `herramienta` de los bloques, HERRAMIENTAS_LISTAS, nombres
+│   ├── metodos.ts     glosario de métodos de práctica («Trozos», «Regla de 3»…): METODOS, metodosCitados
+│   │                  (puras, sin imports; lo usan la misión y scripts/verificar-datos.mjs)
 │   ├── abc.ts         manipular ABC: compasesDeAbc, extraerCompases, tonalidadTranspuesta (puras, sin imports)
 │   ├── afinacion.ts   afinador: detectarAltura (YIN), notaDeFrecuencia, seguirNotaLarga (puras, sin imports)
 │   ├── ejercicios.ts  ejercicios con semilla: azar, serieDeNotas, melodiaPrimeraVista,
@@ -80,7 +82,8 @@ src/
 │   ├── herramientas/  PanelHerramienta (el <dialog> de la misión, carga cada una con import());
 │   │                  Metronomo, Afinador, Grabadora, LectorNotas, PrimeraVista, Intervalos, Dictado,
 │   │                  EditorAbc; BotonLogro, RecordatorioTomas (panel), FlautaDigitacion (SVG)
-│   └── sesion/        isla MisionDelDia (cronómetro); ResumenSesion; bloques.ts
+│   └── sesion/        isla MisionDelDia (cronómetro) → InstruccionesBloque (pasos, «Listo cuando»
+│                      y «¿Cómo se hace?» de los métodos); ResumenSesion; bloques.ts
 ├── layouts/         Esqueletos de página (Base.astro)
 ├── middleware.ts    Sesión de cada petición de servidor y protección de RUTAS_PRIVADAS
 ├── env.d.ts         Tipos de Astro.locals (supabase, usuario)
@@ -152,6 +155,8 @@ Una isla se ejecuta **también en el navegador**, así que todo lo que importe (
 **Los jefes (`/jefes/[id]`):** pantalla de combate. Arriba, el enemigo con su barra de vida (un segmento por condición de victoria, más la grabación) y su ficha (tempo, dificultad, llaves, ruta, cuándo). Abajo, la arena: el video de referencia y las condiciones como golpes; el último siempre es grabar. La barra (`VidaJefe`) y los golpes (`CombateJefe`) son **dos islas que comparten estado** con un `signal` a nivel de módulo (`jefes/combate.ts`): las islas de Astro se montan por separado, pero un módulo importado por las dos es el mismo. Al vencer, «¡Victoria!» con `Estallido` (en `ui/`, lo usa también el árbol) y el formulario para guardarla: enlace al video (obligatorio, `https`) y tempo opcional (Actions `registrarVictoria` / `anularVictoria`; el servidor exige todas las llaves). La arena y las llaves son la Server Island `ArenaConProgreso`; `CombateJefe` publica tu progreso en `estadoJefe`, que leen `VidaJefe` (barra y sello de la puerta) y `LlavesPuerta` en la portada estática.
 
 **Los días (`/dias/[n]`):** cada día es una «misión». Portada con la imagen de su zona (`zonaDelDia`), la del jefe en su día o una tranquila en los descansos; el objetivo; y `RecorridoPlan`, los 90 días en una línea con este día brillando. La sesión es la isla `MisionDelDia`, servida por la Server Island `MisionConProgreso`: etapas sobre un camino y **cronómetro** por etapa (cuenta atrás; al llegar a cero avisa «¡Tiempo!» y tú decides cuándo darla por hecha). Al completar todas, «¡Misión cumplida!» y `RegistroDia` guarda el día (Actions `marcarDia` / `desmarcarDia`, con notas opcionales y «Deshacer»); sin sesión, invita a entrar y volver. Si el día ya estaba guardado, la misión empieza cumplida y sin estallido. Los descansos son un «campamento» con enlace a la próxima misión.
+
+**Las instrucciones de cada etapa** (14 dic 2026) las pinta `InstruccionesBloque`: la `actividad` (qué y para qué), los `pasos` como lista numerada, la `meta` tras «Listo cuando:» y, en un `<details>` cerrado, la explicación de los métodos que el bloque cita entre «» (glosario en `src/lib/metodos.ts`, detectados con `metodosCitados`). La explicación vive en un solo sitio para no repetirla en 300 bloques. La misma isla sirve a `/arranque` y `/rutina`. Cómo se redacta un bloque: `docs/plan.md`, «Cómo se escribe un bloque»; `pnpm verificar` exige pasos y meta en los tres archivos (`dias`, `arranque`, `semanas`). `ResumenSesion` sigue enseñando solo la `actividad` (por eso es corta).
 
 **El calendario (`/calendario`):** «La campaña» en dos actos (sin flauta / con flauta, separados por la semana en que llega la flauta). Cada semana es una fila (`SemanaCalendario`) de casillas (`CeldaDia`) con tono por estado (`data-tono`: hoy, jefe, flauta, descanso, normal) y una línea cian en los días que ya pasaron. Tras la semana de cada jefe, una puerta dice a qué zona se pasa (`zonaDelDia`). Arriba, `RecorridoPlan` (sin su leyenda, porque la página tiene la suya) y la próxima misión.
 

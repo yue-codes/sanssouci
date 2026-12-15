@@ -8,6 +8,7 @@
 
 1. `git status` y `git log --oneline -5`. Los commits los sube el usuario con `git push` desde su terminal (aquí no hay credenciales).
    - **Estado (11 dic 2026, último commit `dbea940`): las fases 8 y 9 están construidas enteras.** Commits del día: 9c `34af2a5`, 9d `a5161a1`, 9e `370c859` (con el arreglo del panel, que no cargaba la grabadora del 9d), 9f `f29c55f`, 8d `62f6950`, 9h `60c14f5` y 9g `dbea940`. Ninguna herramienta se ha probado aún en un navegador de verdad (micrófono, cámara, sonido, clics): solo con `pnpm probar` (33 pruebas), `verificar`, `astro check` y `auditar`.
+   - **14 dic 2026 (commits `be9f82e`, `1606f05`, `f5ee286`): instrucciones paso a paso.** El usuario no entendió el bloque de teoría del día 1. Todos los bloques de `dias.json`, `arranque.json` y `semanas.json` tienen ahora `actividad` + `pasos` + `meta`; los métodos se explican en la web con `InstruccionesBloque` y `src/lib/metodos.ts`; `pnpm verificar` lo exige. Corregidos de paso: Do5 con el índice (día 12) y la fecha vieja de la semana 0. El Do#5 del día 29 quedó neutro («míralo en el afinador»): contrastar con el libro de Wye. **Falta su visto bueno** al usarlo en sus sesiones.
    - **Falta su visto bueno** (qué probar y dónde):
 
      | Paso | Qué | Dónde probarlo |
