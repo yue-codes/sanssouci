@@ -6,6 +6,7 @@ import Estallido from "@/components/ui/Estallido";
 import type { RegistroDia as Registro } from "@/lib/progreso-usuario";
 import { TIPO_BLOQUE, type TipoBloque } from "./bloques";
 import RegistroDia from "./RegistroDia";
+import InstruccionesBloque from "./InstruccionesBloque";
 import PanelHerramienta from "@/components/herramientas/PanelHerramienta";
 import type { Herramienta } from "@/lib/herramientas";
 
@@ -14,6 +15,10 @@ export interface Bloque {
   tipo: TipoBloque;
   minutos: number;
   actividad: string;
+  /** Pasos en orden. */
+  pasos?: string[];
+  /** Cuándo está hecho (se pinta tras «Listo cuando:»). */
+  meta?: string;
   recurso?: string;
   /** Pieza corta del bloque (su partitura se pinta más abajo, en `#pieza-<id>`). */
   melodia?: { id: string };
@@ -191,7 +196,7 @@ export default function MisionDelDia({ numero, bloques, sesion = false, registro
                     </p>
                     <p class="font-mono text-[0.6875rem] text-tenue tabular-nums">{b.minutos} min</p>
                   </div>
-                  <p class={`mt-1.5 leading-relaxed ${hecho ? "text-tenue line-through decoration-exito/60" : ""}`}>{b.actividad}</p>
+                  <InstruccionesBloque actividad={b.actividad} pasos={b.pasos} meta={b.meta} hecho={hecho} />
                   {b.recurso && <p class="mt-1.5 text-sm text-tenue">Recurso: {b.recurso}</p>}
                   {b.melodia && (
                     <a href={`#pieza-${b.melodia.id}`} class="mt-1.5 inline-flex items-center gap-1.5 text-sm font-semibold text-acento hover:text-acento-claro">

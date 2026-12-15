@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 // Node entiende TypeScript sencillo: la regla de los descansos vive en un solo sitio.
 import { DIAS_DEL_PLAN, esDiaDeDescanso } from "../src/lib/plan.ts";
 import { midiDeNota, notasDeAbc, notasHastaDia, notasQueFaltan } from "../src/lib/notas.ts";
+import { METODOS } from "../src/lib/metodos.ts";
 
 const leer = (n) => JSON.parse(readFileSync(new URL(`../src/data/${n}.json`, import.meta.url), "utf8"));
 const canciones = leer("canciones");
@@ -119,6 +120,28 @@ for (const d of dias) {
     if (h?.tipo !== "grabadora" || !h.compararCon) continue;
     check(h.compararCon < d.numero, `${d.id}: compara con la toma del día ${h.compararCon}, que no es anterior.`);
     check(diasQueGraban.has(h.compararCon), `${d.id}: compara con la toma del día ${h.compararCon}, pero ese día no tiene grabadora.`);
+  }
+}
+
+// 5b. Instrucciones claras (decidido el 14 dic 2026): cada bloque de los 90 días y de la
+//     semana 0 dice qué hacer paso a paso y cuándo está hecho, y los métodos que nombra entre
+//     «» están en el glosario (la web los explica). Reglas en docs/plan.md («Cómo se escribe un bloque»).
+const nombresMetodos = new Set(METODOS.map((m) => m.nombre));
+const citasPosibles = new Set([...nombresMetodos, ...leer("logros").map((l) => l.nombre)]);
+for (const [donde, b] of [
+  ...dias.flatMap((d) => d.bloques.map((b, i) => [`${d.id}, bloque ${i + 1}`, b])),
+  ...leer("arranque").flatMap((a) => a.bloques.map((b, i) => [`${a.id}, bloque ${i + 1}`, b])),
+]) {
+  check((b.pasos?.length ?? 0) >= 2, `${donde}: le faltan los pasos (al menos 2).`);
+  check(!!b.meta, `${donde}: le falta la meta («Listo cuando…»).`);
+  check(!/^listo cuando/i.test(b.meta ?? ""), `${donde}: la meta no empieza por «Listo cuando» (la web ya lo pone).`);
+  for (const t of [b.actividad, ...(b.pasos ?? [])]) {
+    check(!/\b[A-ZÁÉÍÓÚÑ]{4,}\b/.test(t.replace(/\b(ABC|MIDI|PDF|YIN)\b/g, "")), `${donde}: evita MAYÚSCULAS como etiqueta; nombra el método entre «».`);
+    for (const [, cita] of t.matchAll(/«([^»]+)»/g)) {
+      // Solo se comprueban las citas con mayúscula inicial que parecen un método; «tu» o «sss» son sonidos.
+      if (/^[A-ZÁÉÍÓÚÑ]/.test(cita) && !citasPosibles.has(cita) && METODOS.some((m) => cita.startsWith(m.nombre.split(" ")[0])))
+        check(false, `${donde}: «${cita}» parece un método, pero no está en src/lib/metodos.ts.`);
+    }
   }
 }
 

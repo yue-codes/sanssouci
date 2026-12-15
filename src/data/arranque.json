@@ -8,7 +8,13 @@
       {
         "tipo": "revision",
         "minutos": 10,
-        "actividad": "Prueba el metrónomo de la web (botón de abajo) y busca un afinador para el teléfono (una app; la web tendrá el suyo más adelante). Abre musictheory.net y localiza el ejercicio de identificar notas; no lo hagas todavía: el test es el día 1.",
+        "actividad": "Prepara las herramientas que vas a usar todos los días.",
+        "pasos": [
+          "Prueba el metrónomo de la web con el botón de abajo: ponlo a 60 y escúchalo.",
+          "Prueba el afinador de la web (/herramientas/afinador) cantando una nota.",
+          "Abre musictheory.net y localiza el ejercicio de identificar notas (Exercises → Note Identification). No lo hagas todavía: el test es el día 1."
+        ],
+        "meta": "sabes abrir el metrónomo, el afinador y el ejercicio de notas.",
         "recurso": "musictheory.net (Exercises → Note Identification)",
         "herramienta": {
           "tipo": "metronomo",
@@ -18,17 +24,35 @@
       {
         "tipo": "respiracion",
         "minutos": 10,
-        "actividad": "Respiración diafragmática tumbado: una mano en el abdomen, inhala en 4 tiempos y exhala en 8. Ocho repeticiones, sin forzar."
+        "actividad": "Respiración diafragmática acostado: el aire que usa la flauta es el de la parte baja de los pulmones.",
+        "pasos": [
+          "Acuéstate boca arriba y pon una mano en el abdomen.",
+          "Inhala por la nariz en 4 tiempos: la mano sube; los hombros no.",
+          "Exhala por la boca en 8 tiempos. Haz 8 repeticiones sin forzar."
+        ],
+        "meta": "la mano sube y baja con cada respiración sin mover los hombros."
       },
       {
         "tipo": "escucha",
         "minutos": 15,
-        "actividad": "Escucha activa: Syrinx de Debussy (Emmanuel Pahud o James Galway). Apunta tres cosas que notes del sonido: ¿brillante u oscuro? ¿dónde respira? ¿cómo empiezan las notas?"
+        "actividad": "Escucha activa: Syrinx de Debussy, una pieza para flauta sola.",
+        "pasos": [
+          "Busca «Syrinx Debussy» por Emmanuel Pahud o James Galway.",
+          "Escúchala entera sin hacer otra cosa.",
+          "Apunta tres cosas: ¿el sonido es brillante u oscuro?, ¿dónde respira?, ¿cómo empiezan las notas?"
+        ],
+        "meta": "tienes tres observaciones escritas."
       },
       {
         "tipo": "lectura",
         "minutos": 10,
-        "actividad": "Escribe en papel el pentagrama en clave de sol: líneas (Mi, Sol, Si, Re, Fa) y espacios (Fa, La, Do, Mi). Dilo en voz alta tres veces."
+        "actividad": "Primer contacto con el pentagrama en clave de sol.",
+        "pasos": [
+          "Dibuja 5 líneas en el cuaderno y la clave de sol empezando en la línea 2 (la del Sol).",
+          "Escribe las notas de las líneas, de abajo arriba: Mi, Sol, Si, Re, Fa.",
+          "Escribe las de los espacios: Fa, La, Do, Mi. Dilo todo en voz alta tres veces."
+        ],
+        "meta": "dices las líneas y los espacios sin mirar."
       }
     ],
     "notas": "Semana 0: no cuenta para los 90 días. Crea hoy tu cuaderno de práctica (fecha, minutos y qué hiciste); lo usarás todo el plan."
@@ -42,7 +66,13 @@
       {
         "tipo": "respiracion",
         "minutos": 10,
-        "actividad": "Soplido sostenido con «sss», contando los segundos con el metrónomo a 60. Tres intentos con descanso. Apunta tu mejor marca: es tu punto de partida, no una meta.",
+        "actividad": "Soplido «sss»: tu marca de partida de aire controlado.",
+        "pasos": [
+          "Pon el metrónomo a 60 (botón de abajo): cada clic es un segundo.",
+          "Inhala sin subir los hombros y sopla «sss» parejo contando los clics.",
+          "Haz tres intentos con descanso y apunta tu mejor marca. Es tu punto de partida, no una meta."
+        ],
+        "meta": "tienes tu mejor marca apuntada.",
         "herramienta": {
           "tipo": "metronomo",
           "bpm": 60
@@ -51,7 +81,13 @@
       {
         "tipo": "ritmo",
         "minutos": 15,
-        "actividad": "Metrónomo a 60: palmea negras (4 compases), luego corcheas diciendo «ta ti-ti» (4 compases). Si te pierdes, para y vuelve a entrar en el primer tiempo.",
+        "actividad": "Pulso con el metrónomo: palmear a tiempo es la base de leer ritmo.",
+        "pasos": [
+          "Metrónomo a 60. Palmea negras, una por clic, 4 compases (16 palmadas) contando «1, 2, 3, 4».",
+          "Ahora corcheas: dos palmadas por clic, diciendo «ta ti-ti», 4 compases.",
+          "Si te pierdes, para y vuelve a entrar en el «1»."
+        ],
+        "meta": "palmeas los 4 compases de cada uno sin perder el clic.",
         "herramienta": {
           "tipo": "metronomo",
           "bpm": 60,
@@ -61,12 +97,23 @@
       {
         "tipo": "guitarra",
         "minutos": 15,
-        "actividad": "Afina la guitarra con el afinador. Toca las cuerdas al aire Mi, La y Re y cántalas: busca que tu voz y la nota coincidan."
+        "actividad": "Afina la guitarra y une tu voz con las notas.",
+        "pasos": [
+          "Afina la guitarra con el afinador (/herramientas/afinador).",
+          "Toca las cuerdas al aire Mi (6), La (5) y Re (4) y cántalas.",
+          "Busca que tu voz y la cuerda suenen igual; si la nota es muy grave, cántala una octava más arriba."
+        ],
+        "meta": "la guitarra está afinada y cantas las tres notas a la par de la cuerda."
       },
       {
         "tipo": "escucha",
         "minutos": 5,
-        "actividad": "Escucha Wellerman y Always With Me: son tus jefes de los días 62 y 90."
+        "actividad": "Escucha a tus primeros jefes: las canciones que vas a tocar en los días 62 y 90.",
+        "pasos": [
+          "Escucha Wellerman y Always With Me (las encuentras en /canciones).",
+          "Apunta qué parte de cada una te gusta más."
+        ],
+        "meta": "escuchaste las dos y sabes qué parte te gusta de cada una."
       }
     ]
   },
@@ -79,22 +126,44 @@
       {
         "tipo": "revision",
         "minutos": 15,
-        "actividad": "Recorre la web: el mapa, el árbol de talentos y la primera semana del calendario. En /perfil, comprueba que tu día 1 es el lunes 9 de noviembre."
+        "actividad": "Recorre la web para saber dónde está cada cosa.",
+        "pasos": [
+          "Mira el mapa, el árbol de talentos y la primera semana del calendario.",
+          "En /perfil, comprueba la fecha de tu día 1 (o elígela en el panel con «Empezar hoy / mañana»)."
+        ],
+        "meta": "sabes dónde ver la sesión de cada día y tu día 1 está puesto."
       },
       {
         "tipo": "oido",
         "minutos": 15,
-        "actividad": "En la guitarra, busca de oído las primeras notas de una melodía que sepas cantar (por ejemplo, «Las mañanitas» o «Cumpleaños feliz»). Prueba nota a nota: canta, busca en el mástil, compara."
+        "actividad": "Primer ejercicio de oído: sacar una melodía en la guitarra probando notas.",
+        "pasos": [
+          "Elige una melodía que sepas cantar (por ejemplo «Las mañanitas» o «Cumpleaños feliz»).",
+          "Canta la primera nota y búscala en la guitarra probando hasta que suene igual.",
+          "Para cada nota siguiente: canta, busca en el mástil y compara. Apunta cuerda y traste."
+        ],
+        "meta": "tocas las primeras notas de la melodía y suenan como la canción."
       },
       {
         "tipo": "respiracion",
         "minutos": 10,
-        "actividad": "Repite la respiración de la sesión 1 y el «sss» de la sesión 2. Apunta si te cuesta menos."
+        "actividad": "Repaso de respiración: la de la sesión 1 y el «sss» de la sesión 2.",
+        "pasos": [
+          "Haz 5 respiraciones acostado: inhala en 4, exhala en 8.",
+          "Haz 3 soplidos «sss» contando los segundos con el metrónomo a 60.",
+          "Apunta tu mejor marca y si te cuesta menos que la otra vez."
+        ],
+        "meta": "tienes la marca de hoy apuntada al lado de la anterior."
       },
       {
         "tipo": "teoria",
         "minutos": 5,
-        "actividad": "Lee qué son un tono y un semitono.",
+        "actividad": "Tono y semitono, las dos distancias básicas entre notas.",
+        "pasos": [
+          "Apunta: semitono = la distancia más pequeña entre dos notas (1 traste en la guitarra); tono = 2 semitonos (2 trastes).",
+          "En la cuerda 1 de la guitarra toca Mi (al aire) y Fa (traste 1): semitono. Luego Fa (1) y Sol (3): tono."
+        ],
+        "meta": "puedes tocar un tono y un semitono en la guitarra y decir cuál es cuál.",
         "recurso": "musictheory.net (Lessons → Steps and Accidentals)"
       }
     ],

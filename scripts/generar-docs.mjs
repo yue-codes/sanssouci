@@ -19,6 +19,9 @@ const USO = { "de-oido": "de oído", acompanamiento: "acompañamiento" };
 const yt = (id) => `https://www.youtube.com/watch?v=${id}`;
 const nombreLogros = (ids) => ids.map((id) => L.get(id)?.nombre ?? id).join(", ") || "—";
 const esc = (s) => String(s ?? "").replaceAll("|", "\\|");
+/** Pasos (lista numerada con sangría) y meta de un bloque, debajo de su línea. */
+const pasosMd = (b) =>
+  (b.pasos ?? []).map((p, i) => `\n    ${i + 1}. ${p}`).join("") + (b.meta ? `\n\n    **Listo cuando:** ${b.meta}` : "");
 const tabla = (cabecera, filas) =>
   [`| ${cabecera.join(" | ")} |`, `|${cabecera.map(() => "---").join("|")}|`, ...filas.map((f) => `| ${f.map(esc).join(" | ")} |`)].join("\n");
 const duracion = (s) => (s ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}` : "?");
@@ -111,7 +114,7 @@ const escribir = (nombre, contenido) => {
       const min = d.bloques.reduce((t, b) => t + b.minutos, 0);
       md += `\n### Día ${d.numero} · ${d.jefe ? "⚔️ " : ""}${d.titulo}\n\n`;
       md += `*Sesión ${d.sesion} · ${min} min* — ${d.objetivo}\n\n`;
-      md += d.bloques.map((b) => `- [ ] **${b.tipo}** (${b.minutos} min): ${b.actividad}${b.recurso ? ` *(${b.recurso})*` : ""}${b.melodia ? ` 🎼 [${M.get(b.melodia).titulo}](piezas-cortas.md#${b.melodia})` : ""}`).join("\n") + "\n";
+      md += d.bloques.map((b) => `- [ ] **${b.tipo}** (${b.minutos} min): ${b.actividad}${b.recurso ? ` *(${b.recurso})*` : ""}${b.melodia ? ` 🎼 [${M.get(b.melodia).titulo}](piezas-cortas.md#${b.melodia})` : ""}${pasosMd(b)}`).join("\n") + "\n";
       if (d.logrosPosibles.length) md += `\n🏅 Logros posibles: ${nombreLogros(d.logrosPosibles)}\n`;
       if (d.jefe) md += `\n⚔️ **${J.get(d.jefe).nombre}**: condiciones de victoria en [mapa.md](mapa.md).\n`;
       if (d.notas) md += `\n> ${d.notas}\n`;

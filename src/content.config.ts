@@ -174,7 +174,12 @@ const extras = defineCollection({
 const bloque = z.object({
   tipo: z.enum(TIPOS_BLOQUE),
   minutos: z.number().int().positive(),
+  /** Qué se hace y para qué, en una o dos frases (es lo que sale en el resumen del día). */
   actividad: z.string(),
+  /** Los pasos, en orden, cada uno una acción concreta. Reglas de redacción en `docs/plan.md` («Cómo se escribe un bloque»). */
+  pasos: z.array(z.string()).min(2).optional(),
+  /** Cuándo está hecho el bloque, sin el «Listo cuando» (la web lo añade). */
+  meta: z.string().optional(),
   recurso: z.string().optional(),
   /** Pieza corta que se toca en este bloque (su partitura está en `melodias.json`). */
   melodia: reference("melodias").optional(),

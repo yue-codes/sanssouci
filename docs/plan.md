@@ -87,6 +87,27 @@ Las **piezas cortas** (una por semana desde el día 10, lista en [piezas-cortas.
 | «Afinador a ciegas»: tocas, dices si estás alto o bajo y luego miras | semana 7 |
 | Bajar y subir la afinación solo con el ángulo del aire, sin mover los dedos | semana 8 |
 
+### Cómo se escribe un bloque
+
+Decidido el 14 dic 2026, después de que el bloque de teoría del día 1 («Pentagrama, clave de sol, líneas y espacios») no se entendiera. Cada bloque de `dias.json` y `arranque.json` lleva:
+
+| Campo | Qué es | Ejemplo |
+|---|---|---|
+| `actividad` | Qué se hace **y para qué**, en una o dos frases. Es lo que sale en el resumen del día. | «El puntillo: un punto a la derecha de una nota le suma la mitad de lo que dura.» |
+| `pasos` | De 2 a 5 acciones concretas, en orden. Cada paso empieza con un verbo y dice **con qué** se hace (cuaderno, guitarra, flauta, el botón de abajo…). | «Metrónomo a 60: palmea una blanca con puntillo + una negra, contando "1, 2, 3, 4".» |
+| `meta` | Cuándo está hecho, comprobable por ti solo. Sin «Listo cuando» al principio: la web lo añade. | «palmeas los dos ritmos con puntillo sin perder el clic.» |
+
+Reglas:
+
+- **Nada de temas sueltos.** «Ligaduras de prolongación» es un tema, no una instrucción. Si el bloque enseña algo nuevo, el primer paso lo explica (qué es, cuánto dura, cómo se ve).
+- **Los términos se explican la primera vez** que salen (anacrusa, armadura, transportar…), como para alguien que empieza la teoría desde cero.
+- **Los métodos se nombran entre comillas latinas** («Trozos», «Regla de 3», «Afinador ciego»…) y no se explican en el bloque: la web los explica debajo con «¿Cómo se hace?». La lista está en `src/lib/metodos.ts`; un método nuevo se añade ahí primero.
+- **Sin MAYÚSCULAS como etiqueta** («REGLA DE 3», «TOMA DEL DÍA»): se usa el nombre del método entre «».
+- **«El botón de abajo»** solo si el bloque tiene `herramienta`.
+- Recursos externos (`recurso`) solo como alternativa: los pasos se tienen que poder hacer con la web, el cuaderno y los instrumentos.
+
+`pnpm verificar` comprueba lo que se puede comprobar solo: que haya pasos y meta, que no haya mayúsculas de etiqueta y que los métodos citados existan. Que se entienda lo tiene que revisar una persona.
+
 ### Cuidar el cuerpo
 
 - **Las primeras semanas con flauta, sopla en bloques de 3 a 5 min con descansos.** Marearse al principio es normal (hiperventilación): para, respira normal y sigue cuando se te pase.
