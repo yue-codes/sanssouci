@@ -89,7 +89,7 @@ Las **piezas cortas** (una por semana desde el día 10, lista en [piezas-cortas.
 
 ### Cómo se escribe un bloque
 
-Decidido el 14 dic 2026, después de que el bloque de teoría del día 1 («Pentagrama, clave de sol, líneas y espacios») no se entendiera. Cada bloque de `dias.json` y `arranque.json` lleva:
+Decidido el 14 dic 2026, después de que el bloque de teoría del día 1 («Pentagrama, clave de sol, líneas y espacios») no se entendiera. Cada bloque de `dias.json`, `arranque.json` y `semanas.json` lleva:
 
 | Campo | Qué es | Ejemplo |
 |---|---|---|

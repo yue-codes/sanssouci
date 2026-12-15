@@ -11,17 +11,33 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Trevor Wye (Tono): notas largas de Si4 bajando a Re4, con el afinador."
+            "actividad": "Notas largas descendentes de Si4 a Re4 (Trevor Wye, Tono) con el afinador.",
+            "pasos": [
+              "Afinador a la vista (/herramientas/afinador).",
+              "Usa «Notas largas descendentes» de Si4 bajando por semitonos hasta Re4, 4 segundos cada una."
+            ],
+            "meta": "bajas hasta Re4 con el mismo color de sonido y cerca del centro del afinador."
           },
           {
             "tipo": "sonido",
             "minutos": 15,
-            "actividad": "Registro grave: Re4–Do5, 6 s por nota, sin que el sonido se rompa."
+            "actividad": "Registro grave: que las notas de abajo suenen llenas.",
+            "pasos": [
+              "Toca de Re4 a Do5, 6 segundos por nota.",
+              "Si el sonido se rompe, aire más lento y labios más sueltos; nunca más fuerte."
+            ],
+            "meta": "todas aguantan 6 segundos sin romperse."
           },
           {
             "tipo": "repertorio",
             "minutos": 20,
-            "actividad": "Wellerman por frases, lento, con metrónomo."
+            "actividad": "Wellerman por frases: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Toca Wellerman frase a frase, lento, con el metrónomo (/herramientas/metronomo); súbelo con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -32,12 +48,23 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "lectura",
             "minutos": 15,
-            "actividad": "Lee melodías nuevas de 8 compases en el registro grave.",
+            "actividad": "Lectura a primera vista en el registro grave.",
+            "pasos": [
+              "Usa «Lectura tocando» con la primera vista de abajo (8 compases).",
+              "Mira 30 segundos antes de empezar."
+            ],
+            "meta": "tocas los 8 compases sin pararte.",
             "herramienta": {
               "tipo": "primera-vista",
               "compases": 8,
@@ -47,12 +74,23 @@
           {
             "tipo": "tecnica",
             "minutos": 10,
-            "actividad": "Postura: grábate 1 min de frente y de lado y revísalo con la lista."
+            "actividad": "Revisión de postura con video.",
+            "pasos": [
+              "Grábate 1 minuto de frente y 1 de lado tocando.",
+              "Revísalo con la lista de postura de docs/plan.md y apunta una cosa que corregir."
+            ],
+            "meta": "tienes los videos y una corrección apuntada."
           },
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "Wellerman."
+            "actividad": "Wellerman: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -63,17 +101,35 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "oido",
             "minutos": 15,
-            "actividad": "De oído en la flauta: frases de canciones conocidas entre Re4 y Do5."
+            "actividad": "De oído en la flauta: frases de canciones que conoces.",
+            "pasos": [
+              "Elige una canción que sepas cantar y que quepa entre Re4 y Do5.",
+              "Canta la primera frase y búscala nota a nota en la flauta.",
+              "Si sale, pasa a la siguiente frase."
+            ],
+            "meta": "tocas al menos una frase entera de oído."
           },
           {
             "tipo": "repertorio",
             "minutos": 20,
-            "actividad": "Wellerman o la pieza que estés aprendiendo."
+            "actividad": "Wellerman o la pieza que estés aprendiendo: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -84,22 +140,45 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "escalas",
             "minutos": 15,
-            "actividad": "Fragmentos de Sol mayor (Re4–Re5), lentos y limpios."
+            "actividad": "Escala de Sol mayor por fragmentos, en el registro de Re4 a Re5.",
+            "pasos": [
+              "Metrónomo a 60 (/herramientas/metronomo).",
+              "Toca Re-Mi-Fa#-Sol-La-Si-Do-Re en negras, lento y limpio, subiendo y bajando.",
+              "Si una nota sale sucia, tócala sola larga y vuelve."
+            ],
+            "meta": "subes y bajas con todas las notas limpias."
           },
           {
             "tipo": "estudios",
             "minutos": 10,
-            "actividad": "Ejercicios de 3 a 5 notas a 60."
+            "actividad": "Ejercicios cortos de 3 a 5 notas, para que los dedos se muevan juntos.",
+            "pasos": [
+              "Inventa grupos de 3 a 5 notas seguidas (por ejemplo Re-Mi-Fa#-Mi-Re).",
+              "Tócalos en bucle con el metrónomo a 60, en corcheas, sin parar."
+            ],
+            "meta": "cada grupo sale 4 veces seguido sin errores."
           },
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "Wellerman."
+            "actividad": "Wellerman: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -110,12 +189,24 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "grabacion",
             "minutos": 20,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "actividad": "Grabación semanal: te escuchas como te oiría otra persona.",
+            "pasos": [
+              "Graba con la grabadora de abajo la pieza o el estudio que trabajaste esta semana.",
+              "No la escuches hoy. Mañana escúchala con la lista de autoevaluación de docs/plan.md.",
+              "Apunta 2 cosas que mejorar la semana que viene."
+            ],
+            "meta": "la toma está guardada (y mañana apuntas tus 2 cosas).",
             "herramienta": {
               "tipo": "grabadora",
               "modo": "audio",
@@ -125,7 +216,12 @@
           {
             "tipo": "repaso",
             "minutos": 15,
-            "actividad": "Cuaderno: qué criterio de la zona te falta; repite hoy su prueba."
+            "actividad": "Cuaderno: elegir un criterio de la zona que te falta y probarlo hoy.",
+            "pasos": [
+              "Mira en /niveles qué criterio de tu zona te falta.",
+              "Repite hoy su prueba y apunta cómo salió."
+            ],
+            "meta": "probaste el criterio y apuntaste el resultado."
           }
         ]
       }
@@ -137,12 +233,24 @@
         {
           "tipo": "calentamiento",
           "minutos": 10,
-          "actividad": "Notas largas con el afinador a la vista."
+          "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+          "pasos": [
+            "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+            "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+            "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+          ],
+          "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
         },
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "actividad": "Revisión mensual: compruebas qué criterios de tu zona ya cumples.",
+          "pasos": [
+            "Mira en /niveles (o en el árbol) qué criterios de tu zona te faltan.",
+            "Prueba cada uno y grábalo con la grabadora de abajo.",
+            "Mañana escucha las tomas y marca solo los criterios que estén claros, sin dudas."
+          ],
+          "meta": "probaste todos los criterios que te faltaban y están grabados.",
           "herramienta": {
             "tipo": "grabadora",
             "modo": "audio",
@@ -152,7 +260,12 @@
         {
           "tipo": "repaso",
           "minutos": 10,
-          "actividad": "Cuaderno: qué mejoró este mes, qué no y el foco de las próximas 4 semanas (como mucho 2 cosas)."
+          "actividad": "Cuaderno: el balance del mes y el foco de las próximas 4 semanas.",
+          "pasos": [
+            "Apunta qué mejoró este mes y qué no.",
+            "Elige el foco de las próximas 4 semanas: como mucho 2 cosas."
+          ],
+          "meta": "tienes el balance y tus 2 focos apuntados."
         }
       ]
     }
@@ -169,17 +282,33 @@
           {
             "tipo": "calentamiento",
             "minutos": 12,
-            "actividad": "Notas largas en dos octavas con el afinador (Trevor Wye, Tono)."
+            "actividad": "Notas largas en dos octavas (Trevor Wye, Tono).",
+            "pasos": [
+              "Afinador a la vista (/herramientas/afinador).",
+              "Usa «Notas largas descendentes» desde La5 hasta Re4."
+            ],
+            "meta": "las dos octavas suenan con un color parecido."
           },
           {
             "tipo": "sonido",
             "minutos": 13,
-            "actividad": "Saltos de octava de Re4–Re5 a La4–La5, lentos."
+            "actividad": "Saltos de octava, de Re4–Re5 a La4–La5.",
+            "pasos": [
+              "Usa «Saltos de octava» con Re, Mi, Fa#, Sol y La.",
+              "Lentos, descansando entre cada uno."
+            ],
+            "meta": "todos los saltos salen limpios sin soplar más fuerte."
           },
           {
             "tipo": "repertorio",
             "minutos": 20,
-            "actividad": "La pieza de la zona que estés aprendiendo, por frases."
+            "actividad": "Tu pieza de la zona: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -190,22 +319,45 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "escalas",
             "minutos": 15,
-            "actividad": "Sol y Re mayor, una octava: negras a 60 y luego corcheas."
+            "actividad": "Escalas de Sol y Re mayor, una octava.",
+            "pasos": [
+              "Metrónomo a 60 (/herramientas/metronomo).",
+              "Tócalas en negras, subiendo y bajando.",
+              "Luego en corcheas."
+            ],
+            "meta": "las dos salen limpias en corcheas a 60."
           },
           {
             "tipo": "tecnica",
             "minutos": 10,
-            "actividad": "La misma escala alternando picado «tu» y ligado."
+            "actividad": "Articulación: la misma escala alternando picado y ligado.",
+            "pasos": [
+              "Toca la escala con «tu» en cada nota.",
+              "Luego ligada (un solo «tu» al principio).",
+              "Luego alternando: dos picadas, dos ligadas."
+            ],
+            "meta": "se oye claramente la diferencia entre picado y ligado."
           },
           {
             "tipo": "lectura",
             "minutos": 10,
             "actividad": "Primera vista: 8 compases nuevos y fáciles.",
+            "pasos": [
+              "Usa «Lectura tocando» con la primera vista de abajo.",
+              "Mira 30 segundos antes de empezar."
+            ],
+            "meta": "tocas los 8 compases sin pararte.",
             "herramienta": {
               "tipo": "primera-vista",
               "compases": 8,
@@ -221,17 +373,35 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "oido",
             "minutos": 15,
-            "actividad": "Saca de oído en la flauta 8 compases de una melodía que conozcas."
+            "actividad": "De oído en la flauta: 8 compases de una melodía que conoces.",
+            "pasos": [
+              "Elige una melodía que sepas cantar.",
+              "Sácala frase a frase en la flauta, sin partitura.",
+              "Escríbela en el editor (/herramientas/editor) si quieres guardarla."
+            ],
+            "meta": "tocas 8 compases de oído."
           },
           {
             "tipo": "repertorio",
             "minutos": 20,
-            "actividad": "Always With Me, Bella Ciao, La Llorona o la que estés aprendiendo."
+            "actividad": "Always With Me, Bella Ciao, La Llorona o la que estés aprendiendo: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -242,17 +412,33 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "estudios",
             "minutos": 20,
-            "actividad": "Trevor Wye (Tono) y melodías sencillas a primera vista."
+            "actividad": "Estudios de sonido y lectura: Trevor Wye (Tono) y melodías sencillas a primera vista.",
+            "pasos": [
+              "10 minutos del ejercicio de Tono de Trevor Wye que estés haciendo.",
+              "10 minutos de «Lectura tocando» con melodías sencillas (/herramientas/primera-vista)."
+            ],
+            "meta": "hiciste las dos partes."
           },
           {
             "tipo": "repertorio",
             "minutos": 20,
-            "actividad": "La pieza de la semana, con metrónomo."
+            "actividad": "La pieza de la semana, con metrónomo.",
+            "pasos": [
+              "Metrónomo (/herramientas/metronomo) al tempo que apuntaste la última vez.",
+              "Usa la «Regla de 3» y apunta a qué tempo llegaste."
+            ],
+            "meta": "tienes apuntado el tempo de hoy."
           }
         ]
       },
@@ -263,17 +449,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "repaso",
             "minutos": 10,
-            "actividad": "Repertorio vivo: toca completa una pieza que ya venciste, sin parar."
+            "actividad": "Repertorio vivo: mantener las piezas que ya venciste para no olvidarlas.",
+            "pasos": [
+              "Elige una pieza que ya venciste (un jefe o una pieza de una zona anterior).",
+              "Usa «Repertorio vivo»: tócala completa sin pararte."
+            ],
+            "meta": "la tocas de principio a fin sin pararte."
           },
           {
             "tipo": "grabacion",
             "minutos": 15,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "actividad": "Grabación semanal: te escuchas como te oiría otra persona.",
+            "pasos": [
+              "Graba con la grabadora de abajo la pieza o el estudio que trabajaste esta semana.",
+              "No la escuches hoy. Mañana escúchala con la lista de autoevaluación de docs/plan.md.",
+              "Apunta 2 cosas que mejorar la semana que viene."
+            ],
+            "meta": "la toma está guardada (y mañana apuntas tus 2 cosas).",
             "herramienta": {
               "tipo": "grabadora",
               "modo": "audio",
@@ -283,7 +486,12 @@
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "La pieza nueva, por fragmentos."
+            "actividad": "La pieza nueva, por fragmentos.",
+            "pasos": [
+              "Elige en /repertorio la siguiente pieza de tu zona.",
+              "Usa «Cantar antes de tocar» y luego «Trozos» con los primeros compases."
+            ],
+            "meta": "tocas los primeros 4–8 compases, aunque sea despacio."
           }
         ]
       }
@@ -295,12 +503,24 @@
         {
           "tipo": "calentamiento",
           "minutos": 10,
-          "actividad": "Notas largas con el afinador a la vista."
+          "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+          "pasos": [
+            "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+            "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+            "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+          ],
+          "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
         },
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "actividad": "Revisión mensual: compruebas qué criterios de tu zona ya cumples.",
+          "pasos": [
+            "Mira en /niveles (o en el árbol) qué criterios de tu zona te faltan.",
+            "Prueba cada uno y grábalo con la grabadora de abajo.",
+            "Mañana escucha las tomas y marca solo los criterios que estén claros, sin dudas."
+          ],
+          "meta": "probaste todos los criterios que te faltaban y están grabados.",
           "herramienta": {
             "tipo": "grabadora",
             "modo": "audio",
@@ -310,7 +530,12 @@
         {
           "tipo": "repaso",
           "minutos": 10,
-          "actividad": "Cuaderno: qué mejoró este mes, qué no y el foco de las próximas 4 semanas (como mucho 2 cosas)."
+          "actividad": "Cuaderno: el balance del mes y el foco de las próximas 4 semanas.",
+          "pasos": [
+            "Apunta qué mejoró este mes y qué no.",
+            "Elige el foco de las próximas 4 semanas: como mucho 2 cosas."
+          ],
+          "meta": "tienes el balance y tus 2 focos apuntados."
         }
       ]
     }
@@ -327,17 +552,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 12,
-            "actividad": "Moyse, De la sonorité: notas descendentes desde Si5 con el mismo color."
+            "actividad": "Moyse, De la sonorité: notas descendentes desde Si5 con el mismo color.",
+            "pasos": [
+              "Usa «Notas largas descendentes» desde Si5 bajando por semitonos.",
+              "Sigue las indicaciones del capítulo 1 del libro de Moyse."
+            ],
+            "meta": "bajas una octava con el mismo color en todas las notas."
           },
           {
             "tipo": "escalas",
             "minutos": 15,
-            "actividad": "La escala de la semana (rota: Do, Sol, Re, La, Fa, Sib, Mib), 2 octavas, corcheas a 72."
+            "actividad": "La escala de la semana, 2 octavas. Rota cada semana: Do, Sol, Re, La, Fa, Sib, Mib.",
+            "pasos": [
+              "Escríbela antes con su armadura si dudas de alguna nota.",
+              "Metrónomo (/herramientas/metronomo): primero lenta y luego en corcheas a 72.",
+              "Apunta qué escala toca la semana que viene."
+            ],
+            "meta": "sale en corcheas a 72 subiendo y bajando las 2 octavas."
           },
           {
             "tipo": "repertorio",
             "minutos": 23,
-            "actividad": "Tu pieza de la zona (Ghibli, anime o clásica)."
+            "actividad": "Tu pieza de la zona (Ghibli, anime o clásica): el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -348,18 +590,35 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "estudios",
             "minutos": 20,
-            "actividad": "Gariboldi, 20 Estudios pequeños op. 131: el estudio de la semana, por fragmentos y lento.",
+            "actividad": "Estudio: Gariboldi, 20 Estudios pequeños op. 131. Los estudios entrenan la técnica que luego piden las piezas.",
+            "pasos": [
+              "Elige el estudio de la semana (el siguiente del libro; los de dominio público están en IMSLP).",
+              "Trabájalo por fragmentos con «Trozos», lento, y sube con la «Regla de 3».",
+              "Apunta en el cuaderno a qué tempo llegaste."
+            ],
+            "meta": "el fragmento de hoy sale limpio y tienes apuntado tu tempo.",
             "recurso": "IMSLP (dominio público)"
           },
           {
             "tipo": "lectura",
             "minutos": 10,
             "actividad": "Primera vista: 8 compases.",
+            "pasos": [
+              "Usa «Lectura tocando» con la primera vista de abajo.",
+              "Mira 30 segundos antes de empezar."
+            ],
+            "meta": "tocas los 8 compases sin pararte.",
             "herramienta": {
               "tipo": "primera-vista",
               "compases": 8,
@@ -369,7 +628,12 @@
           {
             "tipo": "teoria",
             "minutos": 5,
-            "actividad": "Escribe la relativa menor de la escala de la semana y sus 3 formas."
+            "actividad": "La relativa menor de la escala de la semana, en sus tres formas.",
+            "pasos": [
+              "Busca la relativa menor: empieza en la 6ª nota de la escala mayor.",
+              "Escribe la natural, la armónica (7º grado subido) y la melódica (6º y 7º subidos al subir)."
+            ],
+            "meta": "tienes las tres escritas."
           }
         ]
       },
@@ -380,12 +644,23 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Armónicos sobre Do4 y Re4."
+            "actividad": "Armónicos sobre Do4 y Re4: con la digitación de la nota grave salen notas más agudas solo con el aire. Afinan el labio.",
+            "pasos": [
+              "Digita Do4 (o Re4) y tócalo.",
+              "Sin mover los dedos, sube con aire más rápido: sale la octava, luego la 5ª encima, y luego otra.",
+              "Haz cada armónico 4 segundos, sin forzar. Si te mareas, para."
+            ],
+            "meta": "sacas al menos 3 armónicos sobre cada nota."
           },
           {
             "tipo": "oido",
             "minutos": 20,
-            "actividad": "Tu transcripción en curso: 4 compases nuevos, escritos en el editor (o en MuseScore).",
+            "actividad": "Tu transcripción en curso: 4 compases nuevos.",
+            "pasos": [
+              "Usa «Transcripción en curso» con los 4 compases siguientes.",
+              "Escríbelos en el editor de abajo (o en MuseScore)."
+            ],
+            "meta": "tienes 4 compases nuevos escritos.",
             "herramienta": {
               "tipo": "editor"
             }
@@ -393,7 +668,13 @@
           {
             "tipo": "repertorio",
             "minutos": 20,
-            "actividad": "Tu pieza de la zona."
+            "actividad": "Tu pieza de la zona: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -404,22 +685,44 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Do4 en pp y en mf, 4 s."
+            "actividad": "Do4 en pianissimo y en mezzoforte: la nota más grave, suave y fuerte.",
+            "pasos": [
+              "Toca Do4 4 segundos muy suave (pp), con el afinador a la vista.",
+              "Luego 4 segundos en mezzoforte (mf).",
+              "Repite 4 veces."
+            ],
+            "meta": "Do4 suena en pp sin romperse y en mf sin desafinar."
           },
           {
             "tipo": "tecnica",
             "minutos": 15,
-            "actividad": "Staccato en semicorcheas en 2 octavas, subiendo el metrónomo de 4 en 4."
+            "actividad": "Staccato (notas cortas y separadas) en semicorcheas, en 2 octavas.",
+            "pasos": [
+              "Toca la escala de la semana en semicorcheas con «tu» corto.",
+              "Empieza lento con el metrónomo y súbelo de 4 en 4."
+            ],
+            "meta": "apuntaste a qué tempo sale limpio."
           },
           {
             "tipo": "estudios",
             "minutos": 15,
-            "actividad": "Gariboldi: el estudio de la semana, a tempo."
+            "actividad": "Gariboldi: el estudio de la semana, a tempo.",
+            "pasos": [
+              "Toca el estudio de la semana entero al tempo que alcanzaste.",
+              "Si un pasaje falla dos veces, sácalo aparte con «Trozos» y vuelve."
+            ],
+            "meta": "el estudio sale entero sin pararte."
           },
           {
             "tipo": "repertorio",
             "minutos": 10,
-            "actividad": "Tu pieza de la zona."
+            "actividad": "Tu pieza de la zona: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -430,17 +733,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "repaso",
             "minutos": 10,
-            "actividad": "Repertorio vivo: toca completa una pieza que ya venciste, sin parar."
+            "actividad": "Repertorio vivo: mantener las piezas que ya venciste para no olvidarlas.",
+            "pasos": [
+              "Elige una pieza que ya venciste (un jefe o una pieza de una zona anterior).",
+              "Usa «Repertorio vivo»: tócala completa sin pararte."
+            ],
+            "meta": "la tocas de principio a fin sin pararte."
           },
           {
             "tipo": "grabacion",
             "minutos": 20,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "actividad": "Grabación semanal: te escuchas como te oiría otra persona.",
+            "pasos": [
+              "Graba con la grabadora de abajo la pieza o el estudio que trabajaste esta semana.",
+              "No la escuches hoy. Mañana escúchala con la lista de autoevaluación de docs/plan.md.",
+              "Apunta 2 cosas que mejorar la semana que viene."
+            ],
+            "meta": "la toma está guardada (y mañana apuntas tus 2 cosas).",
             "herramienta": {
               "tipo": "grabadora",
               "modo": "audio",
@@ -450,7 +770,12 @@
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "La pieza nueva."
+            "actividad": "La pieza nueva que empiezas esta semana.",
+            "pasos": [
+              "Elige en /repertorio la siguiente pieza de tu zona.",
+              "Usa «Cantar antes de tocar» y luego «Trozos» con los primeros compases."
+            ],
+            "meta": "tocas los primeros 4–8 compases, aunque sea despacio."
           }
         ]
       }
@@ -462,12 +787,24 @@
         {
           "tipo": "calentamiento",
           "minutos": 10,
-          "actividad": "Notas largas con el afinador a la vista."
+          "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+          "pasos": [
+            "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+            "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+            "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+          ],
+          "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
         },
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "actividad": "Revisión mensual: compruebas qué criterios de tu zona ya cumples.",
+          "pasos": [
+            "Mira en /niveles (o en el árbol) qué criterios de tu zona te faltan.",
+            "Prueba cada uno y grábalo con la grabadora de abajo.",
+            "Mañana escucha las tomas y marca solo los criterios que estén claros, sin dudas."
+          ],
+          "meta": "probaste todos los criterios que te faltaban y están grabados.",
           "herramienta": {
             "tipo": "grabadora",
             "modo": "audio",
@@ -477,7 +814,12 @@
         {
           "tipo": "repaso",
           "minutos": 10,
-          "actividad": "Cuaderno: qué mejoró este mes, qué no y el foco de las próximas 4 semanas (como mucho 2 cosas)."
+          "actividad": "Cuaderno: el balance del mes y el foco de las próximas 4 semanas.",
+          "pasos": [
+            "Apunta qué mejoró este mes y qué no.",
+            "Elige el foco de las próximas 4 semanas: como mucho 2 cosas."
+          ],
+          "meta": "tienes el balance y tus 2 focos apuntados."
         }
       ]
     }
@@ -494,17 +836,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 12,
-            "actividad": "Notas largas en las tres octavas, hasta Sol6, con el afinador."
+            "actividad": "Notas largas en las tres octavas, hasta Sol6.",
+            "pasos": [
+              "Afinador a la vista (/herramientas/afinador).",
+              "Usa «Notas largas descendentes» desde Sol6 hasta Re4, por partes si cansa."
+            ],
+            "meta": "las tres octavas suenan afinadas y con el mismo color."
           },
           {
             "tipo": "escalas",
             "minutos": 15,
-            "actividad": "Escalas mayores de la semana (2 nuevas y repaso), 2 octavas, de memoria."
+            "actividad": "Escalas mayores de la semana: 2 nuevas y repaso, 2 octavas, de memoria.",
+            "pasos": [
+              "Toca las 2 escalas nuevas sin partitura, lento.",
+              "Repasa 2 escalas de semanas anteriores.",
+              "Apunta cuáles te faltan de las doce."
+            ],
+            "meta": "las 2 nuevas salen de memoria."
           },
           {
             "tipo": "repertorio",
             "minutos": 23,
-            "actividad": "Tu pieza de la zona (openings, cine, videojuegos o clásica)."
+            "actividad": "Tu pieza de la zona (openings, cine, videojuegos o clásica): el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -515,23 +874,45 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "estudios",
             "minutos": 20,
-            "actividad": "Köhler, op. 33 libro 1 (o Gariboldi op. 131, nº 11–20).",
+            "actividad": "Estudio: Köhler, op. 33 libro 1 (o Gariboldi op. 131, nº 11–20). Los estudios entrenan la técnica que luego piden las piezas.",
+            "pasos": [
+              "Elige el estudio de la semana (el siguiente del libro; los de dominio público están en IMSLP).",
+              "Trabájalo por fragmentos con «Trozos», lento, y sube con la «Regla de 3».",
+              "Apunta en el cuaderno a qué tempo llegaste."
+            ],
+            "meta": "el fragmento de hoy sale limpio y tienes apuntado tu tempo.",
             "recurso": "IMSLP (dominio público)"
           },
           {
             "tipo": "lectura",
             "minutos": 10,
-            "actividad": "Primera vista con síncopas y semicorcheas."
+            "actividad": "Primera vista con síncopas y semicorcheas.",
+            "pasos": [
+              "Síncopa = una nota que empieza a contratiempo (en el «y») y se alarga sobre el tiempo siguiente.",
+              "Usa «Lectura tocando» con melodías que las tengan (/herramientas/primera-vista o una partitura nueva)."
+            ],
+            "meta": "tocas 8 compases con síncopas sin pararte."
           },
           {
             "tipo": "teoria",
             "minutos": 5,
-            "actividad": "Cifrado: escribe los acordes de tu pieza."
+            "actividad": "Cifrado: escribir los acordes de tu pieza.",
+            "pasos": [
+              "Busca en tu pieza los acordes (o sácalos con la guitarra).",
+              "Escríbelos encima de la partitura (Do, Lam, Fa, Sol7…)."
+            ],
+            "meta": "tu pieza tiene los acordes escritos."
           }
         ]
       },
@@ -542,12 +923,23 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "oido",
             "minutos": 15,
-            "actividad": "Dictado de 4 compases (dos escuchas) e intervalos, incluidas 6as y 7as.",
+            "actividad": "Dictado de 4 compases e intervalos, incluidas 6as y 7as.",
+            "pasos": [
+              "Haz el dictado de abajo: escúchalo dos veces y escríbelo.",
+              "Luego 5 minutos de intervalos (/herramientas/intervalos) con 6ª y 7ª."
+            ],
+            "meta": "aciertas el dictado y 7 de 10 intervalos.",
             "herramienta": {
               "tipo": "dictado",
               "compases": 4
@@ -556,7 +948,13 @@
           {
             "tipo": "repertorio",
             "minutos": 25,
-            "actividad": "Tu pieza de la zona."
+            "actividad": "Tu pieza de la zona: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -567,22 +965,43 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Escala cromática en 2 octavas, lenta."
+            "actividad": "Escala cromática (todas las notas, de semitono en semitono) en 2 octavas, lenta.",
+            "pasos": [
+              "Metrónomo lento (/herramientas/metronomo).",
+              "Tócala subiendo y bajando, mirando las digitaciones que dudes en /herramientas/digitaciones."
+            ],
+            "meta": "sale entera sin parar."
           },
           {
             "tipo": "tecnica",
             "minutos": 15,
-            "actividad": "Pasajes sincopados con el metrónomo marcando 2 y 4."
+            "actividad": "Pasajes sincopados con el metrónomo marcando 2 y 4.",
+            "pasos": [
+              "Pon el metrónomo a la mitad del tempo y siente cada clic como los tiempos 2 y 4 del compás.",
+              "Toca los pasajes sincopados de tu pieza o estudio encima."
+            ],
+            "meta": "tocas los pasajes sin perder dónde cae el 1."
           },
           {
             "tipo": "estudios",
             "minutos": 15,
-            "actividad": "Köhler: el estudio de la semana, a tempo."
+            "actividad": "Köhler: el estudio de la semana, a tempo.",
+            "pasos": [
+              "Toca el estudio de la semana entero al tempo que alcanzaste.",
+              "Si un pasaje falla dos veces, sácalo aparte con «Trozos» y vuelve."
+            ],
+            "meta": "el estudio sale entero sin pararte."
           },
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "Tu pieza de la zona."
+            "actividad": "Tu pieza de la zona: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -593,17 +1012,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "repaso",
             "minutos": 10,
-            "actividad": "Repertorio vivo: toca completa una pieza que ya venciste, sin parar."
+            "actividad": "Repertorio vivo: mantener las piezas que ya venciste para no olvidarlas.",
+            "pasos": [
+              "Elige una pieza que ya venciste (un jefe o una pieza de una zona anterior).",
+              "Usa «Repertorio vivo»: tócala completa sin pararte."
+            ],
+            "meta": "la tocas de principio a fin sin pararte."
           },
           {
             "tipo": "grabacion",
             "minutos": 20,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "actividad": "Grabación semanal: te escuchas como te oiría otra persona.",
+            "pasos": [
+              "Graba con la grabadora de abajo la pieza o el estudio que trabajaste esta semana.",
+              "No la escuches hoy. Mañana escúchala con la lista de autoevaluación de docs/plan.md.",
+              "Apunta 2 cosas que mejorar la semana que viene."
+            ],
+            "meta": "la toma está guardada (y mañana apuntas tus 2 cosas).",
             "herramienta": {
               "tipo": "grabadora",
               "modo": "audio",
@@ -613,7 +1049,12 @@
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "La pieza nueva."
+            "actividad": "La pieza nueva que empiezas esta semana.",
+            "pasos": [
+              "Elige en /repertorio la siguiente pieza de tu zona.",
+              "Usa «Cantar antes de tocar» y luego «Trozos» con los primeros compases."
+            ],
+            "meta": "tocas los primeros 4–8 compases, aunque sea despacio."
           }
         ]
       }
@@ -625,12 +1066,24 @@
         {
           "tipo": "calentamiento",
           "minutos": 10,
-          "actividad": "Notas largas con el afinador a la vista."
+          "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+          "pasos": [
+            "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+            "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+            "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+          ],
+          "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
         },
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "actividad": "Revisión mensual: compruebas qué criterios de tu zona ya cumples.",
+          "pasos": [
+            "Mira en /niveles (o en el árbol) qué criterios de tu zona te faltan.",
+            "Prueba cada uno y grábalo con la grabadora de abajo.",
+            "Mañana escucha las tomas y marca solo los criterios que estén claros, sin dudas."
+          ],
+          "meta": "probaste todos los criterios que te faltaban y están grabados.",
           "herramienta": {
             "tipo": "grabadora",
             "modo": "audio",
@@ -640,7 +1093,12 @@
         {
           "tipo": "repaso",
           "minutos": 10,
-          "actividad": "Cuaderno: qué mejoró este mes, qué no y el foco de las próximas 4 semanas (como mucho 2 cosas)."
+          "actividad": "Cuaderno: el balance del mes y el foco de las próximas 4 semanas.",
+          "pasos": [
+            "Apunta qué mejoró este mes y qué no.",
+            "Elige el foco de las próximas 4 semanas: como mucho 2 cosas."
+          ],
+          "meta": "tienes el balance y tus 2 focos apuntados."
         }
       ]
     }
@@ -657,17 +1115,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 12,
-            "actividad": "Notas largas con crescendo y diminuendo, con el afinador (±10 cents)."
+            "actividad": "Notas largas con crescendo y diminuendo, afinadas a ±10 cents.",
+            "pasos": [
+              "Afinador a la vista (/herramientas/afinador).",
+              "Usa «Crescendo y diminuendo» por el registro de tu zona."
+            ],
+            "meta": "la aguja se queda en ±10 cents al crecer y al bajar."
           },
           {
             "tipo": "sonido",
             "minutos": 13,
-            "actividad": "Vibrato con metrónomo: pulsos de 4 y 6 por negra a 60."
+            "actividad": "Vibrato con metrónomo: ondulaciones del sonido controladas con el aire.",
+            "pasos": [
+              "En una nota larga, haz pulsos de aire «ja-ja-ja-ja» suaves desde el abdomen.",
+              "Metrónomo a 60: 4 pulsos por negra; luego 6 pulsos por negra.",
+              "Si la garganta se cierra o el sonido se corta, más suave y más lento."
+            ],
+            "meta": "haces 4 y 6 pulsos parejos por negra a 60."
           },
           {
             "tipo": "repertorio",
             "minutos": 25,
-            "actividad": "Tu pieza de la zona (Por una Cabeza, Kiki, Fauré…)."
+            "actividad": "Tu pieza de la zona (Por una Cabeza, Kiki, Fauré…): el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -678,22 +1153,45 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "escalas",
             "minutos": 15,
-            "actividad": "Taffanel & Gaubert, EJ 1: una tonalidad nueva por semana."
+            "actividad": "Taffanel & Gaubert, Ejercicio diario 1: escalas en todas las tonalidades.",
+            "pasos": [
+              "Toca la tonalidad nueva de esta semana del EJ 1, lento.",
+              "Repasa la de la semana pasada.",
+              "Apunta tempo y qué tonalidad sigue."
+            ],
+            "meta": "la tonalidad nueva sale entera."
           },
           {
             "tipo": "estudios",
             "minutos": 20,
-            "actividad": "Köhler, op. 33 libro 2."
+            "actividad": "Estudio: Köhler, op. 33 libro 2. Los estudios entrenan la técnica que luego piden las piezas.",
+            "pasos": [
+              "Elige el estudio de la semana (el siguiente del libro; los de dominio público están en IMSLP).",
+              "Trabájalo por fragmentos con «Trozos», lento, y sube con la «Regla de 3».",
+              "Apunta en el cuaderno a qué tempo llegaste."
+            ],
+            "meta": "el fragmento de hoy sale limpio y tienes apuntado tu tempo."
           },
           {
             "tipo": "teoria",
             "minutos": 5,
-            "actividad": "Forma: marca las frases y las cadencias de tu pieza."
+            "actividad": "Forma: dónde empiezan y terminan las frases de tu pieza.",
+            "pasos": [
+              "Marca con un corchete cada frase de tu pieza.",
+              "Marca las cadencias (donde la música «descansa» al final de una frase)."
+            ],
+            "meta": "tu pieza tiene las frases y cadencias marcadas."
           }
         ]
       },
@@ -704,17 +1202,35 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "oido",
             "minutos": 20,
-            "actividad": "Melodía y acordes (en guitarra) de un tema de 16 compases."
+            "actividad": "Melodía y acordes de un tema de 16 compases, sacados de oído.",
+            "pasos": [
+              "Elige un tema que te guste.",
+              "Saca la melodía en la flauta o la guitarra.",
+              "Saca los acordes en la guitarra y escríbelo todo."
+            ],
+            "meta": "tienes los 16 compases con melodía y acordes."
           },
           {
             "tipo": "repertorio",
             "minutos": 20,
-            "actividad": "Tu pieza de la zona."
+            "actividad": "Tu pieza de la zona: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -725,22 +1241,44 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "La6 y Si6 en notas largas, afinadas."
+            "actividad": "La6 y Si6 en notas largas, afinadas.",
+            "pasos": [
+              "Mira las digitaciones en tu tabla o tu libro.",
+              "Tócalas 4 segundos con el afinador a la vista, sin apretar los labios."
+            ],
+            "meta": "las dos suenan estables y afinadas."
           },
           {
             "tipo": "tecnica",
             "minutos": 15,
-            "actividad": "Trinos de tono y semitono, parejos."
+            "actividad": "Trinos: alternar rápido dos notas vecinas, de tono y de semitono.",
+            "pasos": [
+              "Elige parejas de notas (por ejemplo Sol-La y Si-Do).",
+              "Altérnalas con el metrónomo: corcheas, tresillos, semicorcheas.",
+              "Busca que las dos notas suenen igual de largas."
+            ],
+            "meta": "los trinos salen parejos en semicorcheas."
           },
           {
             "tipo": "escalas",
             "minutos": 10,
-            "actividad": "Menores armónicas y melódicas de la semana."
+            "actividad": "Menores armónicas y melódicas de la semana.",
+            "pasos": [
+              "Toca la menor armónica (7º subido) y la melódica (6º y 7º subidos al subir) de la escala de la semana.",
+              "Lento, con el metrónomo."
+            ],
+            "meta": "las dos salen sin errores."
           },
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "Tu pieza de la zona."
+            "actividad": "Tu pieza de la zona: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -751,17 +1289,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "repaso",
             "minutos": 10,
-            "actividad": "Repertorio vivo: toca completa una pieza que ya venciste, sin parar."
+            "actividad": "Repertorio vivo: mantener las piezas que ya venciste para no olvidarlas.",
+            "pasos": [
+              "Elige una pieza que ya venciste (un jefe o una pieza de una zona anterior).",
+              "Usa «Repertorio vivo»: tócala completa sin pararte."
+            ],
+            "meta": "la tocas de principio a fin sin pararte."
           },
           {
             "tipo": "grabacion",
             "minutos": 20,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "actividad": "Grabación semanal: te escuchas como te oiría otra persona.",
+            "pasos": [
+              "Graba con la grabadora de abajo la pieza o el estudio que trabajaste esta semana.",
+              "No la escuches hoy. Mañana escúchala con la lista de autoevaluación de docs/plan.md.",
+              "Apunta 2 cosas que mejorar la semana que viene."
+            ],
+            "meta": "la toma está guardada (y mañana apuntas tus 2 cosas).",
             "herramienta": {
               "tipo": "grabadora",
               "modo": "audio",
@@ -771,7 +1326,12 @@
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "La pieza nueva."
+            "actividad": "La pieza nueva que empiezas esta semana.",
+            "pasos": [
+              "Elige en /repertorio la siguiente pieza de tu zona.",
+              "Usa «Cantar antes de tocar» y luego «Trozos» con los primeros compases."
+            ],
+            "meta": "tocas los primeros 4–8 compases, aunque sea despacio."
           }
         ]
       }
@@ -783,12 +1343,24 @@
         {
           "tipo": "calentamiento",
           "minutos": 10,
-          "actividad": "Notas largas con el afinador a la vista."
+          "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+          "pasos": [
+            "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+            "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+            "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+          ],
+          "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
         },
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "actividad": "Revisión mensual: compruebas qué criterios de tu zona ya cumples.",
+          "pasos": [
+            "Mira en /niveles (o en el árbol) qué criterios de tu zona te faltan.",
+            "Prueba cada uno y grábalo con la grabadora de abajo.",
+            "Mañana escucha las tomas y marca solo los criterios que estén claros, sin dudas."
+          ],
+          "meta": "probaste todos los criterios que te faltaban y están grabados.",
           "herramienta": {
             "tipo": "grabadora",
             "modo": "audio",
@@ -798,7 +1370,12 @@
         {
           "tipo": "repaso",
           "minutos": 10,
-          "actividad": "Cuaderno: qué mejoró este mes, qué no y el foco de las próximas 4 semanas (como mucho 2 cosas)."
+          "actividad": "Cuaderno: el balance del mes y el foco de las próximas 4 semanas.",
+          "pasos": [
+            "Apunta qué mejoró este mes y qué no.",
+            "Elige el foco de las próximas 4 semanas: como mucho 2 cosas."
+          ],
+          "meta": "tienes el balance y tus 2 focos apuntados."
         }
       ]
     }
@@ -815,17 +1392,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 12,
-            "actividad": "Notas largas en las tres octavas, hasta Do7."
+            "actividad": "Notas largas en las tres octavas, hasta Do7.",
+            "pasos": [
+              "Afinador a la vista (/herramientas/afinador).",
+              "Usa «Notas largas descendentes» desde Do7, por partes si cansa."
+            ],
+            "meta": "las tres octavas suenan afinadas."
           },
           {
             "tipo": "tecnica",
             "minutos": 15,
-            "actividad": "Doble picado «tu-ku»: primero en una nota, luego en escala; metrónomo de 4 en 4."
+            "actividad": "Doble picado «tu-ku»: alternar la punta y la parte de atrás de la lengua para tocar más rápido.",
+            "pasos": [
+              "Sin flauta: di «tu-ku-tu-ku» parejo con el metrónomo.",
+              "En una sola nota: «tu-ku» en semicorcheas.",
+              "Luego en la escala. Sube el metrónomo de 4 en 4."
+            ],
+            "meta": "el «ku» suena igual de claro que el «tu»."
           },
           {
             "tipo": "repertorio",
             "minutos": 23,
-            "actividad": "Tu pieza de la zona (Badinerie, Senbonzakura…)."
+            "actividad": "Tu pieza de la zona (Badinerie, Senbonzakura…): el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -836,23 +1430,45 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "escalas",
             "minutos": 15,
-            "actividad": "Taffanel & Gaubert, EJ 4, con todas las articulaciones."
+            "actividad": "Taffanel & Gaubert, Ejercicio diario 4, con todas las articulaciones.",
+            "pasos": [
+              "Toca la tonalidad de la semana del EJ 4.",
+              "Cambia la articulación en cada repetición (ligado, picado, dos y dos…)."
+            ],
+            "meta": "sale con todas las articulaciones."
           },
           {
             "tipo": "estudios",
             "minutos": 20,
-            "actividad": "Andersen, op. 41.",
+            "actividad": "Estudio: Andersen, op. 41. Los estudios entrenan la técnica que luego piden las piezas.",
+            "pasos": [
+              "Elige el estudio de la semana (el siguiente del libro; los de dominio público están en IMSLP).",
+              "Trabájalo por fragmentos con «Trozos», lento, y sube con la «Regla de 3».",
+              "Apunta en el cuaderno a qué tempo llegaste."
+            ],
+            "meta": "el fragmento de hoy sale limpio y tienes apuntado tu tempo.",
             "recurso": "IMSLP (dominio público)"
           },
           {
             "tipo": "lectura",
             "minutos": 10,
-            "actividad": "Lectura rápida de pasajes técnicos."
+            "actividad": "Lectura rápida de pasajes técnicos.",
+            "pasos": [
+              "Elige un pasaje rápido que no conozcas (de un estudio o una pieza).",
+              "Léelo a mitad de tempo sin pararte; luego sube."
+            ],
+            "meta": "lees el pasaje sin pararte a mitad de tempo."
           }
         ]
       },
@@ -863,12 +1479,23 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "oido",
             "minutos": 20,
-            "actividad": "Transcribe 8 compases rápidos de una grabación, con la velocidad reducida si hace falta.",
+            "actividad": "Transcribir 8 compases rápidos de una grabación.",
+            "pasos": [
+              "Elige el pasaje y escúchalo con la velocidad reducida (YouTube permite 0.5×).",
+              "Sácalo nota a nota y escríbelo en el editor de abajo."
+            ],
+            "meta": "tienes los 8 compases escritos.",
             "herramienta": {
               "tipo": "editor"
             }
@@ -876,7 +1503,13 @@
           {
             "tipo": "repertorio",
             "minutos": 20,
-            "actividad": "Tu pieza de la zona."
+            "actividad": "Tu pieza de la zona: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -887,22 +1520,44 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "tecnica",
             "minutos": 15,
-            "actividad": "Triple picado en tresillos de semicorchea."
+            "actividad": "Triple picado en tresillos de semicorchea.",
+            "pasos": [
+              "Sin flauta: di «tu-ku-tu, tu-ku-tu» (o «tu-tu-ku») parejo con el metrónomo.",
+              "Luego en una nota y después en la escala."
+            ],
+            "meta": "los tresillos salen parejos."
           },
           {
             "tipo": "estudios",
             "minutos": 15,
-            "actividad": "Andersen: el estudio de la semana, a tempo."
+            "actividad": "Andersen: el estudio de la semana, a tempo.",
+            "pasos": [
+              "Toca el estudio de la semana entero al tempo que alcanzaste.",
+              "Si un pasaje falla dos veces, sácalo aparte con «Trozos» y vuelve."
+            ],
+            "meta": "el estudio sale entero sin pararte."
           },
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "Tu pieza de la zona."
+            "actividad": "Tu pieza de la zona: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la parte que te toque con «Trozos» y súbela con la «Regla de 3».",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -913,17 +1568,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "repaso",
             "minutos": 10,
-            "actividad": "Repertorio vivo: toca completa una pieza que ya venciste, sin parar."
+            "actividad": "Repertorio vivo: mantener las piezas que ya venciste para no olvidarlas.",
+            "pasos": [
+              "Elige una pieza que ya venciste (un jefe o una pieza de una zona anterior).",
+              "Usa «Repertorio vivo»: tócala completa sin pararte."
+            ],
+            "meta": "la tocas de principio a fin sin pararte."
           },
           {
             "tipo": "grabacion",
             "minutos": 20,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "actividad": "Grabación semanal: te escuchas como te oiría otra persona.",
+            "pasos": [
+              "Graba con la grabadora de abajo la pieza o el estudio que trabajaste esta semana.",
+              "No la escuches hoy. Mañana escúchala con la lista de autoevaluación de docs/plan.md.",
+              "Apunta 2 cosas que mejorar la semana que viene."
+            ],
+            "meta": "la toma está guardada (y mañana apuntas tus 2 cosas).",
             "herramienta": {
               "tipo": "grabadora",
               "modo": "audio",
@@ -933,7 +1605,12 @@
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "La pieza nueva."
+            "actividad": "La pieza nueva que empiezas esta semana.",
+            "pasos": [
+              "Elige en /repertorio la siguiente pieza de tu zona.",
+              "Usa «Cantar antes de tocar» y luego «Trozos» con los primeros compases."
+            ],
+            "meta": "tocas los primeros 4–8 compases, aunque sea despacio."
           }
         ]
       }
@@ -945,12 +1622,24 @@
         {
           "tipo": "calentamiento",
           "minutos": 10,
-          "actividad": "Notas largas con el afinador a la vista."
+          "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+          "pasos": [
+            "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+            "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+            "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+          ],
+          "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
         },
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "actividad": "Revisión mensual: compruebas qué criterios de tu zona ya cumples.",
+          "pasos": [
+            "Mira en /niveles (o en el árbol) qué criterios de tu zona te faltan.",
+            "Prueba cada uno y grábalo con la grabadora de abajo.",
+            "Mañana escucha las tomas y marca solo los criterios que estén claros, sin dudas."
+          ],
+          "meta": "probaste todos los criterios que te faltaban y están grabados.",
           "herramienta": {
             "tipo": "grabadora",
             "modo": "audio",
@@ -960,7 +1649,12 @@
         {
           "tipo": "repaso",
           "minutos": 10,
-          "actividad": "Cuaderno: qué mejoró este mes, qué no y el foco de las próximas 4 semanas (como mucho 2 cosas)."
+          "actividad": "Cuaderno: el balance del mes y el foco de las próximas 4 semanas.",
+          "pasos": [
+            "Apunta qué mejoró este mes y qué no.",
+            "Elige el foco de las próximas 4 semanas: como mucho 2 cosas."
+          ],
+          "meta": "tienes el balance y tus 2 focos apuntados."
         }
       ]
     }
@@ -977,17 +1671,33 @@
           {
             "tipo": "calentamiento",
             "minutos": 12,
-            "actividad": "Notas largas: color y proyección."
+            "actividad": "Notas largas: color y proyección (que el sonido llegue lejos).",
+            "pasos": [
+              "Toca notas largas por todo el registro.",
+              "Imagina que el sonido tiene que llegar al fondo de una sala, sin forzar."
+            ],
+            "meta": "el sonido se proyecta en todo el registro sin tensión."
           },
           {
             "tipo": "escalas",
             "minutos": 15,
-            "actividad": "Escalas en terceras: una tonalidad nueva por semana."
+            "actividad": "Escalas en terceras: una tonalidad nueva por semana.",
+            "pasos": [
+              "En la tonalidad de la semana, toca Do-Mi, Re-Fa, Mi-Sol… (cada nota con su tercera).",
+              "Lento, y sube con la «Regla de 3»."
+            ],
+            "meta": "la tonalidad de la semana sale entera en terceras."
           },
           {
             "tipo": "repertorio",
             "minutos": 28,
-            "actividad": "Tu obra de concierto, sección por sección."
+            "actividad": "Tu obra de concierto: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la sección que te toque con «Trozos» y súbela con la «Regla de 3»; si es una obra larga, una sección por semana.",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -998,23 +1708,46 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "escalas",
             "minutos": 10,
-            "actividad": "Arpegios mayores y menores de la semana, 2 octavas."
+            "actividad": "Arpegios mayores y menores de la semana, 2 octavas.",
+            "pasos": [
+              "Arpegio = las notas 1, 3 y 5 de la escala, seguidas.",
+              "Toca los de la tonalidad de la semana, mayor y menor, lento y luego a tempo."
+            ],
+            "meta": "los dos arpegios salen limpios."
           },
           {
             "tipo": "estudios",
             "minutos": 20,
-            "actividad": "Andersen, op. 15 (24 grandes estudios).",
+            "actividad": "Estudio: Andersen, op. 15 (24 grandes estudios). Los estudios entrenan la técnica que luego piden las piezas.",
+            "pasos": [
+              "Elige el estudio de la semana (el siguiente del libro; los de dominio público están en IMSLP).",
+              "Trabájalo por fragmentos con «Trozos», lento, y sube con la «Regla de 3».",
+              "Apunta en el cuaderno a qué tempo llegaste."
+            ],
+            "meta": "el fragmento de hoy sale limpio y tienes apuntado tu tempo.",
             "recurso": "IMSLP (dominio público)"
           },
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "Tu obra de concierto."
+            "actividad": "Tu obra de concierto: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la sección que te toque con «Trozos» y súbela con la «Regla de 3»; si es una obra larga, una sección por semana.",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -1025,12 +1758,23 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "oido",
             "minutos": 15,
-            "actividad": "Tu arreglo: escribe 8 compases nuevos en MuseScore.",
+            "actividad": "Tu arreglo: escribir 8 compases nuevos en MuseScore.",
+            "pasos": [
+              "Abre tu arreglo en MuseScore.",
+              "Escribe los 8 compases siguientes y tócalos."
+            ],
+            "meta": "tienes 8 compases nuevos escritos y tocados.",
             "herramienta": {
               "tipo": "editor"
             }
@@ -1038,7 +1782,13 @@
           {
             "tipo": "repertorio",
             "minutos": 25,
-            "actividad": "Tu obra de concierto."
+            "actividad": "Tu obra de concierto: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la sección que te toque con «Trozos» y súbela con la «Regla de 3»; si es una obra larga, una sección por semana.",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -1049,22 +1799,44 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "tecnica",
             "minutos": 15,
-            "actividad": "Doble picado rápido: sube hacia 132 o más."
+            "actividad": "Doble picado rápido.",
+            "pasos": [
+              "Sube el metrónomo de 4 en 4 hacia 132 o más.",
+              "Si la lengua se tensa, baja 8 y vuelve a subir."
+            ],
+            "meta": "apuntaste tu tempo máximo limpio."
           },
           {
             "tipo": "respiracion",
             "minutos": 10,
-            "actividad": "Resistencia: la obra entera u 8 min seguidos, grabados."
+            "actividad": "Resistencia: tocar mucho tiempo seguido sin perder el sonido.",
+            "pasos": [
+              "Toca tu obra entera (u 8 minutos seguidos) y grábalo.",
+              "Escucha si el sonido se cansa al final."
+            ],
+            "meta": "llegas al final sin que el sonido se caiga."
           },
           {
             "tipo": "repertorio",
             "minutos": 20,
-            "actividad": "Tu obra de concierto."
+            "actividad": "Tu obra de concierto: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la sección que te toque con «Trozos» y súbela con la «Regla de 3»; si es una obra larga, una sección por semana.",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -1075,17 +1847,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "repaso",
             "minutos": 10,
-            "actividad": "Repertorio vivo: toca completa una pieza que ya venciste, sin parar."
+            "actividad": "Repertorio vivo: mantener las piezas que ya venciste para no olvidarlas.",
+            "pasos": [
+              "Elige una pieza que ya venciste (un jefe o una pieza de una zona anterior).",
+              "Usa «Repertorio vivo»: tócala completa sin pararte."
+            ],
+            "meta": "la tocas de principio a fin sin pararte."
           },
           {
             "tipo": "grabacion",
             "minutos": 25,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "actividad": "Grabación semanal: te escuchas como te oiría otra persona.",
+            "pasos": [
+              "Graba con la grabadora de abajo la pieza o el estudio que trabajaste esta semana.",
+              "No la escuches hoy. Mañana escúchala con la lista de autoevaluación de docs/plan.md.",
+              "Apunta 2 cosas que mejorar la semana que viene."
+            ],
+            "meta": "la toma está guardada (y mañana apuntas tus 2 cosas).",
             "herramienta": {
               "tipo": "grabadora",
               "modo": "audio",
@@ -1095,7 +1884,13 @@
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "Tu obra de concierto."
+            "actividad": "Tu obra de concierto: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la sección que te toque con «Trozos» y súbela con la «Regla de 3»; si es una obra larga, una sección por semana.",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       }
@@ -1107,12 +1902,24 @@
         {
           "tipo": "calentamiento",
           "minutos": 10,
-          "actividad": "Notas largas con el afinador a la vista."
+          "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+          "pasos": [
+            "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+            "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+            "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+          ],
+          "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
         },
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "actividad": "Revisión mensual: compruebas qué criterios de tu zona ya cumples.",
+          "pasos": [
+            "Mira en /niveles (o en el árbol) qué criterios de tu zona te faltan.",
+            "Prueba cada uno y grábalo con la grabadora de abajo.",
+            "Mañana escucha las tomas y marca solo los criterios que estén claros, sin dudas."
+          ],
+          "meta": "probaste todos los criterios que te faltaban y están grabados.",
           "herramienta": {
             "tipo": "grabadora",
             "modo": "audio",
@@ -1122,7 +1929,12 @@
         {
           "tipo": "repaso",
           "minutos": 10,
-          "actividad": "Cuaderno: qué mejoró este mes, qué no y el foco de las próximas 4 semanas (como mucho 2 cosas)."
+          "actividad": "Cuaderno: el balance del mes y el foco de las próximas 4 semanas.",
+          "pasos": [
+            "Apunta qué mejoró este mes y qué no.",
+            "Elige el foco de las próximas 4 semanas: como mucho 2 cosas."
+          ],
+          "meta": "tienes el balance y tus 2 focos apuntados."
         }
       ]
     }
@@ -1139,17 +1951,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 12,
-            "actividad": "Notas largas: color y proyección."
+            "actividad": "Notas largas: color y proyección.",
+            "pasos": [
+              "Toca notas largas por todo el registro.",
+              "Imagina que el sonido tiene que llegar al fondo de una sala, sin forzar."
+            ],
+            "meta": "el sonido se proyecta en todo el registro sin tensión."
           },
           {
             "tipo": "tecnica",
             "minutos": 15,
-            "actividad": "Respiración circular: primero con una pajita en un vaso de agua, luego en notas largas."
+            "actividad": "Respiración circular: tomar aire por la nariz mientras sigues soplando con el aire de las mejillas.",
+            "pasos": [
+              "Con una pajita en un vaso de agua: sopla burbujas, infla las mejillas y empuja con ellas mientras inhalas por la nariz.",
+              "Cuando las burbujas no se corten, pásalo a notas largas en la flauta.",
+              "Pocos minutos: cansa y puede marear."
+            ],
+            "meta": "las burbujas (o la nota) no se cortan al inhalar."
           },
           {
             "tipo": "repertorio",
             "minutos": 28,
-            "actividad": "Tu jefe final, sección por sección."
+            "actividad": "Tu jefe final: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la sección que te toque con «Trozos» y súbela con la «Regla de 3». Estos jefes llevan años: sin prisa y sin forzar.",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -1160,23 +1989,46 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "escalas",
             "minutos": 15,
-            "actividad": "Taffanel & Gaubert a velocidad de concierto."
+            "actividad": "Taffanel & Gaubert a velocidad de concierto.",
+            "pasos": [
+              "Toca los ejercicios de la semana a tu tempo máximo limpio.",
+              "Sube con la «Regla de 3»."
+            ],
+            "meta": "apuntaste tu tempo."
           },
           {
             "tipo": "estudios",
             "minutos": 20,
-            "actividad": "Andersen, op. 60.",
+            "actividad": "Estudio: Andersen, op. 60. Los estudios entrenan la técnica que luego piden las piezas.",
+            "pasos": [
+              "Elige el estudio de la semana (el siguiente del libro; los de dominio público están en IMSLP).",
+              "Trabájalo por fragmentos con «Trozos», lento, y sube con la «Regla de 3».",
+              "Apunta en el cuaderno a qué tempo llegaste."
+            ],
+            "meta": "el fragmento de hoy sale limpio y tienes apuntado tu tempo.",
             "recurso": "IMSLP (dominio público)"
           },
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "Tu jefe final."
+            "actividad": "Tu jefe final: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la sección que te toque con «Trozos» y súbela con la «Regla de 3». Estos jefes llevan años: sin prisa y sin forzar.",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -1187,17 +2039,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "oido",
             "minutos": 15,
-            "actividad": "Compara 3 grabaciones de tu jefe y anota las diferencias de fraseo y tempo."
+            "actividad": "Comparar 3 grabaciones de tu jefe.",
+            "pasos": [
+              "Escucha 3 versiones distintas de tu jefe final.",
+              "Apunta en qué se diferencian el fraseo y el tempo, y qué quieres tomar de cada una."
+            ],
+            "meta": "tienes las diferencias apuntadas."
           },
           {
             "tipo": "repertorio",
             "minutos": 25,
-            "actividad": "Tu jefe final."
+            "actividad": "Tu jefe final: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la sección que te toque con «Trozos» y súbela con la «Regla de 3». Estos jefes llevan años: sin prisa y sin forzar.",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -1208,17 +2077,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "tecnica",
             "minutos": 20,
-            "actividad": "Los pasajes más difíciles de tu jefe: lento → a tempo, con metrónomo."
+            "actividad": "Los pasajes más difíciles de tu jefe.",
+            "pasos": [
+              "Toma cada pasaje difícil con «Trozos», lento.",
+              "Súbelo a tempo con la «Regla de 3»."
+            ],
+            "meta": "apuntaste a qué tempo sale cada pasaje."
           },
           {
             "tipo": "repertorio",
             "minutos": 25,
-            "actividad": "Tu jefe final."
+            "actividad": "Tu jefe final: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la sección que te toque con «Trozos» y súbela con la «Regla de 3». Estos jefes llevan años: sin prisa y sin forzar.",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       },
@@ -1229,17 +2115,34 @@
           {
             "tipo": "calentamiento",
             "minutos": 10,
-            "actividad": "Notas largas con el afinador a la vista."
+            "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+            "pasos": [
+              "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+              "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+              "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+            ],
+            "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
           },
           {
             "tipo": "repaso",
             "minutos": 10,
-            "actividad": "Repertorio vivo: toca completa una pieza que ya venciste, sin parar."
+            "actividad": "Repertorio vivo: mantener las piezas que ya venciste para no olvidarlas.",
+            "pasos": [
+              "Elige una pieza que ya venciste (un jefe o una pieza de una zona anterior).",
+              "Usa «Repertorio vivo»: tócala completa sin pararte."
+            ],
+            "meta": "la tocas de principio a fin sin pararte."
           },
           {
             "tipo": "grabacion",
             "minutos": 25,
-            "actividad": "Graba la pieza o el estudio de la semana. Escúchalo mañana con la lista de autoevaluación (docs/plan.md).",
+            "actividad": "Grabación semanal: te escuchas como te oiría otra persona.",
+            "pasos": [
+              "Graba con la grabadora de abajo la pieza o el estudio que trabajaste esta semana.",
+              "No la escuches hoy. Mañana escúchala con la lista de autoevaluación de docs/plan.md.",
+              "Apunta 2 cosas que mejorar la semana que viene."
+            ],
+            "meta": "la toma está guardada (y mañana apuntas tus 2 cosas).",
             "herramienta": {
               "tipo": "grabadora",
               "modo": "audio",
@@ -1249,7 +2152,13 @@
           {
             "tipo": "repertorio",
             "minutos": 15,
-            "actividad": "Tu jefe final."
+            "actividad": "Tu jefe final: el repertorio de tu zona, la parte más larga y la que más motiva.",
+            "pasos": [
+              "Mira en /niveles (o en /repertorio) qué pieza de tu zona estás aprendiendo.",
+              "Trabaja la sección que te toque con «Trozos» y súbela con la «Regla de 3». Estos jefes llevan años: sin prisa y sin forzar.",
+              "Termina tocando seguido todo lo que ya tienes."
+            ],
+            "meta": "apuntaste en el cuaderno qué compases tienes y a qué tempo."
           }
         ]
       }
@@ -1261,12 +2170,24 @@
         {
           "tipo": "calentamiento",
           "minutos": 10,
-          "actividad": "Notas largas con el afinador a la vista."
+          "actividad": "Notas largas para calentar el sonido antes de todo lo demás.",
+          "pasos": [
+            "Abre el afinador (/herramientas/afinador) y déjalo a la vista.",
+            "Usa «Notas largas descendentes» por el registro que estés trabajando en tu zona, 4–6 segundos por nota.",
+            "Si una nota se va de afinación, corrígela con «Afinar con el aire»."
+          ],
+          "meta": "todas las notas suenan con el mismo color y cerca del centro del afinador."
         },
         {
           "tipo": "revision",
           "minutos": 30,
-          "actividad": "Prueba los criterios de tu zona que te falten (los ves en /niveles y en el árbol): graba cada uno. Mañana escúchalos y marca solo los que estén claros.",
+          "actividad": "Revisión mensual: compruebas qué criterios de tu zona ya cumples.",
+          "pasos": [
+            "Mira en /niveles (o en el árbol) qué criterios de tu zona te faltan.",
+            "Prueba cada uno y grábalo con la grabadora de abajo.",
+            "Mañana escucha las tomas y marca solo los criterios que estén claros, sin dudas."
+          ],
+          "meta": "probaste todos los criterios que te faltaban y están grabados.",
           "herramienta": {
             "tipo": "grabadora",
             "modo": "audio",
@@ -1276,7 +2197,12 @@
         {
           "tipo": "repaso",
           "minutos": 10,
-          "actividad": "Cuaderno: qué mejoró este mes, qué no y el foco de las próximas 4 semanas (como mucho 2 cosas)."
+          "actividad": "Cuaderno: el balance del mes y el foco de las próximas 4 semanas.",
+          "pasos": [
+            "Apunta qué mejoró este mes y qué no.",
+            "Elige el foco de las próximas 4 semanas: como mucho 2 cosas."
+          ],
+          "meta": "tienes el balance y tus 2 focos apuntados."
         }
       ]
     }

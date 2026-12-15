@@ -123,20 +123,21 @@ for (const d of dias) {
   }
 }
 
-// 5b. Instrucciones claras (decidido el 14 dic 2026): cada bloque de los 90 días y de la
-//     semana 0 dice qué hacer paso a paso y cuándo está hecho, y los métodos que nombra entre
+// 5b. Instrucciones claras (decidido el 14 dic 2026): cada bloque de los 90 días, de la
+//     semana 0 y de la rutina (semanas) dice qué hacer paso a paso y cuándo está hecho, y los métodos que nombra entre
 //     «» están en el glosario (la web los explica). Reglas en docs/plan.md («Cómo se escribe un bloque»).
 const nombresMetodos = new Set(METODOS.map((m) => m.nombre));
 const citasPosibles = new Set([...nombresMetodos, ...leer("logros").map((l) => l.nombre)]);
 for (const [donde, b] of [
   ...dias.flatMap((d) => d.bloques.map((b, i) => [`${d.id}, bloque ${i + 1}`, b])),
   ...leer("arranque").flatMap((a) => a.bloques.map((b, i) => [`${a.id}, bloque ${i + 1}`, b])),
+  ...semanas.flatMap((z) => [...z.sesiones, z.revision].flatMap((x, si) => x.bloques.map((b, i) => [`${z.id}, sesión ${si + 1}, bloque ${i + 1}`, b]))),
 ]) {
   check((b.pasos?.length ?? 0) >= 2, `${donde}: le faltan los pasos (al menos 2).`);
   check(!!b.meta, `${donde}: le falta la meta («Listo cuando…»).`);
   check(!/^listo cuando/i.test(b.meta ?? ""), `${donde}: la meta no empieza por «Listo cuando» (la web ya lo pone).`);
   for (const t of [b.actividad, ...(b.pasos ?? [])]) {
-    check(!/\b[A-ZÁÉÍÓÚÑ]{4,}\b/.test(t.replace(/\b(ABC|MIDI|PDF|YIN)\b/g, "")), `${donde}: evita MAYÚSCULAS como etiqueta; nombra el método entre «».`);
+    check(!/\b[A-ZÁÉÍÓÚÑ]{4,}\b/.test(t.replace(/\b(ABC|MIDI|PDF|YIN|IMSLP)\b/g, "")), `${donde}: evita MAYÚSCULAS como etiqueta; nombra el método entre «».`);
     for (const [, cita] of t.matchAll(/«([^»]+)»/g)) {
       // Solo se comprueban las citas con mayúscula inicial que parecen un método; «tu» o «sss» son sonidos.
       if (/^[A-ZÁÉÍÓÚÑ]/.test(cita) && !citasPosibles.has(cita) && METODOS.some((m) => cita.startsWith(m.nombre.split(" ")[0])))
