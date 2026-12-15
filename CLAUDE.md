@@ -73,12 +73,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ### Horario (decidido)
 - Práctica **5 días por semana**, de **8:00 a 10:00 pm**, sesiones de **45 a 60 min**.
-- **Descanso: días 4 y 7 de cada semana del plan** (desde el 10 dic 2026 el plan va por días, no por fechas: ver fase 7). Con su día 1 en viernes, descansa **lunes y jueves**.
-- **Inicio: viernes 11 de diciembre de 2026 = Día 1** (decidido el 10 dic 2026; reinició su progreso porque no había empezado). La flauta llega el **martes 15 dic = día 5**. El día 90 es el **miércoles 10 de marzo de 2027**. La **semana 0** (`arranque.json`, `/arranque`) es opcional y sin fecha.
+- **Descanso: días 4 y 7 de cada semana del plan** (desde el 10 dic 2026 el plan va por días, no por fechas: ver fase 7). Con su día 1 en lunes, descansa **jueves y domingo**.
+- **Inicio: lunes 14 de diciembre de 2026 = Día 1** (decidido el 14 dic 2026: no llegó a empezar el 11 dic y usa «Retomar donde lo dejé»). La flauta **llegó el lunes 14 dic** (un día antes de lo previsto; ese día hizo la revisión); el plan la usa desde el **día 5 = viernes 18 dic**. Jefe 0 el sábado 9 ene, jefe 1 el sábado 13 feb y el día 90 el **sábado 13 de marzo de 2027**. El día 12 (técnico) cae el 25 dic: la revisión se adelanta según el plazo de devolución. La **semana 0** (`arranque.json`, `/arranque`) es opcional y sin fecha.
 - Zona horaria: America/Mexico_City.
 
 ### Flauta (decidido)
-- **Jean Paul FL-430** (~$7,000 MXN), con garantía y devolución. **Llega el martes 15 dic 2026 (día 5 de su plan).**
+- **Jean Paul FL-430** (~$7,000 MXN), con garantía y devolución. **Llegó el lunes 14 dic 2026 (día 1 de su plan); se toca desde el día 5.**
 - Datos verificados: plateada, agujeros abiertos con tapones (se toca con los tapones puestos), llave de sol desfasada y mecanismo de Mi dividido. Reseñas: buena relación precio-calidad pero con variación entre unidades (algún caso de zapatillas que no sellan y mecanismo algo lento).
 - Plan: que un técnico (o la tienda) la revise al recibirla (sellado, ajuste, afinación), dentro del plazo de devolución. Piensa **cambiarla en unos años** (señal típica: entre el año 2 y 3, según su progreso).
 - Se evaluaron Yamaha YFL-222HD y Jupiter JFL700R (~$15,000 MXN cada una); descartadas por precio por ahora.
@@ -128,11 +128,11 @@ Calentamiento (aire/sonido) → escalas y técnica → estudios → repertorio m
 
 ## 5. Fases de los primeros 90 días
 
-El plan va por días (fase 7): las fechas salen de su día 1 (11 dic 2026). Detalle y porqués en `docs/diseno-fase-7.md`.
+El plan va por días (fase 7): las fechas salen de su día 1 (14 dic 2026). Detalle y porqués en `docs/diseno-fase-7.md`.
 
 - **Semana 0 (opcional, sin fecha):** arranque (herramientas, respiración, conocer la web); no cuenta para los 90 días.
 - **Días 1 a 4, sin flauta:** test inicial de lectura de notas (con foco en agudas), pentagrama, ritmo y escala mayor.
-- **Día 5: llega la flauta** (martes 15 dic). Revisión al recibirla y **solo la cabeza**, en bloques de 2 min.
+- **Día 5: llega la flauta** (en su caso llegó el día 1; el día 5 es el viernes 18 dic). Revisión al recibirla y **solo la cabeza**, en bloques de 2 min.
 - **Semanas 1 a 4, con un bloque de flauta corto que crece (10–12 → 15–20 min):** cabeza sola, armado y postura; desde la fase 8, más notas en los mismos minutos (calendario en `src/lib/notas.ts`): Si (día 8), La (9), Sol (10), Do5 (12), Re5 (15), Fa (16), Mi (17), Re4 (22), Fa# (23), con picado «tu» desde la primera nota y **una pieza corta por semana** (`melodias.json`, `docs/piezas-cortas.md`); técnico en la semana 2 (día 12); primer video de postura (día 13); audio de referencia (día 20). El resto de la sesión sigue igual que en el plan sin flauta: lectura desde cero con metrónomo, teoría (escalas mayores, armaduras, intervalos, ritmo), respiración, oído y transcripción con la guitarra, escuchar flautistas (Galway, Pahud, Rampal). Jefe 0 (día 27): de oído y en guitarra.
 - **Semana 5 (días 29–34):** consolidación de Re4–Re5, Do#5 (29) y Sib4 (30), segundo video de postura, escala de Re mayor grave y, el día 34, transportar Wellerman a Mi menor en MuseScore.
 - **Semanas 6 a 13** (reescritas en el paso 8c): segunda octava (Mi5 hacia el día 38, Fa#5 y Sol5 en la semana 7, La5 en la 8, Fa5 en la 10), registro grave, escalas, picado y primeras piezas de su lista (p. ej. Always With Me, Bella Ciao, Wellerman). **Tres jefes en los 90 días**, todos con grabación: jefe 0 (día 27), jefe 1 Wellerman (día 62) y jefe 2 Always With Me (día 90). Con la flauta desde el día 5 llega a Wellerman con 57 días de flauta (antes eran 33). Fase 8: los jefes 1 y 2 se tocan **transportados** (Wellerman en Mi menor, Re4–Mi5; Always With Me en Do mayor, compases 1–33, Sol4–La5, sin trinos) y la versión original queda como **revancha** opcional (`docs/diseno-fase-8.md` §2).
@@ -151,7 +151,7 @@ El plan va por días (fase 7): las fechas salen de su día 1 (11 dic 2026). Deta
 
 Detalle técnico de lo que falta: `docs/hoja-de-ruta.md`. Datos que solo sabe el usuario:
 
-- Confirmar que la flauta llegó el 15 dic (y anotarlo en `/perfil`).
+- Anotar en `/perfil` que la flauta llegó el 14 dic y pulsar «Retomar donde lo dejé» en el panel (día 1 = 14 dic).
 - Buscar un técnico (o confirmar con la tienda) para revisar la flauta dentro del plazo de devolución.
 - Cuando tenga el libro de Trevor Wye: contrastar las digitaciones (`src/data/digitaciones.json`, `/herramientas/digitaciones`) con su tabla y decirme su orden de notas.
 - Horario después del día 90 y si quiere tocar con otros: aún no lo sabe (las semanas tipo se ajustan si cambia).
