@@ -5,6 +5,7 @@ import { readFileSync } from "node:fs";
 import { DIAS_DEL_PLAN, esDiaDeDescanso } from "../src/lib/plan.ts";
 import { midiDeNota, notasDeAbc, notasHastaDia, notasQueFaltan } from "../src/lib/notas.ts";
 import { METODOS } from "../src/lib/metodos.ts";
+import { LOGROS_AUTOMATICOS } from "../src/lib/logros-automaticos.ts";
 
 const leer = (n) => JSON.parse(readFileSync(new URL(`../src/data/${n}.json`, import.meta.url), "utf8"));
 const canciones = leer("canciones");
@@ -144,6 +145,17 @@ for (const [donde, b] of [
         check(false, `${donde}: «${cita}» parece un método, pero no está en src/lib/metodos.ts.`);
     }
   }
+}
+
+// 5c. Talentos automáticos: existen y su cadena en el código es la del árbol (cada uno requiere
+//     el anterior), porque `logrosAutomaticosCumplidos` la da por hecha.
+{
+  const logros = new Map(leer("logros").map((l) => [l.id, l]));
+  LOGROS_AUTOMATICOS.forEach((id, i) => {
+    const l = logros.get(id);
+    check(!!l, `logros-automaticos.ts: «${id}» no existe en logros.json.`);
+    if (l) check(JSON.stringify(l.requiere) === JSON.stringify(i === 0 ? [] : [LOGROS_AUTOMATICOS[i - 1]]), `${id}: sus requisitos no coinciden con la cadena de logros-automaticos.ts.`);
+  });
 }
 
 // 6. Tus partituras: que se puedan leer (tonalidad conocida y con notas).

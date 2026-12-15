@@ -23,6 +23,9 @@ export type DiaCompletado = Database["public"]["Tables"]["dias_completados"]["Ro
  */
 export type RegistroDia = Pick<DiaCompletado, "completado_en" | "minutos" | "notas">;
 
+/** Lo que devuelve la acción `marcarDia`: el registro y los talentos automáticos que acabas de ganar (sus nombres). */
+export type RegistroGuardado = RegistroDia & { logrosNuevos: string[] };
+
 /** Fila de `victorias_jefe`. */
 export type VictoriaJefe = Database["public"]["Tables"]["victorias_jefe"]["Row"];
 

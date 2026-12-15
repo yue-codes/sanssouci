@@ -19,9 +19,11 @@ import { z } from "astro/zod";
 import { idDeDia } from "@/lib/calendario";
 import { diaDelPlan, hoyIso, inicioParaQueHoySea, parsearFecha } from "@/lib/fechas";
 import { sesionAtrasada } from "@/lib/progreso";
+import { semanaDelDia } from "@/lib/plan";
+import { cambiosDeLogrosAutomaticos, esLogroAutomatico, logrosAutomaticosCumplidos } from "@/lib/logros-automaticos";
 import { SITIO } from "@/config/sitio";
 import { ESTADOS_CANCION, type EstadoCancion } from "@/lib/estado-cancion";
-import type { RegistroDia, Victoria } from "@/lib/progreso-usuario";
+import type { RegistroGuardado, Victoria } from "@/lib/progreso-usuario";
 import type { ClienteSupabase } from "@/lib/supabase";
 
 /**
@@ -83,12 +85,46 @@ async function nombresDeLogros(ids: string[]): Promise<string> {
   return entradas.map((e, i) => `«${e?.data.nombre ?? ids[i]}»`).join(", ");
 }
 
+/**
+ * Pone al día los talentos que se consiguen solos («Primera semana», «Constancia» y «Los 90
+ * días») con los días completados: da los que cumples y quita los que ya no (si deshiciste un
+ * día). Se llama después de marcar o desmarcar un día. Ver `@/lib/logros-automaticos`.
+ *
+ * @param supabase Cliente de la petición.
+ * @returns Los nombres de los talentos que acabas de ganar, para celebrarlo.
+ */
+async function sincronizarLogrosAutomaticos(supabase: ClienteSupabase): Promise<string[]> {
+  const [dias, hechos, obtenidos] = await Promise.all([
+    getCollection("dias"),
+    supabase.from("dias_completados").select("dia_id"),
+    logrosObtenidos(supabase),
+  ]);
+  if (hechos.error) errorDeGuardado(hechos.error.message);
+  const practica = dias.filter((d) => d.data.tipo !== "descanso");
+  const numeroDe = new Map(dias.map((d) => [d.id, d.data.numero]));
+  const completados = new Set(hechos.data.flatMap((h) => numeroDe.get(h.dia_id) ?? []));
+
+  const cumplidos = logrosAutomaticosCumplidos(practica.map((d) => d.data.numero), completados, semanaDelDia);
+  const { ganar, perder } = cambiosDeLogrosAutomaticos(cumplidos, obtenidos);
+  if (ganar.length > 0) {
+    const { error } = await supabase.from("logros_obtenidos").upsert(ganar.map((logro_id) => ({ logro_id })), { onConflict: "user_id,logro_id", ignoreDuplicates: true });
+    if (error) errorDeGuardado(error.message);
+  }
+  if (perder.length > 0) {
+    const { error } = await supabase.from("logros_obtenidos").delete().in("logro_id", perder);
+    if (error) errorDeGuardado(error.message);
+  }
+  const entradas = await Promise.all(ganar.map((id) => getEntry("logros", id)));
+  return entradas.map((e, i) => e?.data.nombre ?? ganar[i]);
+}
+
 export const server = {
   /**
    * Marca un día del plan como hecho (o actualiza sus minutos y notas si ya lo estaba).
    * Es un *upsert*: la clave `(user_id, dia_id)` de la tabla hace que repetirlo no duplique.
+   * Después pone al día los talentos automáticos (`sincronizarLogrosAutomaticos`).
    *
-   * @returns El registro guardado.
+   * @returns El registro guardado y los talentos que acabas de ganar.
    */
   marcarDia: defineAction({
     input: z.object({
@@ -97,7 +133,7 @@ export const server = {
       // Una nota vacía se guarda como `null`, no como "".
       notas: z.string().trim().max(2000).optional().transform((t) => t || undefined),
     }),
-    handler: async ({ dia, minutos, notas }, context): Promise<RegistroDia> => {
+    handler: async ({ dia, minutos, notas }, context): Promise<RegistroGuardado> => {
       const supabase = exigirSesion(context);
       const diaId = await diaDePractica(dia);
       const { data, error } = await supabase
@@ -106,12 +142,13 @@ export const server = {
         .select("completado_en, minutos, notas")
         .single();
       if (error) errorDeGuardado(error.message);
-      return data;
+      return { ...data, logrosNuevos: await sincronizarLogrosAutomaticos(supabase) };
     },
   }),
 
   /**
    * Quita la marca de un día (por si fue un error). Si no estaba marcado, no pasa nada.
+   * Los talentos automáticos que ya no cumplas se quitan también.
    *
    * @returns `null`: el día ya no tiene registro.
    */
@@ -121,6 +158,8 @@ export const server = {
       const supabase = exigirSesion(context);
       const { error } = await supabase.from("dias_completados").delete().eq("dia_id", idDeDia(dia));
       if (error) errorDeGuardado(error.message);
+      // Si ese día sostenía un talento automático, se va con él.
+      await sincronizarLogrosAutomaticos(supabase);
       return null;
     },
   }),
@@ -193,6 +232,7 @@ export const server = {
       const supabase = exigirSesion(context);
       const entrada = await getEntry("logros", logro);
       if (!entrada) throw new ActionError({ code: "NOT_FOUND", message: "Ese talento no existe." });
+      if (esLogroAutomatico(logro)) throw new ActionError({ code: "BAD_REQUEST", message: "Este talento se consigue solo al completar tus sesiones." });
 
       const obtenidos = await logrosObtenidos(supabase);
       const faltan = entrada.data.requiere.filter((r) => !obtenidos.has(r.id));
@@ -218,6 +258,7 @@ export const server = {
     input: z.object({ logro: idLogro }),
     handler: async ({ logro }, context): Promise<null> => {
       const supabase = exigirSesion(context);
+      if (esLogroAutomatico(logro)) throw new ActionError({ code: "BAD_REQUEST", message: "Este talento depende de tus días: se quita solo si deshaces las sesiones que lo sostienen." });
       const obtenidos = await logrosObtenidos(supabase);
       const todos = await getCollection("logros");
       const dependen = todos.filter((l) => obtenidos.has(l.id) && l.data.requiere.some((r) => r.id === logro));

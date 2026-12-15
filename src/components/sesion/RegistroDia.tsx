@@ -1,6 +1,6 @@
 import { useSignal } from "@preact/signals";
 import { actions } from "astro:actions";
-import { Check, LogIn, Save, Undo2 } from "lucide-preact";
+import { Check, LogIn, Save, Trophy, Undo2 } from "lucide-preact";
 import { SITIO } from "@/config/sitio";
 import { fechaLarga, hoyIso } from "@/lib/fechas";
 import type { RegistroDia as Registro } from "@/lib/progreso-usuario";
@@ -28,7 +28,8 @@ const cuando = (instante: string) => fechaLarga(hoyIso(SITIO.zonaHoraria, new Da
  *
  * - **Sin sesión:** un enlace a `/entrar` que vuelve a este día.
  * - **Sin guardar:** notas opcionales y «Guardar en mi progreso».
- * - **Guardado:** la fecha, los minutos, las notas y «Deshacer».
+ * - **Guardado:** la fecha, los minutos, las notas y «Deshacer». Si al guardar ganaste un
+ *   talento automático («Primera semana», «Constancia», «Los 90 días»), lo anuncia.
  *
  * No es isla por sí sola: la pinta `MisionDelDia`, que guarda el registro (así la
  * misión entera sabe si el día está hecho). Mientras espera al servidor, los botones
@@ -38,15 +39,18 @@ export default function RegistroDia({ numero, sesion, registro, alCambiar, minut
   const notas = useSignal("");
   const ocupado = useSignal(false);
   const error = useSignal<string | undefined>(undefined);
+  /** Talentos automáticos ganados al guardar (se borran al deshacer). */
+  const logrosNuevos = useSignal<string[]>([]);
 
   /** Ejecuta una acción con su estado de «ocupado» y su error. */
-  async function ejecutar(llamada: () => Promise<{ data?: Registro | null; error?: { message: string } }>) {
+  async function ejecutar(llamada: () => Promise<{ data?: (Registro & { logrosNuevos?: string[] }) | null; error?: { message: string } }>) {
     ocupado.value = true;
     error.value = undefined;
     const r = await llamada();
     ocupado.value = false;
-    if (r.error) error.value = r.error.message;
-    else alCambiar(r.data ?? null);
+    if (r.error) return void (error.value = r.error.message);
+    logrosNuevos.value = r.data?.logrosNuevos ?? [];
+    alCambiar(r.data ?? null);
   }
 
   const guardar = () => ejecutar(() => actions.marcarDia({ dia: numero, minutos: minutos || undefined, notas: notas.value }));
@@ -73,6 +77,14 @@ export default function RegistroDia({ numero, sesion, registro, alCambiar, minut
             {registro.minutos && <span class="text-tenue">· {registro.minutos} min</span>}
           </p>
           {registro.notas && <p class="max-w-sm text-sm whitespace-pre-line text-tenue italic">«{registro.notas}»</p>}
+          {logrosNuevos.value.length > 0 && (
+            <p role="status">
+              <a href="/arbol" class="inline-flex items-center gap-2 rounded-[3px] border border-resalte/50 bg-resalte/10 px-3 py-2 text-sm font-semibold text-resalte hover:bg-resalte/20">
+                <Trophy size={16} aria-hidden="true" />
+                {logrosNuevos.value.length === 1 ? "Talento conseguido" : "Talentos conseguidos"}: {logrosNuevos.value.map((n) => `«${n}»`).join(", ")}
+              </a>
+            </p>
+          )}
           <button type="button" onClick={deshacer} disabled={ocupado.value} class="boton-borde px-3 py-2 disabled:opacity-60">
             <Undo2 size={14} aria-hidden="true" /> {ocupado.value ? "Deshaciendo…" : "Deshacer"}
           </button>

@@ -1,4 +1,5 @@
-import { ChevronDown, KeyRound, LogIn, Sparkles, Target, Undo2, Lock } from "lucide-preact";
+import { CalendarCheck, ChevronDown, KeyRound, LogIn, Sparkles, Target, Undo2, Lock } from "lucide-preact";
+import { esLogroAutomatico } from "@/lib/logros-automaticos";
 import type { NodoTalento } from "@/lib/arbol";
 import type { EstadoLogro } from "@/lib/progreso";
 import { NOMBRE_CATEGORIA } from "../categorias";
@@ -156,10 +157,19 @@ function Mision({ criterio }: { criterio: string }) {
 
 /**
  * Botón para conseguir o quitar el talento, aviso de que sigue bloqueado o,
- * sin sesión, enlace para entrar y volver a este talento.
+ * sin sesión, enlace para entrar y volver a este talento. Los talentos automáticos
+ * (`@/lib/logros-automaticos`) no tienen botón: los dan y los quitan tus días guardados.
  */
 function Accion(props: { id: string; estado: EstadoLogro; sesion: boolean; ocupado: boolean; onClick: () => void }) {
   const { id, estado, sesion, ocupado, onClick } = props;
+  if (esLogroAutomatico(id)) {
+    return (
+      <p class="flex items-center justify-center gap-2 rounded-[3px] border border-borde py-2.5 text-center text-sm text-tenue">
+        <CalendarCheck size={14} class="shrink-0" aria-hidden="true" />
+        {estado === "conseguido" ? "Conseguido con tus sesiones guardadas." : "Se consigue solo al guardar tus sesiones."}
+      </p>
+    );
+  }
   if (!sesion && estado !== "bloqueado") {
     return (
       <a href={`/entrar?siguiente=${encodeURIComponent(`/arbol#${id}`)}`} class="boton w-full justify-center">

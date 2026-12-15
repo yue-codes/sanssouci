@@ -14,6 +14,8 @@ import { CALENDARIO_NOTAS, diaEnQueCabe, midiDeNota, nombreDeNota, notasDeAbc, n
 import { SEMITONOS_INTERVALO, abcDeNegras, azar, intervaloAleatorio, letraAbc, melodiaPrimeraVista, notaAbcExplicita, notasNaturales, serieDeNotas } from "../src/lib/ejercicios.ts";
 import { LLAVES, describirDigitacion, digitacionDe } from "../src/lib/digitaciones.ts";
 import { PLANTILLA_ABC, TECLAS_FIGURAS, TECLAS_NOTAS, archivoDeBorrador, insertarEn, tituloDeBorrador } from "../src/lib/borradores.ts";
+import { LOGROS_AUTOMATICOS, SESIONES_NOVENTA_DIAS, cambiosDeLogrosAutomaticos, logrosAutomaticosCumplidos } from "../src/lib/logros-automaticos.ts";
+import { DIAS_DEL_PLAN, esDiaDeDescanso, semanaDelDia } from "../src/lib/plan.ts";
 import { cuandoSeGrabo, extensionDeTipo, formatoDeGrabacion, nombreDeArchivo, tamanoLegible, tomaDelDia, tomasSinEscuchar } from "../src/lib/tomas.ts";
 import { SIN_NOTA_LARGA, detectarAltura, frecuenciaDeNota, juicioDeCents, notaDeFrecuencia, segundosSostenidos, seguirNotaLarga } from "../src/lib/afinacion.ts";
 
@@ -355,3 +357,39 @@ test("la segunda octava repite los dedos de la primera, salvo Re5 y Mib5", () =>
   assert.equal(describirDigitacion([]), "todo abierto");
 });
 
+
+// Talentos automáticos (14 dic 2026): se calculan con los días completados.
+const PRACTICA = Array.from({ length: DIAS_DEL_PLAN }, (_, i) => i + 1).filter((n) => !esDiaDeDescanso(n));
+const cumplidos = (dias) => logrosAutomaticosCumplidos(PRACTICA, new Set(dias), semanaDelDia);
+/** Los días de práctica de una semana del plan. */
+const semana = (s) => PRACTICA.filter((n) => semanaDelDia(n) === s);
+const [PRIMERA, CONSTANCIA, NOVENTA] = LOGROS_AUTOMATICOS;
+
+test("«Primera semana» pide las 5 sesiones de una misma semana", () => {
+  assert.equal(PRACTICA.length, 65);
+  assert.deepEqual(cumplidos([]), []);
+  assert.deepEqual(cumplidos(semana(1).slice(0, 4)), [], "4 de 5 no basta");
+  assert.deepEqual(cumplidos(semana(3)), [PRIMERA], "cualquier semana completa sirve");
+  // Cinco sesiones repartidas entre dos semanas no son una semana completa.
+  assert.deepEqual(cumplidos([...semana(1).slice(0, 3), ...semana(2).slice(0, 2)]), []);
+});
+
+test("«Constancia» pide 4 semanas seguidas con 4 de 5, y «Primera semana» antes", () => {
+  const cuatroDeCinco = (s) => semana(s).slice(1);
+  assert.deepEqual(cumplidos([1, 2, 3, 4].flatMap(cuatroDeCinco)), [], "sin una semana completa no hay Constancia");
+  assert.deepEqual(cumplidos([...semana(1), ...[2, 3, 4].flatMap(cuatroDeCinco)]), [PRIMERA, CONSTANCIA]);
+  // Un hueco (semana 3 con 3 de 5) corta la racha.
+  const conHueco = [...semana(1), ...cuatroDeCinco(2), ...semana(3).slice(2), ...cuatroDeCinco(4), ...cuatroDeCinco(5)];
+  assert.deepEqual(cumplidos(conHueco), [PRIMERA]);
+});
+
+test("«Los 90 días» pide 58 sesiones y Constancia", () => {
+  assert.deepEqual(cumplidos(PRACTICA), [PRIMERA, CONSTANCIA, NOVENTA]);
+  assert.deepEqual(cumplidos(PRACTICA.slice(0, SESIONES_NOVENTA_DIAS)), [PRIMERA, CONSTANCIA, NOVENTA]);
+  assert.deepEqual(cumplidos(PRACTICA.slice(0, SESIONES_NOVENTA_DIAS - 1)), [PRIMERA, CONSTANCIA]);
+});
+
+test("al deshacer un día, los talentos automáticos que ya no se cumplen se pierden", () => {
+  assert.deepEqual(cambiosDeLogrosAutomaticos([PRIMERA], new Set(["logro-manual-de-ejemplo"])), { ganar: [PRIMERA], perder: [] });
+  assert.deepEqual(cambiosDeLogrosAutomaticos([], new Set([PRIMERA, "logro-manual-de-ejemplo"])), { ganar: [], perder: [PRIMERA] }, "los manuales no se tocan");
+});
