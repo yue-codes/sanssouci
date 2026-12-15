@@ -14,7 +14,7 @@ Sin fechas: tu día 1 es el día que empiezas (en la web, «Empezar» en el pane
 
 - [ ] **respiracion** (8 min): Respiración diafragmática acostado: un libro sobre el abdomen; inhala 4 tiempos y exhala 6, sin subir los hombros.
 - [ ] **lectura** (15 min): TEST INICIAL: identifica 30 notas en clave de sol de Do4 a Do7 (incluye líneas adicionales) con la herramienta de lectura. Apunta aciertos, tiempo y en qué zona fallas. *(musictheory.net (Exercises → Note Identification))*
-- [ ] **teoria** (12 min): Pentagrama, clave de sol, líneas (Mi-Sol-Si-Re-Fa) y espacios (Fa-La-Do-Mi).
+- [ ] **teoria** (12 min): Aprende dónde va cada nota en el pentagrama. 1) En tu cuaderno dibuja 5 líneas: es el pentagrama. Líneas y espacios se cuentan de abajo hacia arriba, y cuanto más arriba, más aguda la nota. 2) Dibuja la clave de sol 4 o 5 veces, empezando la espiral en la línea 2: ahí va el Sol. 3) Escribe y di en voz alta las notas de las líneas, de abajo arriba: Mi, Sol, Si, Re, Fa. Luego las de los espacios: Fa, La, Do, Mi. 4) Repasa con el botón de abajo, sin prisa. Al terminar debes poder decir el nombre de una nota en el pentagrama, aunque sea despacio.
 - [ ] **escucha** (10 min): Escucha una grabación de James Galway y anota 3 cosas de su sonido.
 
 🏅 Logros posibles: Línea base de lectura

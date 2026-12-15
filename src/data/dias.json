@@ -29,7 +29,13 @@
       {
         "tipo": "teoria",
         "minutos": 12,
-        "actividad": "Pentagrama, clave de sol, líneas (Mi-Sol-Si-Re-Fa) y espacios (Fa-La-Do-Mi)."
+        "actividad": "Aprende dónde va cada nota en el pentagrama. 1) En tu cuaderno dibuja 5 líneas: es el pentagrama. Líneas y espacios se cuentan de abajo hacia arriba, y cuanto más arriba, más aguda la nota. 2) Dibuja la clave de sol 4 o 5 veces, empezando la espiral en la línea 2: ahí va el Sol. 3) Escribe y di en voz alta las notas de las líneas, de abajo arriba: Mi, Sol, Si, Re, Fa. Luego las de los espacios: Fa, La, Do, Mi. 4) Repasa con el botón de abajo, sin prisa. Al terminar debes poder decir el nombre de una nota en el pentagrama, aunque sea despacio.",
+        "herramienta": {
+          "tipo": "lectura",
+          "desde": "Re4",
+          "hasta": "La5",
+          "cantidad": 15
+        }
       },
       {
         "tipo": "escucha",
